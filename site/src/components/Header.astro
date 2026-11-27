@@ -17,7 +17,8 @@ const actief = (href: string) => pad === href || (href !== '/' && pad.startsWith
 <header class:list={['site-header', { 'is-overlay': overlay }]} data-header>
   <div class="bar">
     <a class="brand" href="/" aria-label="Medical Mattress Care, naar de startpagina">
-      <img src="/logo/mmc-logo-kleur.svg" alt="" width="104" height="52" />
+      <img class="logo-kleur" src="/logo/mmc-logo-kleur.svg" alt="" width="104" height="52" />
+      {overlay && <img class="logo-wit" src="/logo/mmc-logo-wit.svg" alt="" width="104" height="52" />}
     </a>
 
     <nav class="nav" aria-label="Hoofdmenu">
@@ -112,6 +113,16 @@ const actief = (href: string) => pad === href || (href !== '/' && pad.startsWith
   .brand { flex: none; display: block; padding-block: 0.9rem 0.4rem; align-self: center; }
   .brand img { display: block; }
   .brand img { width: 7.25rem; height: auto; }
+  .logo-wit { display: none !important; }
+
+  /* Overlay (home): transparent over the hero with light type; back to the white bar once scrolled */
+  .is-overlay:not(.is-scrolled) .logo-kleur { display: none !important; }
+  .is-overlay:not(.is-scrolled) .logo-wit { display: block !important; }
+  .is-overlay:not(.is-scrolled) :is(.nav a, .tel, .menu-btn) { color: var(--white); }
+  .is-overlay:not(.is-scrolled) .tel :global(svg) { color: var(--white); }
+  .is-overlay:not(.is-scrolled) .menu-btn { border-color: rgb(255 255 255 / 0.45); }
+  .is-overlay:not(.is-scrolled) .actions .btn { --bg: var(--white); --fg: var(--ink); --bd: var(--white); }
+  .is-overlay { transition: background-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), backdrop-filter 0.4s; }
 
   .nav { margin-inline: auto; }
   .nav ul { display: flex; gap: clamp(1rem, 2vw, 2.25rem); list-style: none; padding: 0; }

@@ -35,7 +35,7 @@ export const productTeksten = {
     { kop: 'Op maat van uw ruimte', tekst: 'Heeft uw cel of ruimte een andere afmeting, dan maakt MMC de matras op maat. Vermeld de gewenste maat en het aantal in uw offerteaanvraag, dan maken wij een voorstel.' },
   ],
 
-  // ───────── Positioneringskussens: visco ─────────
+  // ───────── Positioneringshulpstukken: visco ─────────
   'mmc-ck-01': [
     { kop: 'Een kleine rol met veel toepassingen', tekst: 'De MMC cilinder klein is een positioneringskussen voor de kleine correcties in bed. Onder de enkels gelegd komen de hielen vrij van de matras; in de nek geeft de rol steun bij ruglig. Onder de knieën zorgt hij voor een lichte buiging die de onderrug kan ontspannen.' },
     { kop: 'Klein of groot?', tekst: 'Voor de nek, de enkels of een smalle holte kiest u deze dunne cilinder. Voor de knieholte of onder de onderbenen bij ruglig is de dikkere MMC CG 02 beter geschikt. Zoekt u een rol die zich losser naar het lichaam vormt, bekijk dan de cilinder met polystyreenbolletjes.' },
@@ -58,7 +58,7 @@ export const productTeksten = {
   ],
   'mmc-zp-05': [
     { kop: 'Comfortabel zitten, de hele dag', tekst: 'Wie een groot deel van de dag zit, belast vooral de stuit en de zitbeenderen. De MMC zitpositionering verdeelt die druk over een groter oppervlak, zodat zitten in de zetel of de rolstoel aangenamer wordt.' },
-    { kop: 'ZP 05 of R3DV 07?', tekst: 'De ZP 05 is een vlak relaxzitkussen voor wie goed rechtop zit maar meer comfort zoekt. Het MMC R3DV rolstoelkussen heeft een anatomische vorm met abductieheuvel en geeft meer houvast aan wie onderuitzakt of weinig rompcontrole heeft. Twijfelt u, laat de ergotherapeut meekijken.' },
+    { kop: 'ZP 05 of R3DV 07?', tekst: 'De ZP 05 is een vlak relaxzitkussen voor wie goed rechtop zit maar meer comfort zoekt. Het rolstoelkussen uit viscoschuim (R3DV 07) heeft een anatomische vorm met abductieheuvel en geeft meer houvast aan wie onderuitzakt of weinig rompcontrole heeft. Twijfelt u, laat de ergotherapeut meekijken.' },
     { kop: 'Blijft op zijn plaats', tekst: 'Dankzij de anti-sliplaag aan de onderkant schuift het kussen niet weg bij opstaan of gaan zitten. De MMC 210 PU-hoes beschermt het schuim tegen vocht en is makkelijk te reinigen. Andere afmetingen zijn mogelijk op maat.' },
   ],
   'mmc-pk-08': [
@@ -69,19 +69,19 @@ export const productTeksten = {
 
   // ───────── Positioneringszitkussen ─────────
   'mmc-r3dv-07': [
-    { kop: 'Voor wie lang in de rolstoel zit', tekst: 'Bewoners en patiënten die vele uren in de rolstoel doorbrengen, hebben een rolstoelkussen nodig dat stabiliteit en drukverdeling combineert. Het MMC R3DV rolstoelkussen geeft beide en is een van de toppers van MMC. Bespreek de keuze gerust met de ergotherapeut of de hoofdverpleging.' },
+    { kop: 'Voor wie lang in de rolstoel zit', tekst: 'Bewoners en patiënten die vele uren in de rolstoel doorbrengen, hebben een rolstoelkussen nodig dat stabiliteit en drukverdeling combineert. Het rolstoelkussen uit viscoschuim geeft beide en is een van de toppers van MMC. Bespreek de keuze gerust met de ergotherapeut of de hoofdverpleging.' },
     { kop: 'Rechtop, zonder onderuit te glijden', tekst: 'Wie onderuitzakt in de rolstoel, krijgt meer schuifkrachten op stuit en zitbeenderen. De gegoten vorm met verhoging vooraan houdt de dijen uit elkaar en helpt de persoon rechtop te blijven zitten. Zo blijft de zithouding stabiel, ook na een lange dag.' },
     { kop: 'Bestand tegen een ongelukje', tekst: 'De hoes heeft een watergordijn dat water en vocht buiten het schuim houdt, een plus bij incontinentie. Ze is antibacterieel, MRSA-bestendig en makkelijk te reinigen. Vraag een staal aan om het kussen eerst in de eigen rolstoel te testen.' },
   ],
 
-  // ───────── Positioneringskussens: polystyreenbolletjes ─────────
+  // ───────── Positioneringshulpstukken: polystyreenbolletjes ─────────
   'mmcp-ak-01a': [
     { kop: 'Steun voor de knieën', tekst: 'De MMC abductie knie is een halve boog die de knieën ondersteunt. In zijlig tussen de knieën gelegd voorkomt het kussen dat knie en enkel rechtstreeks op elkaar drukken. In ruglig houdt het de benen in een rustige, licht gespreide stand.' },
     { kop: 'Bolletjes die zich naar het been vormen', tekst: 'De vulling van brandvertragende polystyreenbolletjes schikt zich rond de knie en het bovenbeen. Zo krijgt het been een volledige steun, zonder harde randen.' },
     { kop: 'Wasbaar en zacht aan de huid', tekst: 'Het kussen zit in de MMC 210 PU-hoes, die u met ontsmettingsmiddel reinigt. Wie een zachter gevoel aan de huid wil, bestelt er de badstofhoes MMCP AK 01B bij. Een staal of offerte vraagt u aan via de knoppen bovenaan.' },
   ],
   'mmcp-abp-02a': [
-    { kop: 'Een kussen voor arm of been', tekst: 'De MMC arm- en beenpositionering is een compact positioneringskussen voor één ledemaat. Bij een verlamde of pijnlijke arm, bijvoorbeeld na een beroerte, legt u de arm erop zodat schouder en hand ontspannen liggen. Onder het onderbeen gelegd komt de hiel vrij van de matras.' },
+    { kop: 'Een kussen voor arm of been', tekst: 'De MMC arm/been positionering is een compact positioneringskussen voor één ledemaat. Bij een verlamde of pijnlijke arm, bijvoorbeeld na een beroerte, legt u de arm erop zodat schouder en hand ontspannen liggen. Onder het onderbeen gelegd komt de hiel vrij van de matras.' },
     { kop: 'Klein genoeg voor overal', tekst: 'Door het bescheiden formaat past het kussen in bed, in de rolstoel en in de zetel. Het is dus handig voor wie de hele dag verplaatst wordt. De bolletjes vormen zich naar arm of been, zodat het ledemaat niet wegglijdt.' },
     { kop: 'Hoes en badstof', tekst: 'De MMC 210 PU-hoes houdt het kussen hygiënisch en is MRSA-resistent. Voor meer comfort tegen de blote huid bestaat er een aparte badstofhoes, MMCP ABP 02B. Vraag een staal aan om het formaat zelf te beoordelen.' },
   ],
@@ -96,7 +96,7 @@ export const productTeksten = {
     { kop: 'Hygiënisch op de afdeling', tekst: 'Het kussen zit in de MMC 210 PU-hoes, bestand tegen de ontsmettingsmiddelen uit de zorg. Een badstofhoes, MMCP UG 04B, maakt het zachter aan de huid. Vraag een offerte aan voor het aantal dat uw afdeling nodig heeft.' },
   ],
   'mmcp-ps-05a': [
-    { kop: 'Eén lange steun voor beide benen', tekst: 'De MMC positioneringsslang is een lang kussen dat u langs of tussen de benen legt. In zijlig ondersteunt de slang het bovenste been over de volle lengte, van knie tot voet. Zo liggen de benen niet op elkaar en blijft de houding stabiel.' },
+    { kop: 'Eén lange steun voor beide benen', tekst: 'De MMC positionering slang is een lang kussen dat u langs of tussen de benen legt. In zijlig ondersteunt de slang het bovenste been over de volle lengte, van knie tot voet. Zo liggen de benen niet op elkaar en blijft de houding stabiel.' },
     { kop: 'Te vormen naar de houding', tekst: 'Omdat de slang soepel is, legt u ze recht, in een boog of in S-vorm. Rond het lichaam gelegd vormt ze een nestje dat houvast geeft aan wie onrustig ligt. De bolletjes blijven zich aanpassen, ook als de persoon beweegt.' },
     { kop: 'Badstofhoes apart te bestellen', tekst: 'Standaard zit de slang in de MRSA-resistente MMC 210 PU-hoes, makkelijk af te nemen tussen twee gebruikers. Wie een zachtere hoes wil, kiest de badstofhoes MMCP PS 05B. Een staal of prijs vraagt u aan via de knoppen bovenaan.' },
   ],
@@ -167,7 +167,7 @@ export const productTeksten = {
     { kop: 'Wassen zoals de Bicolor', tekst: 'Voor het onderhoud volgt u dezelfde wasvoorschriften als bij het MMC Bicolor: wasbaar op 40 °C, niet bleken. Zo blijft het dekbed fris bij dagelijks gebruik. Wilt u de stof eerst zien en voelen, vraag dan een staal aan.' },
   ],
 
-  // ───────── Hoes- en onderleglakens ─────────
+  // ───────── Hoes- en wegwerplakens ─────────
   'mmc-hoeslaken': [
     { kop: 'Minder werk bij het bedden opmaken', tekst: 'Het MMC hoeslaken is gemaakt voor de dagelijkse praktijk in de zorg. Eén persoon legt het op, waar een klassiek laken vaak twee handen extra vraagt. Dat scheelt tijd op elke afdeling, elke dag.' },
     { kop: 'Strak, ook als het bed omhoog gaat', tekst: 'Bij een zorgbed dat in hoogte of rugsteun verstelt, trekt een gewoon laken los of vormt het plooien. Plooien geven druk op de huid en verhogen het risico op decubitus. Doordat de rek van dit gebreide laken in de lengte zit, blijft het strak zitten in elke stand.' },
@@ -179,7 +179,7 @@ export const productTeksten = {
     { kop: 'Een extra laag zekerheid', tekst: 'Combineer de onderlegger met een matras in de MMC 210 PU-hoes, die zelf ondoordringbaar is voor vocht. Zo heeft u twee lagen bescherming en blijft de matras langer in goede staat. Vraag een staal of offerte aan via de knoppen bovenaan.' },
   ],
 
-  // ───────── Kinderen ─────────
+  // ───────── Babywaskussens en kindermatrassen ─────────
   'mmc-bwk-13': [
     { kop: 'Veilig verzorgen op de commode', tekst: 'Het MMC babywaskussen is een verzorgingskussen voor op de verzorgingstafel, in een kraamafdeling, kinderopvang of thuis. Het brandvertragende schuim geeft een stevige, comfortabele ondergrond bij het verschonen en wassen. Blijf bij het verzorgen wel altijd bij het kind.' },
     { kop: 'Snel schoon na elke beurt', tekst: 'Bij het verschonen komt een waskussen vaak in contact met water en vocht. De MMC 210 PU-hoes is waterdicht en u reinigt ze met de gebruikelijke ontsmettingsmiddelen. Dankzij de L-sluiting ritst u de hoes snel af voor de was.' },
@@ -191,10 +191,9 @@ export const productTeksten = {
     { kop: 'Andere maat? Geen probleem', tekst: 'Is uw kinderbed of box groter of kleiner, dan maakt MMC de kindermatras op maat. Geef de binnenmaat van het bed door bij uw aanvraag. Een staal toont u vooraf de kwaliteit van hoes en schuim.' },
   ],
 
-  // ───────── Hoezen ─────────
   'mmc-at-cover': [
     { kop: 'Voor wie snel transpireert', tekst: 'De MMC AT cover is een anti-transpiratiehoes voor bovenop de matras. De open honingraatstructuur laat lucht vrij circuleren, zodat warmte en vocht minder blijven hangen. Dat is prettig voor bewoners en patiënten die veel zweten in bed.' },
     { kop: 'Voor baby’s en volwassenen', tekst: 'Omdat de structuur volledig open is, blijft de hoes veilig tegen verstikking, ook voor baby’s. De elastiek houdt de hoes op de matras, zodat ze niet verschuift. U wast ze op 40 °C.' },
-    { kop: 'Beschikbaarheid op aanvraag', tekst: 'De AT cover bestaat in de gangbare breedtes van eenpersoons- tot tweepersoonsbedden. Vraag naar de beschikbaarheid via een offerte en vermeld de matrasmaten waarvoor u de hoes nodig heeft. Wij laten u snel weten wat mogelijk is.' },
+    { kop: 'In de maten van uw matrassen', tekst: 'De AT cover bestaat standaard in 200 x 90, 200 x 140, 200 x 160 en 200 x 180 cm. Ze past op onze MMC matrassen en kindermatrassen. Vermeld in uw offerteaanvraag de maten en aantallen die u nodig heeft.' },
   ],
 };

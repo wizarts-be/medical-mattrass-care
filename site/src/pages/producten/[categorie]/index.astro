@@ -22,7 +22,7 @@ const hoezen = [...new Set(items.map((p) => p.hoes).filter(Boolean))].map((h) =>
 const feiten = [
   ['Gamma', String(items.length), items.length === 1 ? 'product' : 'producten'],
   hoezen.length === 1 ? ['Hoes', hoezen[0], hoezen[0] === '210 PU' ? 'wasbaar op 95 °C' : ''] : hoezen.length ? ['Hoezen', String(hoezen.length), hoezen.join(', ')] : null,
-  maatwerk ? ['Maatwerk', 'Mogelijk', 'andere maat of opbouw'] : ['Levering', 'Uit stock', 'standaardmaten'],
+  maatwerk ? ['Maatwerk', 'Mogelijk', 'andere maat of opbouw'] : c.levering ? ['Levering', ...c.levering] : ['Levering', 'Uit stock', 'standaardmaten'],
 ].filter(Boolean) as string[][];
 // Grid that always fills its rows: up to 4 products in one row; more in rows of 3 or 4,
 // with the first product widened so the last row is never half empty.
@@ -31,8 +31,8 @@ const cols = n <= 4 ? n : n % 3 === 0 ? 3 : 4;
 const rest = (n - 1) % cols;
 const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full row
 ---
-<Base title={c.lang ?? c.naam} description={`${c.lang ?? c.naam} van Medical Mattress Care. ${c.intro}`}>
-  <PageHead title={c.lang ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, { label: c.naam }]} compact split>
+<Base title={c.naam} description={`${c.naam} van Medical Mattress Care. ${c.intro}`}>
+  <PageHead title={c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, { label: c.naam }]} compact split>
     <dl class="facts">
       {feiten.map(([k, v, s]) => (<div><dt>{k}</dt><dd><strong>{v}</strong>{s && <span>{s}</span>}</dd></div>))}
     </dl>
@@ -58,7 +58,7 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
     <h2 id="andere" class="title-xl">Ook in het gamma.</h2>
     <ul>
       {andere.map((x) => { const k = perCategorie(x.slug).length; return (
-        <li><a href={categorieUrl(x)}><span class="nm">{x.naam.replace(/(?<=\p{L}{6})(kussens)/u, '\u00AD$1')}</span><span class="n">{k} {k === 1 ? 'product' : 'producten'} <Icon name="arrow" /></span></a></li>
+        <li><a href={categorieUrl(x)}><span class="nm">{x.naam.replace(/(?<=\p{L}{6})(kussens|hulpstukken)/u, '\u00AD$1')}</span><span class="n">{k} {k === 1 ? 'product' : 'producten'} <Icon name="arrow" /></span></a></li>
       ); })}
     </ul>
   </nav>

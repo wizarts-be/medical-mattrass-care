@@ -26,7 +26,7 @@ const jsonld = {
   '@context': 'https://schema.org', '@type': 'Product', name: p.naam, sku: p.code ?? undefined,
   description: [p.kort, ...(p.omschrijving ?? [])].join(' '),
   brand: { '@type': 'Brand', name: 'MMC' }, manufacturer: { '@type': 'Organization', name: bedrijf.naam },
-  image: p.foto ? new URL(fotoUrl(p.foto), Astro.site).href : undefined, category: c?.lang ?? c?.naam,
+  image: p.foto ? new URL(fotoUrl(p.foto), Astro.site).href : undefined, category: c?.naam,
 };
 ---
 <Base title={p.naam} description={`${p.naam}${p.code ? ` (${p.code})` : ''}: ${p.kort} Van Medical Mattress Care. Vraag uw offerte aan.`} jsonld={jsonld}>
@@ -38,7 +38,7 @@ const jsonld = {
     </Fragment>
     <div class="head-cta">
       <a class="btn" href={offerteUrl(p)}>Offerte voor dit product <Icon name="arrow" /></a>
-      <a class="btn btn--ghost" href={offerteUrl(p, 'staal')}>Staal aanvragen</a>
+      {p.staal !== false && <a class="btn btn--ghost" href={offerteUrl(p, 'staal')}>Staal aanvragen</a>}
     </div>
   </PageHead>
 

@@ -22,7 +22,7 @@ export const producten = [
     documenten: [{ label: 'EU-conformiteitsverklaring', href: '/docs/mmc-v10-eu-conformiteitsverklaring.pdf' }],
   },
   {
-    slug: 'mmc-v12', code: 'MMC V12 A', naam: 'MMC V12', categorie: 'matrassen', status: 'actief',
+    slug: 'mmc-v12', code: 'MMC V12 A', naam: 'MMC V12 A', categorie: 'matrassen', status: 'actief',
     toepassingen: ['druk'],
     kort: 'Stevigere visco matras: 10 cm CMHR 50 met 4 cm Visco 85.',
     omschrijving: [
@@ -70,7 +70,7 @@ export const producten = [
     foto: 'mmc-pu-hoes-flap.jpg', fotoAlt: 'Hoek van een matras in de MMC 210 PU-hoes', fotoIsHoes: true,
   },
   {
-    slug: 'politiecelmatras', code: null, naam: 'MMC Politiecelmatras', categorie: 'matrassen', status: 'actief',
+    slug: 'politiecelmatras', code: null, naam: 'Politiecelmatras', categorie: 'matrassen', status: 'actief',
     toepassingen: ['hygiene', 'val'],
     kort: 'Dichtgestikte matras van 12 cm CMHR 35, voor cellen en crisisruimtes.',
     omschrijving: [
@@ -82,7 +82,7 @@ export const producten = [
     aanname: 'Bestelcode en exacte hoesuitvoering van de politiecelmatras te bevestigen.',
   },
 
-  // ───────── Positioneringskussens: visco ─────────
+  // ───────── Positioneringshulpstukken: visco ─────────
   {
     slug: 'mmc-ck-01', code: 'MMC CK 01', naam: 'MMC cilinder klein', categorie: 'positionering', status: 'actief',
     toepassingen: ['positionering', 'druk'],
@@ -134,7 +134,7 @@ export const producten = [
 
   // ───────── Positioneringszitkussen ─────────
   {
-    slug: 'mmc-r3dv-07', code: 'MMC R3DV 07', naam: 'MMC R3DV rolstoelkussen', categorie: 'zitkussens', status: 'actief', uitgelicht: true,
+    slug: 'mmc-r3dv-07', code: 'MMC R3DV 07', naam: 'Rolstoelkussen uit viscoschuim', categorie: 'zitkussens', status: 'actief', uitgelicht: true,
     toepassingen: ['zitten', 'druk'],
     kort: 'Gegoten visco rolstoelkussen met abductieheuvel.',
     omschrijving: [
@@ -146,15 +146,15 @@ export const producten = [
     extraFotos: [{ src: 'mmc-r3dv-07-schuim.jpg', alt: 'Het gegoten viscoschuim van de MMC R3DV 07 met rasterpatroon' }],
   },
 
-  // ───────── Positioneringskussens: polystyreenbolletjes ─────────
+  // ───────── Positioneringshulpstukken: polystyreenbolletjes ─────────
   ...[
-    ['mmcp-ak-01a', 'MMCP AK 01A', 'MMCP AK 01B', 'MMC abductie knie', 'Halve boog voor de ondersteuning van de knie.', '65 x 35 cm', 'mmcp-ak-01a.jpg', 'MMC abductie knie, blauwe halve boog'],
-    ['mmcp-abp-02a', 'MMCP ABP 02A', 'MMCP ABP 02B', 'MMC arm- en beenpositionering', 'Kussen voor de ondersteuning van arm of been.', '39 x 21 cm', 'mmcp-abp-02a.jpg', 'Blauw positioneringskussen voor arm of been'],
+    ['mmcp-ak-01a', 'MMCP AK 01A', 'MMCP AK 01B', 'MMC abductie knie (halve boog)', 'Halve boog voor de ondersteuning van de knie.', '65 x 35 cm', 'mmcp-ak-01a.jpg', 'MMC abductie knie, blauwe halve boog'],
+    ['mmcp-abp-02a', 'MMCP ABP 02A', 'MMCP ABP 02B', 'MMC arm/been positionering', 'Kussen voor de ondersteuning van arm of been.', '39 x 21 cm', 'mmcp-abp-02a.jpg', 'Blauw positioneringskussen voor arm of been'],
     ['mmcp-uk-03a', 'MMCP UK 03A', 'MMCP UK 03B', 'MMC universeel klein', 'Klein kussen voor algemene ondersteuning.', '40 x 28,5/25,5 cm', 'mmcp-uk-03a.jpg', 'MMC universeel klein, blauw kussen'],
     ['mmcp-ug-04a', 'MMCP UG 04A', 'MMCP UG 04B', 'MMC universeel groot', 'Groot kussen voor algemene ondersteuning.', '68 x 42/36 cm', 'mmcp-ug-04a.jpg', 'MMC universeel groot, blauw kussen'],
-    ['mmcp-ps-05a', 'MMCP PS 05A', 'MMCP PS 05B', 'MMC positioneringsslang', 'Lange slang voor de ondersteuning van de benen.', '179 x 34 cm', 'mmcp-ps-05a.jpg', 'MMC positioneringsslang in S-vorm'],
+    ['mmcp-ps-05a', 'MMCP PS 05A', 'MMCP PS 05B', 'MMC positionering slang', 'Lange slang voor de ondersteuning van de benen.', '179 x 34 cm', 'mmcp-ps-05a.jpg', 'MMC positionering slang in S-vorm'],
     ['mmcp-up-06a', 'MMCP UP 06A', 'MMCP UP 06B', 'MMC U-pillow', 'U-vormig kussen voor nek en schouders.', '161 x 80 cm', 'mmcp-up-06a.jpg', 'MMC U-pillow, lange blauwe boog'],
-    ['mmcp-cg-07a', 'MMCP CG 07A', 'MMCP CG 07B', 'MMC cilinder groot (bolletjes)', 'Cilinder voor knie of voet bij ruglig.', '50 x 20 cm', 'mmcp-cg-07a.jpg', 'Blauwe cilinder gevuld met polystyreenbolletjes'],
+    ['mmcp-cg-07a', 'MMCP CG 07A', 'MMCP CG 07B', 'MMC cilinder groot', 'Cilinder voor knie of voet bij ruglig.', '50 x 20 cm', 'mmcp-cg-07a.jpg', 'Blauwe cilinder gevuld met polystyreenbolletjes'],
   ].map(([slug, code, badstof, naam, kort, maat, foto, alt]) => ({
     slug, code, naam, categorie: 'positionering', status: 'actief',
     toepassingen: slug === 'mmcp-up-06a' ? ['positionering', 'slaap'] : ['positionering', 'druk'],
@@ -200,7 +200,7 @@ export const producten = [
 
   // ───────── Hoofdkussens ─────────
   {
-    slug: 'mmc-pup-23', code: 'MMC PUP 23', naam: 'MMC hoofdkussen', categorie: 'hoofdkussens', status: 'actief', uitgelicht: true,
+    slug: 'mmc-pup-23', code: 'MMC PUP 23', naam: 'MMC hoofdkussen (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief', uitgelicht: true,
     toepassingen: ['slaap', 'hygiene'],
     kort: 'Hoofdkussen 60 x 60 cm met holle vezel en afneembare PU-hoes.',
     omschrijving: [
@@ -208,8 +208,15 @@ export const producten = [
       'Uiterst dunne vezels met flinterdunne kanaaltjes in de kern bootsen het isolerende effect van dons na.',
     ],
     specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, afneembaar, met binnenhoes'], ['Verpakking', 'individueel']],
-    varianten: { kolommen: ['Bestelcode', 'Uitvoering'], rijen: [['MMC PUP 23', 'afneembare hoes met binnenhoes'], ['MMC PUP 23 SOP', 'volledig dichtgestikt']] },
     hoes: '120', maatwerk: true, foto: 'mmc-pup-23.jpg', fotoAlt: 'MMC PUP 23 hoofdkussen, wit, op donkere achtergrond',
+  },
+  {
+    slug: 'mmc-pup-23-sop', code: 'MMC PUP 23 SOP', naam: 'MMC hoofdkussen SOP (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief',
+    toepassingen: ['slaap', 'hygiene'],
+    kort: 'Zoals het MMC hoofdkussen PUP 23, maar volledig dichtgestikt.',
+    omschrijving: ['Hetzelfde hoofdkussen als de PUP 23, met de hoes in MMC 120 PU volledig dichtgestikt. Zonder rits of opening, dus snel af te wassen en te ontsmetten.'],
+    specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, volledig dichtgestikt'], ['Verpakking', 'individueel']],
+    hoes: '120', maatwerk: true, foto: 'mmc-pup-23.jpg', fotoAlt: 'MMC hoofdkussen SOP, wit, op donkere achtergrond',
   },
   {
     slug: 'mmc-nsp-17', code: 'MMC NSP 17', naam: 'MMC neck support kussen', categorie: 'hoofdkussens', status: 'actief',
@@ -268,7 +275,7 @@ export const producten = [
     hoes: null, maatwerk: false, foto: null,
   },
 
-  // ───────── Hoes- en onderleglakens ─────────
+  // ───────── Hoes- en wegwerplakens ─────────
   {
     slug: 'mmc-hoeslaken', code: 'MMC HOESLAKEN', naam: 'MMC hoeslaken', categorie: 'lakens', status: 'actief',
     toepassingen: ['hygiene', 'druk'],
@@ -286,12 +293,12 @@ export const producten = [
     kort: 'Wasbare onderlegger die tot 3 liter opvangt.',
     omschrijving: ['Een wasbare onderlegger die de persoon droog en comfortabel houdt. Drie lagen: onderaan ondoordringbaar, bovenaan uiterst zacht polyester voor een super droog gevoel. De onderlegger absorbeert pas goed na de eerste wasbeurt.'],
     specs: [['Opbouw', 'drie lagen'], ['Opvangcapaciteit', 'maximaal 3 liter'], ['Bovenlaag', 'zacht polyester']],
-    hoes: null, maatwerk: false, foto: null,
+    hoes: null, maatwerk: false, foto: 'mmc-incopad-flap.jpg', fotoAlt: 'MMC Incopad met flap, witte onderlegger met blauwe onderkant',
   },
 
-  // ───────── Kinderen ─────────
+  // ───────── Babywaskussens en kindermatrassen ─────────
   {
-    slug: 'mmc-bwk-13', code: 'MMC BWK 13', naam: 'MMC babywaskussen', categorie: 'kinderen', status: 'actief',
+    slug: 'mmc-bwk-13', code: 'MMC BWK 13', naam: 'MMC babywaskussen', categorie: 'babywaskussens', status: 'actief',
     toepassingen: ['kinderen', 'hygiene'],
     kort: 'Verzorgingskussen in HR 25, met afritsbare PU-hoes.',
     omschrijving: ['Een verzorgingskussen uit HR 25, schuim met een densiteit van 25 kg/m³, brandvertragend. De MMC 210 PU-hoes ritst u eenvoudig af dankzij de L-sluiting, dus gemakkelijk wasbaar.'],
@@ -299,7 +306,7 @@ export const producten = [
     hoes: PU210, maatwerk: true, foto: 'mmc-bwk-13.jpg', fotoAlt: 'MMC babywaskussen, schuin aflopend kussen in donkere hoes',
   },
   {
-    slug: 'mmc-km-14', code: 'MMC KM14', naam: 'MMC kindermatras', categorie: 'kinderen', status: 'actief',
+    slug: 'mmc-km-14', code: 'MMC KM14', naam: 'MMC kindermatras', categorie: 'babywaskussens', status: 'actief',
     toepassingen: ['kinderen'],
     kort: 'Kindermatras 120 x 60 x 8 cm in HR 25.',
     omschrijving: ['Een kindermatras uit brandvertragend HR 25, in de MMC 210 PU-hoes met L-sluiting.'],
@@ -317,13 +324,183 @@ export const producten = [
     specs: [], hoes: PU210, maatwerk: true, foto: 'mmc-210-pu-hoes.jpg', fotoAlt: 'Verborgen rits in de MMC 210 PU-hoes',
   },
   {
-    slug: 'mmc-at-cover', code: null, naam: 'MMC AT cover', categorie: 'hoezen', status: 'te-bevestigen',
+    slug: 'mmc-at-cover', code: 'MMC AT cover', naam: 'MMC AT cover anti-transpiratie hoes', categorie: 'babywaskussens', status: 'actief',
     toepassingen: ['hygiene', 'slaap'],
     kort: 'Anti-transpiratiehoes met open 3D-honingraatstructuur.',
     omschrijving: ['Een volledig open 3D-honingraatstructuur met gelamineerd breiwerk, waar lucht vrij circuleert. Vermindert zweten en is veilig tegen verstikking, voor baby’s en volwassenen.'],
     specs: [['Stof', 'polykatoen met honingraattextuur'], ['Bevestiging', 'elastiek'], ['Onderhoud', 'wasbaar op 40 °C']],
     varianten: { kolommen: ['Afmeting'], rijen: [['200 x 90 cm'], ['200 x 140 cm'], ['200 x 160 cm'], ['200 x 180 cm']] },
+    hoes: null, maatwerk: false, foto: 'mmc-at-cover.jpg', fotoAlt: 'MMC AT cover met honingraatstructuur, omgeslagen over een matras',
+    // Catalogus: doorstreept op p. 19 (lakens), niet op p. 20 (babywaskussens en kindermatrassen).
+  },
+  // ───────── Meubelen (oude site, niet in de catalogus) ─────────
+  {
+    slug: 'livorno-low', code: null, naam: 'Livorno Low', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['slaap', 'val'],
+    kort: 'Elektrisch zorgbed, in hoogte verstelbaar van 29 tot 73 cm.',
+    omschrijving: ['Een elektrisch hoog-laagbed van 90 x 200 cm, afgewerkt in Sonoma Eik. In de laagste stand staat het bed op 29 cm, wat het risico bij een val uit bed beperkt. Met doorlopende zijhekken en centrale vergrendeling.'],
+    specs: [['Ligvlak', '90 x 200 cm, 4-delig, houten latten'], ['Hoogteverstelling', 'elektrisch, 29 tot 73 cm'], ['Onderrijdbaar', '15 cm, voor liften'], ['Knieflexie', 'elektrisch, drievoudige functie'], ['Rugleuning', '77 cm, translationeel'], ['Frame', 'type 1, houten hoofd- en voetpanelen'], ['Zijhekken', 'doorlopend'], ['Motoren', 'Limoss, laagspanning'], ['Wielen', '100 mm, centrale vergrendeling en richtingsmechanisme'], ['Gewicht bed', 'ca. 109 kg'], ['Max. belasting', '200 kg, patiënt max. 165 kg'], ['Buitenmaat', '105 x 212 cm'], ['Afwerking', 'Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'livorno-low.jpg', fotoAlt: 'Livorno Low zorgbed in donker hout in een kamer',
+  },
+  {
+    slug: 'practico-alu-plus', code: null, naam: 'Practico Alu Plus', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['slaap', 'val'],
+    kort: 'Elektrisch zorgbed met zetelpositie, 25 tot 80 cm hoog.',
+    omschrijving: ['Een elektrisch zorgbed van 90 x 200 cm met zetelpositie en proclive- en déclivestand. De bedverlenging met geïntegreerde uitschuifbare hekken maakt het bed geschikt voor grote bewoners.'],
+    specs: [['Ligvlak', '90 x 200 cm, 4-delig, alu latten'], ['Hoogteverstelling', 'elektrisch, 25 tot 80 cm'], ['Knieflexie', 'elektrisch, drievoudige functie'], ['Rugleuning', '88 cm, translationeel'], ['Standen', 'zetelpositie, proclive en déclive'], ['Bedverlenging', 'met geïntegreerde uitschuifbare hekken'], ['Frame', 'type 22, houten panelen, alu afwerking'], ['Zijhekken', 'houten, doorlopend'], ['Motoren', 'Dewert, laagspanning'], ['Wielen', '100 mm, centrale vergrendeling en richtingsmechanisme'], ['Gewicht bed', 'ca. 135 kg'], ['Max. belasting', '220 kg, patiënt max. 185 kg'], ['Buitenmaat', '101,5 x 208,5 cm'], ['Afwerking', 'Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'practico-alu-plus.jpg', fotoAlt: 'Practico Alu Plus zorgbed met grijze matras en dekbed',
+  },
+  {
+    slug: 'practico-25-80-plus', code: null, naam: 'Practico 25-80 Plus', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['slaap', 'val'],
+    kort: 'Elektrisch zorgbed met Trendelenburgstand, 25 tot 80 cm hoog.',
+    omschrijving: ['Een elektrisch zorgbed van 90 x 200 cm met zetelpositie en Trendelenburg- en anti-Trendelenburgstand. Met doorlopende uitschuifbare zijsponden, een muurafstandhouder aan het hoofdeinde en een bedbodemverlengstuk.'],
+    specs: [['Ligvlak', '90 x 200 cm, 4-delig, alu lattenbodem'], ['Hoogteverstelling', 'elektrisch, 25 tot 80 cm'], ['Knieflexie', 'elektrisch, drievoudige functie'], ['Rugleuning', '88 cm, translationeel'], ['Standen', 'zetelpositie, Trendelenburg en anti-Trendelenburg'], ['Frame', 'panelen type 1.1, melamine in massief beuken kader'], ['Zijsponden', 'doorlopend, uitschuifbaar'], ['Motoren', 'Dewert, laagspanning'], ['Wielen', 'dubbelloop 100 mm, centrale vergrendeling en stuurwiel'], ['Gewicht bed', 'ca. 140 kg'], ['Max. belasting', '220 kg, patiënt max. 185 kg'], ['Inbegrepen', 'muurafstandhouder, bedbodemverlengstuk'], ['Opties', 'zelfoprichter, uitschuifbare zijafschermingen voor beide kanten']],
+    hoes: null, maatwerk: false, foto: 'practico-25-80-plus.jpg', fotoAlt: 'Practico 25-80 Plus zorgbed met houten panelen in een kamer',
+  },
+  {
+    slug: 'nachtkastje-lade-vak-deur', code: null, naam: 'Nachtkastje met lade, vak en deur', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Nachtkastje met 1 lade, 1 open vak en 1 deur, 75 x 41 x 41 cm.',
+    omschrijving: ['Een stevig nachtkastje in Sonoma Eik, met een lade op kogellagerrails met auto-stop, een open nis en een kastje met deur.'],
+    specs: [['Afmeting', '75 x 41 x 41 cm'], ['Indeling', '1 lade, 1 nis van 20 cm, 1 deur van 27 cm'], ['Lade', 'monoblok, metalen rails met kogellager en auto-stop'], ['Afwerking', 'front in PVC van 2 mm rondom, Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'nachtkastje-lade-vak-deur.jpg', fotoAlt: 'Nachtkastje in lichte eik met lade, open vak en deur',
+  },
+  {
+    slug: 'nachtkastje-wieltjes-tablet', code: null, naam: 'Nachtkastje op wieltjes met tablet', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Verrijdbaar nachtkastje met een in hoogte verstelbaar tablet.',
+    omschrijving: ['Een nachtkastje op vier wieltjes met een inklapbaar tablet dat in de hoogte verstelt. Zo dient het ook als eettafeltje boven het bed.'],
+    specs: [['Afmeting', '87 x 57 x 51 cm (h x b x d)'], ['Tablet', '60 x 36 cm, hoogte 82 tot 112 cm, inklapbaar'], ['Breedte met tablet', '114 cm'], ['Indeling', '2 deurtjes en een lade'], ['Onderbouw', 'stalen frame op 4 wieltjes van 50 mm'], ['Afwerking', 'lichte beuk, Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'nachtkastje-wieltjes-tablet.jpg', fotoAlt: 'Nachtkastje op wieltjes met verstelbaar tablet',
+  },
+  {
+    slug: 'nachtkastje-koelkast', code: null, naam: 'Nachtkastje met koelkast', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Nachtkastje met ingebouwde koelkast van 40 liter.',
+    omschrijving: ['Een nachtkastje met lade en een geïntegreerde koelkast van 40 liter achter de deur. De absorptiekoeling werkt stil, een grote opening aan de achterkant zorgt voor ventilatie.'],
+    specs: [['Afmeting', '81 x 45 x 55 cm (h x b x d)'], ['Koelkast', '40 liter, 40 x 47 x 51,7 cm, absorptiekoeling'], ['Verbruik', '1,07 kWh per 24 uur'], ['Indeling', '1 lade, 1 deur met flessenrek'], ['Structuur', 'spaanplaat met hoge dichtheid, beukenmelamine 18 mm'], ['Afwerking', 'PVC 2 mm rondom, Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'nachtkastje-koelkast.jpg', fotoAlt: 'Nachtkastje met open deur en ingebouwde koelkast',
+  },
+  {
+    slug: 'rustzetel-new-bridge', code: null, naam: 'Houten rustzetel New Bridge', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Houten rustzetel in brandbestendig vinyl, vast model.',
+    omschrijving: ['Een vaste rustzetel met houtwerk en zitkader in massieve beuk. De vulling met Naturalis-schuim en No-Sag-vering zit stevig en blijft lang in vorm.'],
+    specs: [['Zithoogte', '47 cm'], ['Zitdiepte', '52 cm'], ['Buitenmaat', '60 x 102 x 67 cm (b x h x d)'], ['Bekleding', 'brandbestendig vinyl Ginkgo, kleur te kiezen'], ['Structuur', 'massieve beuk, kleur Sonoma Eik'], ['Vulling', 'Naturalis-schuim met No-Sag-vering']],
+    hoes: null, maatwerk: false, foto: 'rustzetel-new-bridge.jpg', fotoAlt: 'Rustzetel New Bridge met groene bekleding',
+  },
+  {
+    slug: 'relaxzetel-porto', code: null, naam: 'Relaxzetel Porto', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Relaxzetel met eenvoudig mechanisme in twee standen.',
+    omschrijving: ['Een relaxzetel met een houten structuur in massieve beuk en een soepel mechanisme met twee standen, eenvoudig te bedienen.'],
+    specs: [['Zithoogte', '52 cm'], ['Zitdiepte', '50 cm'], ['Hoogte', '118 cm'], ['Bekleding', 'vinyl Ginkgo (klasse M1), kleur volgens kleurenkaart'], ['Structuur', 'massieve beuk, kleur Sonoma Eik']],
+    hoes: null, maatwerk: false, foto: 'relaxzetel-porto.jpg', fotoAlt: 'Relaxzetel Porto met groene bekleding en uitgeklapte voetsteun',
+  },
+  {
+    slug: 'relaxzetel-porto-wielen', code: null, naam: 'Relaxzetel Porto vinyle', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Relaxzetel Porto op vier wieltjes, met duwhandvat.',
+    omschrijving: ['Dezelfde relaxzetel als de Porto, op vier wieltjes waarvan twee met rem en met een duwhandvat. Zo verplaatst u de bewoner in de zetel.'],
+    specs: [['Zithoogte', '52 cm'], ['Zitdiepte', '50 cm'], ['Hoogte', '118 cm'], ['Wielen', '4, waarvan 2 met rem'], ['Bekleding', 'vinyl Ginkgo (klasse M1), kleur te kiezen'], ['Structuur', 'massieve beuk, kleur Sonoma Eik']],
+    hoes: null, maatwerk: false, foto: 'relaxzetel-porto-wielen.jpg', fotoAlt: 'Relaxzetel Porto met roze bekleding, wielen en duwhandvat',
+  },
+  {
+    slug: 'stoel-wind-1', code: null, naam: 'Wind 1', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Stoel zonder armsteunen, met wasbare vinyl bekleding.',
+    omschrijving: ['Een stoel in beuk met een zitting en rugleuning in brandbestendig schuim, bekleed met wasbaar M1-vinyl.'],
+    specs: [['Afmeting', '85 x 46 cm (h x b)'], ['Zit', 'diepte 45 cm, hoogte 46 cm'], ['Vulling', 'brandbestendig polyurethaan, zit 40 kg/m³, rug 30 kg/m³'], ['Bekleding', 'brandbestendig M1-vinyl, wasbaar, kleur te kiezen'], ['Structuur', 'beuk, kleur Sonoma Eik']],
+    hoes: null, maatwerk: false, foto: 'stoel-wind-1.jpg', fotoAlt: 'Wind 1, stoel zonder armsteunen, grijze bekleding',
+  },
+  {
+    slug: 'stoel-wind-2', code: null, naam: 'Wind 2', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Stoel met armsteunen, met wasbare vinyl bekleding.',
+    omschrijving: ['Dezelfde stoel als de Wind 1, met armsteunen die helpen bij het opstaan en gaan zitten.'],
+    specs: [['Afmeting', '85 x 56 cm (h x b)'], ['Zit', 'diepte 45 cm, hoogte 46 cm'], ['Vulling', 'brandbestendig polyurethaan, zit 40 kg/m³, rug 30 kg/m³'], ['Bekleding', 'brandbestendig M1-vinyl, wasbaar, kleur te kiezen'], ['Structuur', 'beuk, kleur Sonoma Eik']],
+    hoes: null, maatwerk: false, foto: 'stoel-wind-2.jpg', fotoAlt: 'Wind 2, stoel met armsteunen, grijze bekleding',
+  },
+  {
+    slug: 'stoel-confort-2', code: null, naam: 'Stoel Confort 2', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: 'Stapelbare stoel met armsteunen.',
+    omschrijving: ['Een stapelbare stoel met armsteunen, in beuk met een bekleding van vuurvast vinyl.'],
+    specs: [['Hoogte', '89 cm, armsteunen 66 cm'], ['Breedte', '56 cm'], ['Zit', 'diepte 50 cm, hoogte 46 cm'], ['Vulling', 'brandbestendig polyurethaan, 30 kg/m³'], ['Bekleding', 'vuurvast vinyl Ginkgo (klasse M1)'], ['Extra', 'stapelbaar, 4 poten met nylondopjes'], ['Structuur', 'beuk, kleur Sonoma Eik']],
+    hoes: null, maatwerk: false, foto: 'stoel-confort-2.jpg', fotoAlt: 'Stoel Confort 2 met armsteunen, donkergrijze bekleding',
+  },
+  {
+    slug: 'kleerkast-100', code: null, naam: 'Kleerkast 2 deuren, 100 cm', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Kleerkast van 100 x 60 x 180 cm met sloten.',
+    omschrijving: ['Een kleerkast met twee deuren, half hangkast en half legkast, met sloten.'],
+    specs: [['Afmeting', '100 x 60 x 180 cm'], ['Indeling', 'half hangkast, half legkast; 3 verstelbare tabletten en 1 vast tablet'], ['Deuren', '2, elk met handgreep en 3 scharnieren, met sloten'], ['Structuur', 'samengeperste houtpanelen, gelamineerd'], ['Afwerking', 'PVC-strip 2 mm, Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'kleerkast-100.jpg', fotoAlt: 'Kleerkast met twee deuren in lichte eik',
+  },
+  {
+    slug: 'kleerkast-120', code: null, naam: 'Kleerkast 2 deuren, 120 cm', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Kleerkast van 120 x 60 x 200 cm met sloten.',
+    omschrijving: ['Een ruimere kleerkast met twee deuren, half hangkast en half legkast, met sloten.'],
+    specs: [['Afmeting', '120 x 60 x 200 cm'], ['Indeling', 'half hangkast, half legkast; 3 verstelbare tabletten en 1 vast tablet'], ['Deuren', '2, elk met handgreep en 3 scharnieren, met sloten'], ['Structuur', 'samengeperste houtpanelen, gelamineerd'], ['Afwerking', 'PVC-strip 2 mm, Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto: 'kleerkast-120.jpg', fotoAlt: 'Brede kleerkast met twee deuren in lichte eik',
+  },
+  {
+    slug: 'kleerkast-set-150', code: null, naam: 'Kleerkast met kolom, 150 cm', categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Kleerkast met 2 deuren en een kolom, 150 x 60 x 180 cm.',
+    omschrijving: ['Een set van een kleerkast met twee deuren en een kolom, samen drie deuren met drie sloten.'],
+    specs: [['Afmeting', '150 x 60 x 180 cm'], ['Kleerkast', 'half hangkast, half legkast; 3 verstelbare tabletten en 1 vast tablet'], ['Kolom', '1 vast en 3 verstelbare tabletten'], ['Sloten', '3'], ['Structuur', 'samengeperste houtpanelen, gelamineerd'], ['Afwerking', 'PVC-strip 2 mm, Sonoma Eik R20128']],
     hoes: null, maatwerk: false, foto: null,
-    aanname: 'Status van de AT cover te bevestigen (doorstreept op p. 19, niet op p. 20 van de catalogus).',
+  },
+  ...[
+    ['tafel-60x80', '60 x 80 cm', 'tafel-60x80.jpg'],
+    ['tafel-80x80', '80 x 80 cm', 'tafel-80x80.jpg'],
+    ['tafel-80x140', '80 x 140 cm', 'tafel-80x140.jpg'],
+  ].map(([slug, maat, foto]) => ({
+    slug, code: null, naam: `Tafel met afgeronde hoeken ${maat}`, categorie: 'meubelen', status: 'actief', staal: false,
+    toepassingen: ['zitten'],
+    kort: `Tafel met afgeronde hoeken, ${maat}, rolstoelvriendelijk.`,
+    omschrijving: ['Een tafel met afgeronde hoeken, speciaal ontwikkeld om met een rolstoel aan te kunnen schuiven.'],
+    specs: [['Afmeting', `${maat}, hoogte 75,5 cm`], ['Blad', 'gelamineerd paneel van 28 mm, afgeronde hoeken, PVC-rand 2 mm'], ['Poten', '4, elk in hoogte regelbaar'], ['Afwerking', 'Sonoma Eik R20128']],
+    hoes: null, maatwerk: false, foto, fotoAlt: `Tafel van ${maat} in lichte eik`,
+  })),
+
+  // ───────── Coronaproducten (oude site, niet in de catalogus) ─────────
+  {
+    slug: 'mmc-mondmasker', code: null, naam: 'Mondmaskers type twee', categorie: 'corona', status: 'actief', staal: false,
+    toepassingen: ['hygiene'],
+    kort: 'Mondmasker met drie lagen, gemaakt in België.',
+    omschrijving: ['Een mondmasker type II met drie lagen, geproduceerd in België en getest volgens de Europese norm. Constante aanvoer, steeds in dezelfde kwaliteit.'],
+    specs: [['Type', 'II, drie lagen'], ['Norm', 'EN 14683:2019 + AC:2019'], ['Herkomst', 'gemaakt in België']],
+    hoes: null, maatwerk: false, foto: 'mmc-mondmasker.jpg', fotoAlt: 'Zorgverlener met mondmasker en haarnetje',
+  },
+  ...[
+    ['mmc-wasbare-schort', 'Wasbare schort', 'Herbruikbare schort met lange mouwen, 30 wasbeurten op 95 °C.', 'Een herbruikbare schort met lange mouwen en elastische manchetten. Lint aan de hals, gekruiste rugsluiting en een zijriem, allemaal verstelbaar.', [['Sluiting', 'zes gestikte banden, verstelbaar'], ['Mouwen', 'lang, met elastische manchetten'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat (L)']], 'mmc-wasbare-schort.jpg', 'Tekening van de wasbare schort'],
+    ['mmc-wasbare-voorbindschort', 'Wasbare voorbindschort', 'Herbruikbare voorbindschort, 30 wasbeurten op 95 °C.', 'Een herbruikbare voorbindschort met een opening voor het hoofd en een lint aan elke kant, dat u op de rug knoopt.', [['Sluiting', 'lint per kant, op de rug geknoopt'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat']], 'mmc-wasbare-voorbindschort.jpg', 'Tekening van de wasbare voorbindschort'],
+    ['mmc-wasbare-capuchon', 'Wasbare capuchon', 'Herbruikbare capuchon voor hoofd, nek en schouders.', 'Een capuchon met open gezicht die hoofd, nek, schouders en borst bedekt, met elastiek rond het gezicht en in de nek.', [['Bedekking', 'hoofd, nek, schouders en borst'], ['Sluiting', 'elastiek rond het gezicht en in de nek'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat']], 'mmc-wasbare-capuchon.jpg', 'Tekening van de wasbare capuchon'],
+    ['mmc-wasbare-overmouwen', 'Wasbare overmouwen', 'Herbruikbare overmouwen voor onder- en bovenarm.', 'Beschermende overmouwen voor onder- en bovenarm, met verstelbaar elastiek aan de manchet en de arm.', [['Sluiting', 'verstelbaar elastiek aan manchet en arm'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat']], 'mmc-wasbare-overmouwen.jpg', 'Tekening van de wasbare overmouw'],
+    ['mmc-wasbare-overall', 'Wasbare overall met capuchon', 'Herbruikbare overall met vaste capuchon, in drie maten.', 'Een overall met vaste capuchon en een afgedekte ritssluiting. Elastiek rond het gezicht, verstelbaar in de taille en aan manchetten en enkels.', [['Sluiting', 'rits met afdekking'], ['Elastiek', 'gezicht, taille, manchetten en enkels'], ['Classificatie', 'persoonlijk beschermingsmiddel (PBM)'], ['Maten', 'M (170 cm), L (185 cm), XL (200 cm)']], 'mmc-wasbare-overall.jpg', 'Tekening van de wasbare overall met capuchon'],
+  ].map(([slug, naam, kort, tekst, eigen, foto, alt]) => ({
+    slug, code: null, naam, categorie: 'corona', status: 'actief', staal: false,
+    toepassingen: ['hygiene'],
+    kort,
+    omschrijving: [tekst, 'Gemaakt uit een waterbestendige en ademende stof: gebreid polyester met een membraan van polyurethaan, dezelfde technologie als in onze bedbescherming. Gegarandeerd 30 wasbeurten op 95 °C. Was voor het eerste gebruik en na elk gebruik, met neutrale zeep zonder bleekmiddel.'],
+    specs: [...eigen, ['Stof', 'gebreide interlock 100% polyester 65 g/m² op membraan 100% polyurethaan, 95 g/m²'], ['Waterbestendig', '> 500 cm (UNE EN ISO 20811)'], ['Ademend', '> 150 g/m² per 24 u (BS 7209)'], ['Wassen', '30 keer op 95 °C, niet strijken, geen chloor'], ['Normen', 'EN 13795-1:2020, Oeko-Tex klasse I en II'], ['Kleur', 'wit']],
+    hoes: null, maatwerk: false, foto, fotoAlt: alt,
+  })),
+
+  // ───────── Normobarische kamer (oude site, niet in de catalogus) ─────────
+  {
+    slug: 'normocare', code: null, naam: 'Normocare', categorie: 'normocare', status: 'actief', staal: false,
+    toepassingen: [],
+    kort: 'Normobarische kamer onder licht verhoogde druk, geregistreerd ontwerp.',
+    omschrijving: [
+      'Een Normocare kamer is een comfortabele ruimte onder licht verhoogde druk, tot 1,5 bar, met een gecontroleerde mix van zuurstof, waterstof en koolstofdioxide. Voor de medische sector, sport, wellness en particulieren.',
+      'Normocare begeleidt het project van ontwerp tot installatie. Meer informatie op normocare.net.',
+    ],
+    specs: [['Druk', 'tot 1,5 bar'], ['Ontwerp', 'geregistreerd'], ['Begeleiding', 'van ontwerp tot installatie'], ['Meer info', 'normocare.net']],
+    hoes: null, maatwerk: false, foto: 'normocare.jpg', fotoAlt: 'Binnenkant van een Normocare kamer met twee relaxzetels',
   },
 ];

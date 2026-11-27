@@ -14,13 +14,13 @@ export const categorieTeksten = {
   },
 
   positionering: {
-    titel: 'Positioneringskussens kiezen.',
-    intro: 'Positioneringskussens houden iemand stabiel in een gekozen houding en nemen druk weg van kwetsbare plekken. Het verschil zit vooral in de vulling.',
+    titel: 'Positionerings\u00ADhulpstukken kiezen.',
+    intro: 'Positioneringshulpstukken houden iemand stabiel in een gekozen houding en nemen druk weg van kwetsbare plekken. Het verschil zit vooral in de vulling.',
     blokken: [
       { kop: 'Viscoschuim: vaste vorm', tekst: 'De visco hulpstukken behouden hun vorm en geven een voorspelbare steun. Ze zijn gesneden uit een blok, zoals de cilinders en het peluwkussen, of in de mal gegoten, zoals de MMC half rond. Met een densiteit van 45 of 50 kg/m³ veren ze traag mee en spreiden ze de druk. Viscokussens zijn op maat te maken.' },
       { kop: 'Bolletjes: vormen zich naar het lichaam', tekst: 'De kussens met brandvertragende polystyreenbolletjes passen zich aan het lichaamsdeel aan en ondersteunen het volledig. Dat maakt ze handig voor armen, benen, knieën en de nek, waar een vaste vorm niet goed aansluit. Voor elk bolletjeskussen is een badstofhoes apart te bestellen; die code eindigt op B.' },
-      { kop: 'Welk kussen waar', tekst: 'Een cilinder onder de knieholte ontlast de rug bij ruglig. De hielpositionering houdt de hiel vrij van de matras. De U-pillow ondersteunt nek en schouders, de positioneringsslang de benen. Bij wisselhouding helpen deze kussens om de nieuwe houding vast te houden.' },
-      { kop: 'Een hoes voor de zorg', tekst: 'Alle positioneringskussens zitten in de MMC 210 PU-hoes. Die is wasbaar op 95 °C en bestand tegen de ontsmettingsmiddelen uit de zorgsector, zodat een kussen veilig van bewoner naar bewoner kan. Twijfelt u welk model past? Vraag een offerte of een staal aan.' },
+      { kop: 'Welk kussen waar', tekst: 'Een cilinder onder de knieholte ontlast de rug bij ruglig. De hielpositionering houdt de hiel vrij van de matras. De U-pillow ondersteunt nek en schouders, de positionering slang de benen. Bij wisselhouding helpen deze kussens om de nieuwe houding vast te houden.' },
+      { kop: 'Een hoes voor de zorg', tekst: 'Alle positioneringshulpstukken zitten in de MMC 210 PU-hoes. Die is wasbaar op 95 °C en bestand tegen de ontsmettingsmiddelen uit de zorgsector, zodat een kussen veilig van bewoner naar bewoner kan. Twijfelt u welk model past? Vraag een offerte of een staal aan.' },
     ],
   },
 
@@ -31,7 +31,7 @@ export const categorieTeksten = {
       { kop: 'Waarom zithouding telt', tekst: 'Wie onderuitzakt, schuift over het kussen. Die schuifkrachten belasten de huid extra, bovenop de druk op stuit en zitbeenderen. Een stabiele, rechte zithouding beperkt beide en verkleint zo het risico op decubitus.' },
       { kop: 'Wat de MMC R3DV 07 doet', tekst: 'Het kussen is gegoten uit Visco 60, brandvertragend traagschuim van 60 kg/m³. De abductieheuvel vooraan houdt dijen en knieën uit elkaar en helpt rechtop zitten. Het rasterpatroon van afgeronde blokjes laat lucht circuleren en leidt de druk weg van de drukpunten.' },
       { kop: 'Bestand tegen vocht', tekst: 'De MMC 210 PU-hoes heeft een watergordijn tegen het indringen van water en vocht. Ze is antibacterieel, MRSA-bestendig en wasbaar op 95 °C. Zo blijft het kussen hygiënisch, ook bij incontinentie.' },
-      { kop: 'Rolstoel of zetel', tekst: 'Voor de rolstoel kiest u de R3DV 07 met zijn anatomische vorm. Zoekt u een eenvoudig relaxzitkussen voor de zetel, dan is de MMC zitpositionering ZP 05 een alternatief: 43 x 43 x 7 cm viscoschuim met een anti-sliplaag. Die vindt u bij de positioneringskussens. Vraag gerust een offerte of een staal aan.' },
+      { kop: 'Rolstoel of zetel', tekst: 'Voor de rolstoel kiest u de R3DV 07 met zijn anatomische vorm. Zoekt u een eenvoudig relaxzitkussen voor de zetel, dan is de MMC zitpositionering ZP 05 een alternatief: 43 x 43 x 7 cm viscoschuim met een anti-sliplaag. Die vindt u bij de positioneringshulpstukken. Vraag gerust een offerte of een staal aan.' },
     ],
   },
 
@@ -79,7 +79,7 @@ export const categorieTeksten = {
     ],
   },
 
-  kinderen: {
+  babywaskussens: {
     titel: 'Veilig voor de kleinsten.',
     intro: 'Bij baby’s en kinderen telt hygiëne dubbel: er wordt verschoond, geknoeid en vaak gewassen. Daarom zitten deze producten in dezelfde hoes als onze zorgmatrassen.',
     blokken: [

@@ -36,7 +36,9 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
     <dl class="facts">
       {feiten.map(([k, v, s]) => (<div><dt>{k}</dt><dd><strong>{v}</strong>{s && <span>{s}</span>}</dd></div>))}
     </dl>
-    <a class="btn" href="/offerte/">Offerte aanvragen <Icon name="arrow" /></a>
+    {c.extern
+      ? <div class="head-cta"><a class="btn" href={c.extern.href} target="_blank" rel="noopener">{c.extern.label} <Icon name="arrow" /></a><a class="btn btn--ghost" href="/contact/">Contact</a></div>
+      : <a class="btn" href="/offerte/">Offerte aanvragen <Icon name="arrow" /></a>}
   </PageHead>
 
   <section class="band band--sheet list" aria-label={`Alle ${c.naam.toLowerCase()}`}>
@@ -63,7 +65,9 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
     </ul>
   </nav>
 
-  <QuoteBand />
+  {c.extern
+    ? <QuoteBand lines={['Meer over', `${c.naam.toLowerCase()}.`]} text={`Alle informatie vindt u op ${c.extern.href.replace(/^https?:\/\/|\/$/g, '')}. Vragen? Neem gerust contact op.`} href={c.extern.href} label={c.extern.label} blank second={{ href: '/contact/', label: 'Contact' }} steps={[]} />
+    : <QuoteBand />}
 </Base>
 
 <style>
@@ -75,6 +79,8 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
   .facts span { font-size: var(--step--1); color: var(--muted); }
   @media (max-width: 480px) { .facts { gap: var(--space-s, 0.9rem); } .facts strong { font-size: var(--step-1); } }
 
+  .head-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .head-cta .btn--ghost { --fg: var(--ink); --bd: var(--sheet-line); }
   .list { padding-top: var(--space-m); }
   .cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); gap: clamp(0.75rem, 1.4vw, 1.25rem); }
   @media (prefers-reduced-motion: no-preference) {

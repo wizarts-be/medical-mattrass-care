@@ -1,4 +1,5 @@
 ---
+import { afbreekbaar } from '../lib/catalogus.mjs';
 // Calm reading section under the products: a title, an optional lede, then short headed blocks
 // in an even grid. Used on category and product pages for the longer explanatory copy.
 interface Blok { kop: string; tekst: string }
@@ -21,7 +22,7 @@ const inline = (t: string) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a h
   <section class:list={['band', `band--${tone}`, 'meer', `s-${size}`]} aria-labelledby={id}>
     <header class="meer-head">
       <span class="rule" aria-hidden="true"></span>
-      <h2 id={id}>{titel}</h2>
+      <h2 id={id}>{afbreekbaar(titel)}</h2>
       {intro && <p class="lede">{intro}</p>}
     </header>
     <div class="blokken" style={`--cols:${cols}`}>
@@ -37,11 +38,11 @@ const inline = (t: string) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a h
 
 <style>
   .s-m { padding-top: var(--space-l); }
-  .meer-head { display: grid; gap: 1rem; justify-items: start; max-width: 48rem; margin-bottom: var(--space-l); }
+  .meer-head { display: grid; gap: 1rem; justify-items: start; max-width: 48rem; min-width: 0; margin-bottom: var(--space-l); }
   .rule { width: 4rem; height: 2px; background: var(--orange); }
   .blok p :global(a) { color: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
   .blok p :global(a:hover) { color: var(--orange-deep); }
-  .meer-head h2 { font-size: clamp(2rem, 1rem + 2.6vw, 3.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1; color: var(--ink); text-wrap: balance; }
+  .meer-head h2 { font-size: clamp(2rem, 1rem + 2.6vw, 3.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1; color: var(--ink); text-wrap: balance; max-width: 100%; overflow-wrap: break-word; hyphens: manual; }
   .s-m .meer-head h2 { font-size: clamp(1.7rem, 1rem + 1.8vw, 2.7rem); }
   .meer-head .lede { color: var(--muted); max-width: 52ch; }
 

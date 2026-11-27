@@ -2,8 +2,10 @@
 // The orange close, same as the home page: huge two-line title left, text and actions right.
 import Icon from './Icon.astro';
 import { bedrijf } from '../data/site.mjs';
-interface Props { lines?: string[]; text?: string; href?: string; label?: string; staal?: boolean; second?: { href: string; label: string }; steps?: { t: string; d: string }[]; stepsTitle?: string }
+interface Props { blank?: boolean; lines?: string[]; text?: string; href?: string; label?: string; staal?: boolean; second?: { href: string; label: string }; steps?: { t: string; d: string }[]; stepsTitle?: string }
 const {
+  // open the main button in a new tab (an external site)
+  blank = false,
   lines = ['Vraag', 'uw prijs.'],
   text = 'Zeg welke producten en hoeveel. U krijgt snel een offerte, of eerst een staal.',
   href = '/offerte/',
@@ -28,7 +30,7 @@ const fit = `--fit: calc((100vw - 2 * var(--gutter)) / ${(longest * 0.62).toFixe
   <div class="side">
     <p>{text}</p>
     <div class="cta">
-      <a class="btn btn--blue" href={href}>{label} <Icon name="arrow" /></a>
+      <a class="btn btn--blue" href={href} target={blank ? '_blank' : undefined} rel={blank ? 'noopener' : undefined}>{label} <Icon name="arrow" /></a>
       {second ? <a class="btn btn--ghost" href={second.href}>{second.label}</a> : staal && <a class="btn btn--ghost" href="/offerte/?type=staal">Staal aanvragen</a>}
     </div>
     <p class="contact"><a href={`tel:${bedrijf.telefoonHref}`}>{bedrijf.telefoon}</a><a href={`mailto:${bedrijf.email}`}>{bedrijf.email}</a></p>

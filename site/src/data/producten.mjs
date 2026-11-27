@@ -502,5 +502,6 @@ export const producten = [
     ],
     specs: [['Druk', 'tot 1,5 bar'], ['Ontwerp', 'geregistreerd'], ['Begeleiding', 'van ontwerp tot installatie'], ['Meer info', 'normocare.net']],
     hoes: null, maatwerk: false, foto: 'normocare.jpg', fotoAlt: 'Binnenkant van een Normocare kamer met twee relaxzetels',
+    extern: { href: 'https://normocare.net/', label: 'Naar normocare.net' },
   },
 ];

@@ -8,7 +8,7 @@ export const categorieUrl = (c) => `/producten/${typeof c === 'string' ? c : c.s
 export const fotoUrl = (f) => (f ? `/img/producten/${f}` : null);
 
 /** Soft hyphen before the tail of long compound names, so they break as Positionerings-hulpstukken. */
-export const afbreekbaar = (naam) => naam.replace(/(?<=\p{L}{6})(hulpstukken|zitkussens?|kussens|matrassen)(?=\s|$)/gu, '\u00AD$1');
+export const afbreekbaar = (naam) => naam.replace(/(?<=\p{L}{6})(hulpstukken|zitkussens?|kussens|matrassen|bescherming|beschermer|producten)(?=[\s.,!?]|$)/gu, '\u00AD$1');
 
 export const perCategorie = (slug) => zichtbaar.filter((p) => p.categorie === slug);
 export const categorie = (slug) => categorieen.find((c) => c.slug === slug);

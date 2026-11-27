@@ -37,8 +37,17 @@ const jsonld = {
       {p.status === 'te-bevestigen' && <p class="note">Beschikbaarheid op aanvraag.</p>}
     </Fragment>
     <div class="head-cta">
-      <a class="btn" href={offerteUrl(p)}>Offerte voor dit product <Icon name="arrow" /></a>
-      {p.staal !== false && <a class="btn btn--ghost" href={offerteUrl(p, 'staal')}>Staal aanvragen</a>}
+      {p.extern ? (
+        <Fragment>
+          <a class="btn" href={p.extern.href} target="_blank" rel="noopener">{p.extern.label} <Icon name="arrow" /></a>
+          <a class="btn btn--ghost" href="/contact/">Contact</a>
+        </Fragment>
+      ) : (
+        <Fragment>
+          <a class="btn" href={offerteUrl(p)}>Offerte voor dit product <Icon name="arrow" /></a>
+          {p.staal !== false && <a class="btn btn--ghost" href={offerteUrl(p, 'staal')}>Staal aanvragen</a>}
+        </Fragment>
+      )}
     </div>
   </PageHead>
 
@@ -110,7 +119,7 @@ const jsonld = {
           {p.documenten.map((d: any) => (<li><a href={d.href}><Icon name="download" />{d.label}</a></li>))}
         </ul>
       )}
-      <a class="link-arrow fiche" href={offerteUrl(p, 'fiche')}>Technische fiche aanvragen <Icon name="arrow" /></a>
+      {!p.extern && <a class="link-arrow fiche" href={offerteUrl(p, 'fiche')}>Technische fiche aanvragen <Icon name="arrow" /></a>}
     </div>
   </div>
 
@@ -126,11 +135,15 @@ const jsonld = {
     </section>
   )}
 
-  <QuoteBand lines={['Vraag uw prijs voor', `${p.naam}.`]} href={offerteUrl(p)} />
+  {p.extern
+    ? <QuoteBand lines={['Meer over', `${p.naam}.`]} text={`Alle informatie over ${p.naam} vindt u op ${p.extern.href.replace(/^https?:\/\/|\/$/g, '')}. Vragen? Neem gerust contact op.`} href={p.extern.href} label={p.extern.label} blank second={{ href: '/contact/', label: 'Contact' }} steps={[]} />
+    : <QuoteBand lines={['Vraag uw prijs voor', `${p.naam}.`]} href={offerteUrl(p)} />}
 
   <div class="sticky-cta" data-sticky>
     <span><strong>{p.naam}</strong>{p.code && p.code !== p.naam && <span class="scode"> {p.code}</span>}</span>
-    <a class="btn btn--small" href={offerteUrl(p)}>Offerte aanvragen</a>
+    {p.extern
+      ? <a class="btn btn--small" href={p.extern.href} target="_blank" rel="noopener">{p.extern.label}</a>
+      : <a class="btn btn--small" href={offerteUrl(p)}>Offerte aanvragen</a>}
   </div>
 </Base>
 
@@ -200,6 +213,8 @@ const jsonld = {
   @supports (backdrop-filter: blur(1px)) { .sticky-cta { background: rgb(255 255 255 / 0.82); backdrop-filter: blur(14px) saturate(1.3); } }
   .sticky-cta.is-on { transform: none; }
   .sticky-cta strong { font-family: var(--display); font-stretch: 112%; font-weight: 650; letter-spacing: -0.02em; }
+  .sticky-cta > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sticky-cta .btn { flex-shrink: 0; }
   .sticky-cta .scode { font-size: var(--step--1); color: var(--muted); }
   @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .specs { position: static; } }
   @media (max-width: 480px) { .sticky-cta .scode { display: none; } }

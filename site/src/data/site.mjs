@@ -62,7 +62,8 @@ export const categorieen = [
     intro: 'Waterdicht, makkelijk te reinigen en ook los of op maat te bestellen.', beeld: 'mmc-210-pu-hoes.jpg' },
   { slug: 'meubelen', naam: 'MMC Meubelen', kort: 'Elektrische bedden, nachtkastjes, zetels, stoelen, kleerkasten en tafels.', intro: 'Meubelen voor de kamer in het woonzorgcentrum: elektrische bedden, nachtkastjes, zetels en stoelen, kleerkasten en tafels, afgewerkt in Sonoma Eik.', beeld: 'livorno-low.jpg', levering: ['Op aanvraag', 'vraag naar de levertermijn'] },
   { slug: 'corona', naam: 'Coronaproducten', kort: 'Mondmaskers en wasbare beschermingskleding.', intro: 'Mondmaskers type II en wasbare beschermingskleding: schorten, capuchons, overmouwen en overalls, gemaakt uit dezelfde waterbestendige en ademende stof als onze bedbescherming.', beeld: 'mmc-wasbare-schort-foto.jpg', levering: ['Op aanvraag', 'vraag naar de levertermijn'] },
-  { slug: 'normocare', naam: 'Normobarische kamer', kort: 'Normocare: normobarische kamers voor herstel en welzijn.', intro: 'Een normobarische kamer is een comfortabele ruimte onder licht verhoogde druk. MMC biedt de kamers van Normocare aan.', beeld: 'normocare.jpg', levering: ['Op aanvraag', 'vraag naar de levertermijn'] },
+  { slug: 'normocare', naam: 'Normobarische kamer', kort: 'Normocare: normobarische kamers voor herstel en welzijn.', intro: 'Een normobarische kamer is een comfortabele ruimte onder licht verhoogde druk. MMC biedt de kamers van Normocare aan.', beeld: 'normocare.jpg', levering: ['Op aanvraag', 'vraag naar de levertermijn'],
+    extern: { href: 'https://normocare.net/', label: 'Naar normocare.net' } },
 ];
 
 // Category slugs used earlier on the preview, mapped to the current one. Redirects for the

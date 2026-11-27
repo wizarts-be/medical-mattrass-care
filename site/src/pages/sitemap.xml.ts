@@ -2,7 +2,7 @@ import { categorieen, perCategorie, zichtbaar, productUrl, categorieUrl } from '
 
 export function GET({ site }: { site: URL }) {
   const paths = [
-    '/', '/producten/', '/mmc-210-pu-hoes/', '/maatwerk/', '/kwaliteit/', '/over-mmc/', '/offerte/', '/contact/',
+    '/', '/producten/', '/mmc-210-pu-hoes/', '/matras-op-maat/', '/kwaliteit/', '/over-mmc/', '/offerte/', '/contact/',
     ...categorieen.filter((c) => perCategorie(c.slug).length).map(categorieUrl),
     ...zichtbaar.filter((p) => !p.eigenPagina).map(productUrl),
   ];

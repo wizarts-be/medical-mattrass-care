@@ -2,13 +2,15 @@
 // The orange close, same as the home page: huge two-line title left, text and actions right.
 import Icon from './Icon.astro';
 import { bedrijf } from '../data/site.mjs';
-interface Props { lines?: string[]; text?: string; href?: string; label?: string; staal?: boolean; steps?: { t: string; d: string }[]; stepsTitle?: string }
+interface Props { lines?: string[]; text?: string; href?: string; label?: string; staal?: boolean; second?: { href: string; label: string }; steps?: { t: string; d: string }[]; stepsTitle?: string }
 const {
   lines = ['Vraag', 'uw prijs.'],
   text = 'Zeg welke producten en hoeveel. U krijgt snel een offerte, of eerst een staal.',
   href = '/offerte/',
   label = 'Offerte aanvragen',
   staal = true,
+  // a second button in place of "Staal aanvragen"
+  second,
   // pass steps={[]} to hide the panel (e.g. a page that already explains its process)
   steps = [
     { t: 'Zeg wat u zoekt', d: 'Welke producten, welke maten en hoeveel. Een bestelcode uit de catalogus helpt, maar hoeft niet.' },
@@ -17,14 +19,17 @@ const {
   ],
   stepsTitle = 'Zo werkt het',
 } = Astro.props;
+// Long product names ("Verzorgingskussen") must fit the screen: cap the size by the longest word.
+const longest = Math.max(...lines.join(' ').split(/\s+/).map((w) => w.length + 1));
+const fit = `--fit: calc((100vw - 2 * var(--gutter)) / ${(longest * 0.62).toFixed(2)})`;
 ---
 <section class:list={['qband', { 'has-steps': steps.length > 0 }]} aria-label={lines.join(' ')} data-qband>
-  <h2>{lines.map((l, i) => (<span class="ln" style={`--i:${i}`}><span>{l}</span></span>))}</h2>
+  <h2 style={fit}>{lines.map((l, i) => (<span class="ln" style={`--i:${i}`}><span>{l}</span></span>))}</h2>
   <div class="side">
     <p>{text}</p>
     <div class="cta">
       <a class="btn btn--blue" href={href}>{label} <Icon name="arrow" /></a>
-      {staal && <a class="btn btn--ghost" href="/offerte/?type=staal">Staal aanvragen</a>}
+      {second ? <a class="btn btn--ghost" href={second.href}>{second.label}</a> : staal && <a class="btn btn--ghost" href="/offerte/?type=staal">Staal aanvragen</a>}
     </div>
     <p class="contact"><a href={`tel:${bedrijf.telefoonHref}`}>{bedrijf.telefoon}</a><a href={`mailto:${bedrijf.email}`}>{bedrijf.email}</a></p>
   </div>
@@ -46,7 +51,7 @@ const {
 
 <style>
   .qband { background: var(--orange); color: var(--ink); padding: var(--space-2xl) var(--gutter); display: grid; gap: var(--space-m); justify-items: start; }
-  h2 { font-size: clamp(3.2rem, 1rem + 7vw, 8.5rem); font-stretch: 112%; font-weight: 700; letter-spacing: -0.055em; line-height: 0.88; color: var(--ink); }
+  h2 { font-size: min(clamp(3.2rem, 1rem + 7vw, 8.5rem), var(--fit)); font-stretch: 112%; font-weight: 700; letter-spacing: -0.055em; line-height: 0.88; color: var(--ink); }
   .ln { display: block; overflow: hidden; padding-bottom: 0.07em; margin-bottom: -0.07em; }
   .ln > span { display: block; }
   @media (prefers-reduced-motion: no-preference) {

@@ -18,7 +18,7 @@ const eigenschappen = [
   { t: 'Ondoordringbaar, toch ademend', d: 'Water en urine blijven buiten, waterdamp kan weg: 600 g/m² per 24 uur.' },
   { t: 'Bacterie- en schimmelresistent', d: 'MRSA-bestendig, getest volgens ATCC #6538 en ASTM G 21-96.' },
   { t: 'Geen naden in de ligvlakken', d: 'Niets waar vuil of vocht in kan blijven zitten.' },
-  { t: 'Verborgen rits met L-sluiting', d: 'In dezelfde kleur als de hoes. Makkelijk af te ritsen voor de was.' },
+  { t: 'Verborgen rits met L-sluiting', d: 'Een matrashoes met rits in dezelfde kleur als de hoes. Makkelijk af te ritsen voor de was.' },
   { t: 'Bi-elastisch weefsel', d: 'Volgt de matras zonder plooien.' },
   { t: 'Oeko-Tex standaard 100', d: 'Polyurethaan op een weefsel van 100% polyester.' },
 ];
@@ -43,18 +43,18 @@ const onderhoud = [
 ];
 const middelen = ontsmetting.split(/,\s*/);
 ---
-<Base title="MMC 210 PU-hoes" description="De MMC 210 PU-hoes: MRSA-bestendig, wasbaar op 95 °C, steriliseerbaar tot 115 °C, brandnorm CRIB 5, Oeko-Tex standaard 100. Technische fiche en onderhoud.">
+<Base title="Waterdichte matrashoes voor de zorg | Medical Mattress Care" description="De MMC 210 PU is een waterdichte matrashoes met verborgen rits, wasbaar op 95 °C en steriliseerbaar tot 115 °C. Ook op maat. Vraag een staal aan.">
   <PageHead
-    title="De hoes die"
+    title="De matrashoes die"
     accent="alles aankan."
-    lede="De MMC 210 PU-hoes: polyurethaan op een bi-elastisch weefsel. Standaard op onze matrassen en de meeste hulpstukken, en los te bestellen op maat."
+    lede="Een optimale hygiëne en een lange levensduur van uw matras beginnen bij de juiste bescherming. De MMC 210 is een waterdichte matrashoes voor de zorg, uitgevoerd in ademend, kookwasbaar PU-materiaal. Zo houdt de hoes vocht en vuil effectief tegen, zonder in te boeten op het comfort van de patiënt."
     crumbs={[{ label: 'De hoes' }]}
     tone="image"
     image={{ src: '/img/beeld/hero-2560.webp', mobile: '/img/beeld/hero-1280.webp', alt: '' }}
   >
     <div class="head-cta">
       <a class="btn btn--light" href={offerteUrl({ code: 'MMC 210 PU-hoes' })}>Hoezen op maat aanvragen <Icon name="arrow" /></a>
-      <a class="btn btn--ghost-light" href={offerteUrl({ code: 'MMC 210 PU-hoes' }, 'staal')}>Staal van de stof</a>
+      <a class="btn btn--ghost-light" href="/producten/hoezen/">Bekijk al onze hoezen</a>
     </div>
     <dl class="kern">
       {kern.map((k) => (<div><dt>{k.v}</dt><dd>{k.l}</dd></div>))}
@@ -136,7 +136,7 @@ const middelen = ontsmetting.split(/,\s*/);
     </div>
   </section>
 
-  <QuoteBand lines={['Hoezen', 'op maat.']} text="De MMC 210 PU-hoes past ook op uw bestaande matrassen. Geef de maten door, of vraag eerst een staal van de stof." href={offerteUrl({ code: 'MMC 210 PU-hoes' })} label="Hoezen aanvragen" steps={[
+  <QuoteBand lines={['Hoezen', 'op maat.']} text="De MMC 210 PU-hoes past ook op uw bestaande matrassen. Geef de maten door, of vraag eerst een staal van de stof." href={offerteUrl({ code: 'MMC 210 PU-hoes' })} label="Hoezen aanvragen" second={{ href: '/producten/hoezen/', label: 'Bekijk al onze hoezen' }} steps={[
     { t: 'Geef de maten door', d: 'Lengte, breedte en hoogte van de matras of het hulpstuk, en hoeveel hoezen u nodig hebt.' },
     { t: 'Vraag eerst een staal', d: 'Voel en test de stof zelf voor u bestelt.' },
     { t: 'U krijgt snel een offerte', d: 'Op maat van uw aantallen. Vragen? Bel of mail ons rechtstreeks.' },

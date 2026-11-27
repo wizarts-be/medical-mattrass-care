@@ -31,8 +31,8 @@ const cols = n <= 4 ? n : n % 3 === 0 ? 3 : 4;
 const rest = (n - 1) % cols;
 const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full row
 ---
-<Base title={c.naam} description={`${c.naam} van Medical Mattress Care. ${c.intro}`}>
-  <PageHead title={c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, { label: c.naam }]} compact split>
+<Base title={c.metaTitel ?? c.naam} description={c.metaBeschrijving ?? `${c.naam} van Medical Mattress Care. ${c.intro}`}>
+  <PageHead title={c.titel ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, { label: c.naam }]} compact split>
     <dl class="facts">
       {feiten.map(([k, v, s]) => (<div><dt>{k}</dt><dd><strong>{v}</strong>{s && <span>{s}</span>}</dd></div>))}
     </dl>
@@ -44,7 +44,7 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
       {items.map((p, i) => (
         <ProductCard
           p={p}
-          headingLevel="h2"
+          headingLevel="h3"
           variant={n <= 2 || (i === 0 && leadSpan > 1) ? 'feature' : 'card'}
           style={`--i:${i};${i === 0 && leadSpan > 1 ? `grid-column: span ${leadSpan}` : ''}`}
         />

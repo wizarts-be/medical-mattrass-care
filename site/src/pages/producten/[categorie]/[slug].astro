@@ -7,7 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import QuoteBand from '../../../components/QuoteBand.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { productTekst } from '../../../lib/teksten';
-import { zichtbaar, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl } from '../../../lib/catalogus.mjs';
+import { zichtbaar, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
 import { bedrijf } from '../../../data/site.mjs';
 
 export function getStaticPaths() {
@@ -99,7 +99,7 @@ const jsonld = {
           </a>
         )}
         {p.maatwerk && (
-          <a class="badge badge--orange" href="/maatwerk/">
+          <a class="badge badge--orange" href="/matras-op-maat/">
             <strong>Maatwerk mogelijk</strong><span>Andere maat of opbouw? Wij maken het voor u.</span>
           </a>
         )}
@@ -119,7 +119,7 @@ const jsonld = {
   {verwant.length > 0 && (
     <section class="band band--sheet related" aria-labelledby="verwant">
       <div class="split-head">
-        <h2 id="verwant" class="title-xl">Ook in {c.naam.toLowerCase()}.</h2>
+        <h2 id="verwant" class="title-xl">Ook in {afbreekbaar(c.naam.toLowerCase())}.</h2>
         <a class="link-arrow" href={categorieUrl(c)}>Alle {c.naam.toLowerCase()} <Icon name="arrow" /></a>
       </div>
       <ul class="grid-cards">{verwant.map((x) => <ProductCard p={x} />)}</ul>

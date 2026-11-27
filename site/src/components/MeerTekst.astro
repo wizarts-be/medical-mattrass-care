@@ -13,6 +13,9 @@ interface Props {
 const { titel, intro, blokken, tone = 'white', id = 'meer', size = 'l' } = Astro.props;
 // three blocks sit in one row; two or four read better as pairs
 const cols = blokken.length === 3 ? 3 : Math.min(blokken.length, 2);
+// Text may hold links as [label](/url); everything else is escaped.
+const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const inline = (t: string) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
 ---
 {blokken.length > 0 && (
   <section class:list={['band', `band--${tone}`, 'meer', `s-${size}`]} aria-labelledby={id}>
@@ -25,7 +28,7 @@ const cols = blokken.length === 3 ? 3 : Math.min(blokken.length, 2);
       {blokken.map((b) => (
         <div class="blok">
           <h3>{b.kop}</h3>
-          <p>{b.tekst}</p>
+          <p set:html={inline(b.tekst)} />
         </div>
       ))}
     </div>
@@ -36,6 +39,8 @@ const cols = blokken.length === 3 ? 3 : Math.min(blokken.length, 2);
   .s-m { padding-top: var(--space-l); }
   .meer-head { display: grid; gap: 1rem; justify-items: start; max-width: 48rem; margin-bottom: var(--space-l); }
   .rule { width: 4rem; height: 2px; background: var(--orange); }
+  .blok p :global(a) { color: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+  .blok p :global(a:hover) { color: var(--orange-deep); }
   .meer-head h2 { font-size: clamp(2rem, 1rem + 2.6vw, 3.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1; color: var(--ink); text-wrap: balance; }
   .s-m .meer-head h2 { font-size: clamp(1.7rem, 1rem + 1.8vw, 2.7rem); }
   .meer-head .lede { color: var(--muted); max-width: 52ch; }

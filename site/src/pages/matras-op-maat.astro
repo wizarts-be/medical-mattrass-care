@@ -19,9 +19,12 @@ const stappen = [
 ];
 const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex', 'mmc-cg-02', 'mmc-zp-05', 'mmc-km-14'].includes(p.slug));
 ---
-<Base title="Maatwerk" description="Medische matrassen, kussens en hulpstukken op maat. Medical Mattress Care maakt ze in de opbouw en maat die uw instelling nodig heeft.">
-  <PageHead title="Zit het er niet bij?" accent="Wij maken het." lede="MMC levert matrassen, kussens en hulpstukken in opbouw en maat naar uw wens. In ons eigen Vlaams productiehuis." crumbs={[{ label: 'Maatwerk' }]}>
-    <a class="btn" href="/offerte/?type=maatwerk">Maatwerk aanvragen <Icon name="arrow" /></a>
+<Base title="Medische matras op maat laten maken | Medical Mattress Care" description="Laat uw medische matras, kussen of zitkussen op maat maken in ons eigen productiehuis. U geeft de maten, wij stellen schuim en hoes voor. Vraag uw offerte.">
+  <PageHead title="Medische matrassen en kussens" accent="op maat" lede="Niet elk bed of elke rolstoel heeft een standaardmaat, en niet elke zorgsituatie vraagt dezelfde steun. Daarom maken we uw medische matras op maat, net als kussens en zitkussens. U geeft ons de maten, wij zoeken het schuim en de hoes die erbij passen." crumbs={[{ label: 'Maatwerk' }]}>
+    <div class="head-cta">
+      <a class="btn" href="/offerte/?type=maatwerk">Vraag een offerte aan <Icon name="arrow" /></a>
+      <a class="btn btn--ghost" href="/producten/">Bekijk onze producten</a>
+    </div>
   </PageHead>
 
   <section class="band band--white build" aria-labelledby="opbouw">
@@ -29,20 +32,20 @@ const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex'
       <img src="/img/beeld/bed-layers.webp" alt="Een matras uit elkaar gehaald in lagen: hoes, traagschuim en koudschuim" width="1600" height="1000" loading="lazy" />
     </figure>
     <div class="build-copy">
-      <h2 id="opbouw" class="title-xl">U kiest de maat.<br />Wij de opbouw.</h2>
-      <p>Lengte, breedte en dikte. Koudschuim, traagschuim en hun densiteit. En de hoes die erbij past. Wij stellen voor wat werkt voor wie erop ligt of zit.</p>
+      <h2 id="opbouw" class="title-xl">Een matras op maat, van kern tot hoes</h2>
+      <p>Een goede matras is meer dan één blok schuim. Elke laag heeft een eigen taak: het koudschuim onderaan geeft steun, de comfortlaag verdeelt de druk en de hoes beschermt en is makkelijk te reinigen. Omdat we alles zelf maken, stemmen we elke laag af op de maten én op de zorgsituatie. Zo krijgt u een matras die precies past en doet wat nodig is.</p>
     </div>
   </section>
 
   <section class="band band--tall band--sheet" aria-labelledby="wat">
-    <h2 id="wat" class="title-xl what-title">Wat kan op maat.</h2>
+    <h2 id="wat" class="title-xl what-title">Wat kunnen we op maat maken?</h2>
     <dl class="ruled">
       {wat.map((w) => (<div><dt>{w.t}</dt><dd>{w.d}</dd></div>))}
     </dl>
   </section>
 
   <section class="band band--tall band--ink" aria-labelledby="zo">
-    <h2 id="zo" class="title-xl steps-title">Zo werkt het.</h2>
+    <h2 id="zo" class="title-xl steps-title">Zo maakt u een matras op maat</h2>
     <ol class="steps">
       <span class="steps-line" aria-hidden="true"></span>
       {stappen.map((s, i) => (
@@ -63,10 +66,11 @@ const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex'
     <ul class="grid-cards">{voorbeelden.map((p) => <ProductCard p={p} />)}</ul>
   </section>
 
-  <QuoteBand steps={[]} lines={['Stuur ons', 'uw maten.']} text="Lengte, breedte, dikte en het gebruik. Wij komen terug met een opbouw en een prijs." href="/offerte/?type=maatwerk" label="Maatwerk aanvragen" />
+  <QuoteBand steps={[]} lines={['Vraag uw matras of kussen', 'op maat aan.']} text="Niet zeker van de maten of de opbouw? Geen probleem. Vertel ons wat u nodig hebt, dan zoeken we samen naar de beste oplossing. U krijgt van ons een voorstel en een prijs." href="/offerte/?type=maatwerk" label="Vraag een offerte aan" />
 </Base>
 
 <style>
+  .head-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .build { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--space-l) var(--space-xl); align-items: center; padding-top: 0; }
   .layers { margin-left: calc(var(--gutter) * -1); }
   .layers img { width: 100%; height: auto; }

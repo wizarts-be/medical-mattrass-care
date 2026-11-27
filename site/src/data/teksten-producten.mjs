@@ -179,11 +179,11 @@ export const productTeksten = {
     { kop: 'Een extra laag zekerheid', tekst: 'Combineer de onderlegger met een matras in de MMC 210 PU-hoes, die zelf ondoordringbaar is voor vocht. Zo heeft u twee lagen bescherming en blijft de matras langer in goede staat. Vraag een staal of offerte aan via de knoppen bovenaan.' },
   ],
 
-  // ───────── Babywaskussens en kindermatrassen ─────────
+  // ───────── Verzorgingskussens en kindermatrassen ─────────
   'mmc-bwk-13': [
-    { kop: 'Veilig verzorgen op de commode', tekst: 'Het MMC babywaskussen is een verzorgingskussen voor op de verzorgingstafel, in een kraamafdeling, kinderopvang of thuis. Het brandvertragende schuim geeft een stevige, comfortabele ondergrond bij het verschonen en wassen. Blijf bij het verzorgen wel altijd bij het kind.' },
+    { kop: 'Veilig verzorgen op de commode', tekst: 'Het MMC Verzorgingskussen, ook babywaskussen genoemd, ligt op de verzorgingstafel, in een kraamafdeling, kinderopvang of thuis. Het brandvertragende schuim geeft een stevige, comfortabele ondergrond bij het verschonen en wassen. Blijf bij het verzorgen wel altijd bij het kind.' },
     { kop: 'Snel schoon na elke beurt', tekst: 'Bij het verschonen komt een waskussen vaak in contact met water en vocht. De MMC 210 PU-hoes is waterdicht en u reinigt ze met de gebruikelijke ontsmettingsmiddelen. Dankzij de L-sluiting ritst u de hoes snel af voor de was.' },
-    { kop: 'Op maat van uw verzorgingstafel', tekst: 'Heeft uw verzorgingstafel een andere afmeting, dan maakt MMC het waskussen op maat. Vermeld de maat in uw offerteaanvraag, dan krijgt u een passend voorstel.' },
+    { kop: 'Op maat van uw verzorgingstafel', tekst: 'Heeft uw verzorgingstafel een andere afmeting, dan maakt MMC het verzorgingskussen op maat. Vermeld de maat in uw offerteaanvraag, dan krijgt u een passend voorstel.' },
   ],
   'mmc-km-14': [
     { kop: 'Een kindermatras voor de zorg', tekst: 'De MMC kindermatras past in een standaard kinderbed of box van 120 x 60 cm. Ze is bedoeld voor kinderopvang, pediatrie en gezinnen die een hygiënische matras zoeken. Het brandvertragende schuim geeft een stevige ondergrond voor een kleine slaper.' },

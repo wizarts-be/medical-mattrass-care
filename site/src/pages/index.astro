@@ -18,11 +18,11 @@ const naamVan = (slug: string) => categorieen.find((c) => c.slug === slug)!.naam
 const n = (...slugs: string[]) => slugs.reduce((a, s) => a + perCategorie(s).length, 0);
 const reeks = [
   { slug: 'matrassen', naam: naamVan('matrassen'), picto: 'mattress', top: 'MMC V10', specs: [['Opbouw', '10 cm CMHR 40 + 5 cm Visco 50'], ['Maten', '90 tot 180 × 200 cm'], ['Hoes', 'MMC 210 PU']], n: n('matrassen') },
-  { slug: 'positionering', naam: naamVan('positionering'), picto: 'cylinder', top: 'MMC CK 01 · CG 02 · HR 03', specs: [['Schuim', 'visco 45 tot 50 kg/m³'], ['Maten', '50 × 10 tot 50 × 20 cm'], ['Ook', 'kussens met bolletjes']], n: n('positionering') },
+  { slug: 'positioneringskussens', naam: naamVan('positioneringskussens'), picto: 'cylinder', top: 'MMC CK 01 · CG 02 · HR 03', specs: [['Schuim', 'traagschuim 45 tot 50 kg/m³'], ['Maten', '50 × 10 tot 50 × 20 cm'], ['Ook', 'kussens met bolletjes']], n: n('positioneringskussens') },
   { slug: 'zitkussens', naam: naamVan('zitkussens'), picto: 'seat', top: 'MMC R3DV 07', specs: [['Schuim', 'gegoten Visco 60'], ['Vorm', 'met abductieheuvel'], ['Hoes', '210 PU met watergordijn']], n: n('zitkussens') },
   { slug: 'hoofdkussens', naam: naamVan('hoofdkussens'), picto: 'pillow', top: 'MMC PUP 23', specs: [['Maat', '60 × 60 cm, 700 g'], ['Vulling', 'holle vezel'], ['Hoes', 'MMC 120 PU, afneembaar']], n: n('hoofdkussens') },
-  { slug: 'dekbedden', naam: naamVan('dekbedden'), picto: 'duvet', top: 'MMC Bicolor', specs: [['Maat', '220 × 150 cm'], ['Vulling', '300 g/m² Neotherm'], ['Onderhoud', 'wasbaar op 40 °C']], n: n('dekbedden') },
-  { slug: 'bescherming', naam: naamVan('bescherming'), picto: 'panels', top: 'MMC FO 10', specs: [['Maat', '3 × 60 × 60 cm'], ['Schuim', '7 cm CMHR 25'], ['Gebruik', 'naast het bed, bij evacuatie']], n: n('bescherming') },
+  { slug: 'wasbare-dekbedden', naam: naamVan('wasbare-dekbedden'), picto: 'duvet', top: 'MMC Bicolor', specs: [['Maat', '220 × 150 cm'], ['Vulling', '300 g/m² Neotherm'], ['Onderhoud', 'wasbaar op 40 °C']], n: n('wasbare-dekbedden') },
+  { slug: 'valbescherming', naam: naamVan('valbescherming'), picto: 'panels', top: 'MMC FO 10', specs: [['Maat', '3 × 60 × 60 cm'], ['Schuim', '7 cm CMHR 25'], ['Gebruik', 'naast het bed, bij evacuatie']], n: n('valbescherming') },
 ] as const;
 const overige = categorieen.filter((c) => !reeks.some((r) => r.slug === c.slug) && c.slug !== 'zitkussens' && perCategorie(c.slug).length);
 
@@ -52,8 +52,8 @@ const certificaten = [
 ];
 ---
 <Base
-  title="Medical Mattress Care BV"
-  description="Medische matrassen, visco matrassen, kussens en positioneringshulpstukken voor woonzorgcentra en ziekenhuizen. Uit stock, op maat, Vlaams sinds 2005. Vraag uw offerte aan."
+  title="Medische matrassen en kussens | Medical Mattress Care"
+  description="Medische matrassen, kussens en hulpstukken met een waterdichte hoes, uit eigen Vlaamse productie sinds 2005."
   bodyClass="home"
 >
   <!-- 1 · Hero -->
@@ -64,17 +64,17 @@ const certificaten = [
     </picture>
     <div class="hero-inner">
       <div class="hero-text">
-        <h1 id="hero-title"><span class="line"><span>Slimme druk,</span></span><span class="line"><em>meer hygiëne.</em></span></h1>
-        <p class="hero-lede">Medische matrassen, kussens en hulpstukken voor de zorg. Uit stock, op maat, Vlaams sinds {bedrijf.opgericht}.</p>
+        <h1 id="hero-title"><span class="line"><span>Medische matrassen</span></span><span class="line"><span>en kussens voor de</span></span><span class="line"><em>professionele zorg</em></span></h1>
+        <p class="hero-lede">Compromisloze kwaliteit voor de veeleisende zorgomgeving. Onze hygiënische, slijtvaste en drukverlagende slaapsystemen zijn specifiek ontwikkeld voor een veilige en comfortabele zorg.</p>
         <div class="hero-cta">
           <a class="btn btn--light" href="/offerte/">Offerte aanvragen <Icon name="arrow" /></a>
           <a class="btn btn--ghost-light" href="/producten/">Bekijk het gamma</a>
         </div>
       </div>
       <ul class="hero-facts">
-        <li><strong>95 °C</strong><span>wasbare hoes</span></li>
-        <li><strong>MRSA</strong><span>bestendige PU</span></li>
-        <li><strong>{bedrijf.opgericht}</strong><span>Vlaams familiebedrijf</span></li>
+        <li><strong>Maatwerk</strong><span>In elke afmeting gemaakt</span></li>
+        <li><strong>Op stock</strong><span>snel geleverd</span></li>
+        <li><strong>Eigen productie</strong><span>gemaakt in Vlaanderen</span></li>
       </ul>
     </div>
   </section>
@@ -95,8 +95,8 @@ const certificaten = [
     </div>
     <section class="unmake" id="v10" aria-labelledby="v10-title" data-press>
       <div class="unmake-head">
-        <h2 id="v10-title">De MMC V10,<br />laag per laag.</h2>
-        <p>Een van onze toppers. In vier breedtes, van 90 tot 180 cm.</p>
+        <h2 id="v10-title">MMC V10, onze meest gekozen medische matras</h2>
+        <p>Stevig waar het moet, zacht waar het lichaam drukt. Verkrijgbaar in vier breedtes, van 90 tot 180 cm.</p>
         {v10 && <a class="link-arrow" href={productUrl(v10)}>Specificaties en bestelcodes <Icon name="arrow" /></a>}
         <p class="hint" data-hint><span class="dot"></span><span class="fine">Druk met uw muis op de matras</span><span class="coarse">Tik op de matras</span></p>
       </div>
@@ -112,7 +112,7 @@ const certificaten = [
     <div class="range-pin">
       <div class="range-head">
         <h2 id="gamma-title">Het gamma.</h2>
-        <p>{zichtbaar.length} producten voor de zorg, in {categorieen.filter((c) => perCategorie(c.slug).length).length} families. Zoek op product, vraag uw prijs.</p>
+        <p>Alles voor een goed en hygiënisch bed, van matras tot hoofdkussen. Kies een product of vraag meteen uw prijs.</p>
       </div>
       <div class="rail-viewport">
         <ol class="rail" data-rail>
@@ -299,7 +299,7 @@ const certificaten = [
     padding: var(--space-xl) var(--gutter) clamp(2rem, 6vh, 4rem);
   }
   .hero-text { display: grid; justify-items: start; gap: 1.5rem; }
-  .hero h1 { color: var(--white); font-size: clamp(3rem, 1rem + 5.4vw, 7rem); font-stretch: 112%; font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; }
+  .hero h1 { color: var(--white); font-size: clamp(2.6rem, 1rem + 4vw, 5.6rem); font-stretch: 112%; font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; }
   .line { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
   .line > * { display: block; }
   @media (min-width: 901px) { .hero .line { white-space: nowrap; } }

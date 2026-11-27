@@ -50,7 +50,7 @@ const dark = tone !== 'light';
         <slot name="above" />
         <h1 style={fit}>
           <span class="rise"><span>{titleH}</span></span>
-          {accentH && <span class="rise" style="--i:1"><em>{accentH}</em></span>}
+          {accentH && <Fragment>{' '}<span class="rise" style="--i:1"><em>{accentH}</em></span></Fragment>}
         </h1>
         {lede && <p class="lede rise-after">{lede}</p>}
         <slot name="below" />

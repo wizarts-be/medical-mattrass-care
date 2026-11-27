@@ -114,7 +114,7 @@ const jsonld = {
     </div>
   </div>
 
-  <MeerTekst titel={`Meer over de ${p.naam}.`} blokken={meer} size="m" tone="white" />
+  <MeerTekst titel={`Meer over ${p.naam}.`} blokken={meer} size="m" tone="white" />
 
   {verwant.length > 0 && (
     <section class="band band--sheet related" aria-labelledby="verwant">
@@ -126,7 +126,7 @@ const jsonld = {
     </section>
   )}
 
-  <QuoteBand lines={['Vraag uw prijs', `voor de ${p.naam}.`]} href={offerteUrl(p)} />
+  <QuoteBand lines={['Vraag uw prijs voor', `${p.naam}.`]} href={offerteUrl(p)} />
 
   <div class="sticky-cta" data-sticky>
     <span><strong>{p.naam}</strong>{p.code && p.code !== p.naam && <span class="scode"> {p.code}</span>}</span>

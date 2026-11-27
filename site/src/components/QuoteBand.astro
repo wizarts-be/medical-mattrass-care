@@ -24,7 +24,7 @@ const longest = Math.max(...lines.join(' ').split(/\s+/).map((w) => w.length + 1
 const fit = `--fit: calc((100vw - 2 * var(--gutter)) / ${(longest * 0.62).toFixed(2)})`;
 ---
 <section class:list={['qband', { 'has-steps': steps.length > 0 }]} aria-label={lines.join(' ')} data-qband>
-  <h2 style={fit}>{lines.map((l, i) => (<span class="ln" style={`--i:${i}`}><span>{l}</span></span>))}</h2>
+  <h2 style={fit}>{lines.map((l, i) => (<Fragment>{i > 0 && ' '}<span class="ln" style={`--i:${i}`}><span>{l}</span></span></Fragment>))}</h2>
   <div class="side">
     <p>{text}</p>
     <div class="cta">

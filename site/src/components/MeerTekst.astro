@@ -42,7 +42,9 @@ const inline = (t: string) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a h
   .rule { width: 4rem; height: 2px; background: var(--orange); }
   .blok p :global(a) { color: inherit; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
   .blok p :global(a:hover) { color: var(--orange-deep); }
-  .meer-head h2 { font-size: clamp(2rem, 1rem + 2.6vw, 3.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1; color: var(--ink); text-wrap: balance; max-width: 100%; overflow-wrap: break-word; hyphens: manual; }
+  .meer-head h2 { font-size: clamp(2rem, 1rem + 2.6vw, 3.6rem); font-weight: 700; letter-spacing: -0.045em; line-height: 1; color: var(--ink); text-wrap: balance; max-width: 100%; overflow-wrap: break-word; hyphens: none; }
+  /* only on phones may a long compound break at its soft hyphen */
+  @media (max-width: 380px) { .meer-head h2 { hyphens: manual; } }
   .s-m .meer-head h2 { font-size: clamp(1.7rem, 1rem + 1.8vw, 2.7rem); }
   .meer-head .lede { color: var(--muted); max-width: 52ch; }
 

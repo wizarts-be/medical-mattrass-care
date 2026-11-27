@@ -6,7 +6,7 @@ import QuoteBand from '../../../components/QuoteBand.astro';
 import Icon from '../../../components/Icon.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { categorieTekst } from '../../../lib/teksten';
-import { categorieen, perCategorie, categorieUrl } from '../../../lib/catalogus.mjs';
+import { categorieen, perCategorie, categorieUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
 
 export function getStaticPaths() {
   return categorieen.filter((c) => perCategorie(c.slug).length).map((c) => ({ params: { categorie: c.slug }, props: { c } }));
@@ -58,7 +58,7 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
     <h2 id="andere" class="title-xl">Ook in het gamma.</h2>
     <ul>
       {andere.map((x) => { const k = perCategorie(x.slug).length; return (
-        <li><a href={categorieUrl(x)}><span class="nm">{x.naam.replace(/(?<=\p{L}{6})(kussens|hulpstukken)/u, '\u00AD$1')}</span><span class="n">{k} {k === 1 ? 'product' : 'producten'} <Icon name="arrow" /></span></a></li>
+        <li><a href={categorieUrl(x)}><span class="nm">{afbreekbaar(x.naam)}</span><span class="n">{k} {k === 1 ? 'product' : 'producten'} <Icon name="arrow" /></span></a></li>
       ); })}
     </ul>
   </nav>

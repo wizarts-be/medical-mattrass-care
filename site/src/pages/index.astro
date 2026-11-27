@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Pictogram from '../components/Pictogram.astro';
 import { bedrijf } from '../data/site.mjs';
-import { categorieen, categorieUrl, perCategorie, zichtbaar, toppers, productUrl } from '../lib/catalogus.mjs';
+import { categorieen, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
 
 const v10 = toppers.find((p) => p.slug === 'mmc-v10');
 const lagen = [
@@ -112,7 +112,7 @@ const certificaten = [
     <div class="range-pin">
       <div class="range-head">
         <h2 id="gamma-title">Het gamma.</h2>
-        <p>{zichtbaar.length} producten voor de zorg, in zes families. Zoek op product, vraag uw prijs.</p>
+        <p>{zichtbaar.length} producten voor de zorg, in {categorieen.filter((c) => perCategorie(c.slug).length).length} families. Zoek op product, vraag uw prijs.</p>
       </div>
       <div class="rail-viewport">
         <ol class="rail" data-rail>
@@ -121,7 +121,7 @@ const certificaten = [
               <a href={categorieUrl(r.slug)}>
                 <span class="sheet-top"><span class="sheet-no">{String(i + 1).padStart(2, '0')}</span><span class="sheet-n">{r.n} {r.n === 1 ? 'product' : 'producten'}</span></span>
                 <span class="sheet-picto"><Pictogram name={r.picto} /></span>
-                <strong class="sheet-name">{r.naam}</strong>
+                <strong class="sheet-name">{afbreekbaar(r.naam)}</strong>
                 <span class="sheet-top-product">{r.top}</span>
                 <dl class="sheet-specs">
                   {r.specs.map(([k, v]) => (<div><dt>{k}</dt><dd>{v}</dd></div>))}
@@ -363,11 +363,11 @@ const certificaten = [
   .rail-viewport { overflow: visible; }
   .rail { list-style: none; padding: 0 var(--gutter); display: flex; gap: clamp(0.75rem, 1.4vw, 1.25rem); width: max-content; will-change: transform; }
   .sheet { width: clamp(17rem, 24vw, 22rem); flex: none; display: grid; }
-  .sheet a { position: relative; display: grid; grid-template-rows: auto auto auto auto 1fr auto; gap: 0.5rem; height: 100%; padding: 1.25rem 1.4rem 1.4rem; background: var(--white); color: var(--ink); text-decoration: none; transition: background-color 0.4s var(--ease-out), color 0.4s var(--ease-out); }
+  .sheet a { min-width: 0; position: relative; display: grid; grid-template-rows: auto auto auto auto 1fr auto; gap: 0.5rem; height: 100%; padding: 1.25rem 1.4rem 1.4rem; background: var(--white); color: var(--ink); text-decoration: none; transition: background-color 0.4s var(--ease-out), color 0.4s var(--ease-out); }
   .sheet-top { display: flex; justify-content: space-between; font-size: var(--step--1); color: var(--muted); font-variant-numeric: tabular-nums; }
   .sheet-no { font-weight: 500; color: var(--orange-deep); }
   .sheet-picto { display: block; color: var(--ink); margin: 0.6rem -0.4rem 0.4rem; transition: transform 0.6s var(--ease-out); }
-  .sheet-name { font-family: var(--display); font-stretch: 112%; font-weight: 680; font-size: var(--step-2); letter-spacing: -0.035em; line-height: 1; }
+  .sheet-name { min-width: 0; hyphens: manual; overflow-wrap: break-word; font-family: var(--display); font-stretch: 112%; font-weight: 680; font-size: var(--step-2); letter-spacing: -0.035em; line-height: 1; }
   .sheet-top-product { font-size: var(--step--1); color: var(--muted); font-weight: 500; }
   .sheet-specs { display: grid; gap: 0; margin-top: 0.6rem; font-size: var(--step--1); align-content: start; }
   .sheet-specs div { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.75rem; padding-block: 0.5rem; border-top: 1px solid var(--sheet-line); }

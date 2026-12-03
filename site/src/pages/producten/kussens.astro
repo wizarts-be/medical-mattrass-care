@@ -13,7 +13,7 @@ const groepen = kussenSoorten.map((k) => ({ ...k, items: kussens.filter((p) => k
 <Base title="Kussens voor de zorg" description="Zitkussens, hoofdkussens en positioneringskussens voor de zorg, met een hoes die makkelijk schoon te maken is. Vraag uw prijs.">
   <PageHead title="Kussens" lede="Om te zitten, te slapen of goed te liggen: al onze kussens voor de zorg bij elkaar." crumbs={[{ href: '/producten/', label: 'Producten' }, { label: 'Kussens' }]} compact split>
     <dl class="facts">
-      {groepen.map((g) => (<div><dt><a href={`#${g.slug}`}>{g.naam}</a></dt><dd>{g.items.length}</dd></div>))}
+      {groepen.map((g) => (<div><dt><a href={`#${g.slug}`}>{g.naam.replace('kussens', '\u00ADkussens')}</a></dt><dd>{g.items.length}</dd></div>))}
     </dl>
     <a class="btn" href="/offerte/">Offerte aanvragen <Icon name="arrow" /></a>
   </PageHead>
@@ -33,7 +33,7 @@ const groepen = kussenSoorten.map((k) => ({ ...k, items: kussens.filter((p) => k
 <style>
   .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-m); width: 100%; margin: 0; }
   .facts > div { min-width: 0; display: grid; gap: 0.5rem; align-content: start; padding-top: 1rem; border-top: 2px solid var(--orange); }
-  .facts dt { font-size: var(--step--1); overflow-wrap: anywhere; }
+  .facts dt { font-size: var(--step--1); hyphens: manual; }
   .facts a { color: var(--ink); }
   .facts dd { margin: 0; font-family: var(--display); font-stretch: 112%; font-weight: 700; font-size: var(--step-2); color: var(--ink); }
   .groep { scroll-margin-top: var(--header-h); }

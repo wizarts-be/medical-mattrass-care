@@ -17,7 +17,7 @@ const stappen = [
   { t: 'Wij stellen een opbouw voor.', d: 'Schuimsoort, densiteit en hoes, met een offerte. Op vraag eerst een staal.' },
   { t: 'Wij maken en leveren.', d: 'In ons Vlaams productiehuis.' },
 ];
-const voorbeelden = zichtbaar.filter((p) => p.maatwerk && p.categorie === 'matrassen');
+const voorbeelden = zichtbaar.filter((p) => p.maatwerk && p.categorie === 'matrassen' && p.slug !== 'politiecelmatras');
 ---
 <Base title="Medische matras op maat laten maken | Medical Mattress Care" description="Laat uw medische matras op maat maken in ons eigen productiehuis. U geeft de maten, wij stellen schuim en hoes voor. Vraag uw offerte.">
   <PageHead title="Medische matrassen" accent="op maat" lede="Niet elk bed heeft een standaardmaat, en niet elke zorgsituatie vraagt dezelfde steun. Daarom maken we uw medische matras op maat. U geeft ons de maten, wij zoeken het schuim en de hoes die erbij passen." crumbs={[{ label: 'Maatwerk' }]}>

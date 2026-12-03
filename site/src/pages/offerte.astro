@@ -4,7 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import ProductImage from '../components/ProductImage.astro';
 import Icon from '../components/Icon.astro';
 import { bedrijf } from '../data/site.mjs';
-import { zichtbaar, rubrieken, perRubriek, rubriekVan, fotoUrl } from '../lib/catalogus.mjs';
+import { zichtbaar, rubrieken, perRubriek, rubriekVan, fotoUrl, afbreekbaar } from '../lib/catalogus.mjs';
 
 // TODO koppeling formulier: vul ENDPOINT in (bv. Formspree of eigen PHP). Leeg = de aanvraag opent als e-mail naar bedrijf.email (michel@).
 const ENDPOINT = '';
@@ -27,7 +27,8 @@ const groepen = rubrieken
   .filter((c) => c.items.length);
 ---
 <Base title="Offerte aanvragen" description="Vraag een offerte, een staal of een technische fiche aan bij Medical Mattress Care. Geef de producten en aantallen door, u krijgt snel antwoord.">
-  <PageHead title="Vraag" accent="uw prijs." lede="Geef door welke producten en hoeveel. Wij sturen een offerte, een staal of de technische fiche." crumbs={[{ label: 'Offerte' }]} tone="image" image={{ src: '/img/hero/hero-bed-2560.webp', mobile: '/img/hero/hero-bed-1280.webp', position: '70% 60%' }}>
+  <PageHead title="Vraag" accent="uw prijs." crumbs={[{ label: 'Offerte' }]} tone="image" image={{ src: '/img/hero/hero-bed-2560.webp', mobile: '/img/hero/hero-bed-1280.webp', position: '70% 60%' }} split>
+    <p class="intro">Geef door welke producten en hoeveel. Wij sturen een offerte, een staal of de technische fiche.</p>
     <a class="btn btn--light" href="#aanvraag">Start uw aanvraag <Icon name="arrow" /></a>
   </PageHead>
 
@@ -74,7 +75,7 @@ const groepen = rubrieken
             <li>
               <button type="button" class="tile" data-cat={c.slug} data-naam={c.naam}>
                 <span class="tile-img" aria-hidden="true"><img src={fotoUrl(c.beeld)} alt="" width="640" height="427" loading="lazy" decoding="async" /></span>
-                <span class="tile-t">{c.naam}</span>
+                <span class="tile-t">{afbreekbaar(c.naam)}</span>
                 <span class="tile-s" data-cat-count={`${c.items.length} ${c.items.length === 1 ? 'product' : 'producten'}`}>{c.items.length} {c.items.length === 1 ? 'product' : 'producten'}</span>
               </button>
             </li>
@@ -445,6 +446,9 @@ const groepen = rubrieken
 </script>
 
 <style>
+  .intro { color: var(--white); font-size: var(--step-1); line-height: 1.45; max-width: 36ch; }
+  /* the intro sits over the bed: darken the lower half of the photo so it stays readable */
+  :global(.page-head .bg)::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgb(21 14 61 / 0.82) 68%); }
   .zo { display: grid; gap: var(--space-l); padding-block: var(--space-l) var(--space-xl); }
   .layout { scroll-margin-top: var(--header-h); display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); gap: var(--space-l) var(--space-xl); align-items: start; padding-top: var(--space-xl); }
   .form { display: grid; gap: var(--space-l); background: var(--white); padding: clamp(1.25rem, 1rem + 2.5vw, 3rem); max-width: 56rem; min-width: 0; }
@@ -491,7 +495,7 @@ const groepen = rubrieken
   }
   .tile-img { display: block; aspect-ratio: 3 / 2; background: var(--sheet); overflow: hidden; margin-bottom: 0.55rem; }
   .tile-img img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; }
-  .tile-t { padding-inline: 0.75rem; font-weight: 600; font-size: var(--step--1); line-height: 1.25; overflow-wrap: anywhere; }
+  .tile-t { padding-inline: 0.75rem; font-weight: 600; font-size: var(--step--1); line-height: 1.25; hyphens: manual; overflow-wrap: break-word; }
   .tile-s { padding-inline: 0.75rem; font-size: 0.8125rem; line-height: 1.35; color: var(--muted); }
   .tile-s.on { color: var(--orange-deep); font-weight: 600; }
   @media (hover: hover) { .tile:hover { border-color: var(--indigo); } }

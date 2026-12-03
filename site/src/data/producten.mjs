@@ -116,7 +116,7 @@ export const producten = [
     hoes: PU210, maatwerk: true, foto: 'mmc-hp-04.jpg', fotoAlt: 'MMC hielpositionering, blauw, met klittenband',
   },
   {
-    slug: 'mmc-zp-05', code: 'MMC ZP 05', naam: 'MMC zitpositionering', categorie: 'positioneringskussens', kussen: 'zitkussens', status: 'actief', uitgelicht: true,
+    slug: 'mmc-zp-05', code: 'MMC ZP 05', naam: 'MMC zitpositionering', categorie: 'zitkussens', status: 'actief', uitgelicht: true,
     toepassingen: ['zitten', 'druk'],
     kort: 'Zitkussen uit viscoschuim met anti-sliplaag, 43 x 43 x 7 cm.',
     omschrijving: ['Een zitkussen uit gesneden viscoschuim met een anti-sliplaag aan de onderkant. Ideaal als relaxzitkussen in de zetel of de rolstoel.'],

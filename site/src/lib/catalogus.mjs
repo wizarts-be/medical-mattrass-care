@@ -14,7 +14,7 @@ export const perCategorie = (slug) => zichtbaar.filter((p) => p.categorie === sl
 export const categorie = (slug) => categorieen.find((c) => c.slug === slug);
 
 /** Kind of cushion (zitkussens, hoofdkussens, positioneringskussens), or null. */
-export const kussenSoort = (p) => kussenSoorten.find((k) => k.slug === (p.kussen ?? p.categorie)) ?? null;
+export const kussenSoort = (p) => kussenSoorten.find((k) => k.slug === p.categorie) ?? null;
 /** All cushions, grouped by kind. */
 export const kussens = kussenSoorten.flatMap((k) => zichtbaar.filter((p) => kussenSoort(p) === k));
 const kussenCategorieen = kussenSoorten.map((k) => k.slug);

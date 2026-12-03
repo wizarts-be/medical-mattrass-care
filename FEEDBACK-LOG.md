@@ -15,7 +15,8 @@ Sources: Jasper's meeting notes and an AI summary of a poorly recorded meeting. 
 | 010867c | `/matras-op-maat/`: only about mattresses |
 | d66c200 | Quote page: photo head and 3 steps |
 | 6674faa | Polish: quote head, word breaks, even grids |
-| with this log entry | Kussens: label always visible on all 19 cards, sorted by kind, breadcrumb Producten > Kussens > kind |
+| 83775d3 | Kussens: label always visible on all 19 cards, sorted by kind, breadcrumb Producten > Kussens > kind |
+| (latest) | MMC ZP 05 moved to category zitkussens (old link redirects); category Rolstoelkussens is now called Zitkussens |
 
 Filters now: Alles, Matrassen, Kussens, Valpreventie, Hygiëne, Dekbedden, Bedtextiel, Kinderen.
 Category URLs are unchanged (SEO); families and filters are in `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.

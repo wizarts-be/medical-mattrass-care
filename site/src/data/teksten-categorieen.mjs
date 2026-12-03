@@ -31,7 +31,7 @@ export const categorieTeksten = {
       { kop: 'Waarom zithouding telt', tekst: 'Wie onderuitzakt, schuift over het kussen. Die schuifkrachten belasten de huid extra, bovenop de druk op stuit en zitbeenderen. Een stabiele, rechte zithouding beperkt beide en verkleint zo het risico op decubitus.' },
       { kop: 'Wat dit rolstoelkussen doet', tekst: 'Het kussen is gegoten uit Visco 60, brandvertragend traagschuim van 60 kg/m³. De abductieheuvel vooraan houdt dijen en knieën uit elkaar en helpt rechtop zitten. Het rasterpatroon van afgeronde blokjes laat lucht circuleren en leidt de druk weg van de drukpunten.' },
       { kop: 'Bestand tegen vocht', tekst: 'De [MMC 210 PU-hoes](/mmc-210-pu-hoes/) heeft een watergordijn tegen het indringen van water en vocht. Ze is antibacterieel, MRSA-bestendig en wasbaar op 95 °C. Zo blijft het kussen hygiënisch, ook bij incontinentie.' },
-      { kop: 'Rolstoel of zetel', tekst: 'Voor de rolstoel kiest u de R3DV 07 met zijn anatomische vorm. Zoekt u een eenvoudig zitkussen voor de zetel? Dan is de [MMC zitpositionering](/producten/positioneringskussens/) een alternatief: 43 x 43 x 7 cm traagschuim met een anti-sliplaag.' },
+      { kop: 'Rolstoel of zetel', tekst: 'Voor de rolstoel kiest u de R3DV 07 met zijn anatomische vorm. Zoekt u een eenvoudig zitkussen voor de zetel? Dan is de [MMC zitpositionering](/producten/zitkussens/mmc-zp-05/) een alternatief: 43 x 43 x 7 cm traagschuim met een anti-sliplaag.' },
     ],
   },
 

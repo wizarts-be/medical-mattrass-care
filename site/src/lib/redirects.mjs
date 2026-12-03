@@ -9,6 +9,7 @@ import { producten } from '../data/producten.mjs';
 // product slug → category slug it lived under before
 const vorigeProductCategorie = {
   'mmc-at-cover': ['verzorgingskussen-en-kindermatras'],
+  'mmc-zp-05': ['positioneringskussens'],
 };
 
 export function alleRedirects() {

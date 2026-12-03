@@ -4,7 +4,7 @@ import PageHead from '../components/PageHead.astro';
 import ProductImage from '../components/ProductImage.astro';
 import Icon from '../components/Icon.astro';
 import { bedrijf } from '../data/site.mjs';
-import { zichtbaar, categorieen, fotoUrl } from '../lib/catalogus.mjs';
+import { zichtbaar, rubrieken, perRubriek, rubriekVan, fotoUrl } from '../lib/catalogus.mjs';
 
 // TODO koppeling formulier: vul ENDPOINT in (bv. Formspree of eigen PHP). Leeg = de aanvraag opent als e-mail naar bedrijf.email (michel@).
 const ENDPOINT = '';
@@ -22,8 +22,8 @@ const functies = ['Aankoop', 'Directie', 'Hoofdverpleging', 'Ergotherapie', 'Tec
 // Picker data: the label sent with the request, and the sizes or versions of a product.
 const basis = (p: any) => (p.code && p.code !== p.naam ? `${p.code} – ${p.naam}` : p.naam);
 const uitvoeringen = (p: any) => (p.varianten?.rijen ?? []).map((r: string[]) => (p.varianten.kolommen[1] === 'CNK-code' ? r[0] : `${r[0]} – ${r[1]}`));
-const groepen = categorieen
-  .map((c) => ({ ...c, items: zichtbaar.filter((p) => p.categorie === c.slug) }))
+const groepen = rubrieken
+  .map((c) => ({ ...c, items: perRubriek(c.slug) }))
   .filter((c) => c.items.length);
 ---
 <Base title="Offerte aanvragen" description="Vraag een offerte, een staal of een technische fiche aan bij Medical Mattress Care. Geef de producten en aantallen door, u krijgt snel antwoord.">
@@ -78,7 +78,7 @@ const groepen = categorieen
           </div>
           <ul class="tiles">
             {zichtbaar.map((p) => (
-              <li data-item data-cat={p.categorie} data-zoek={`${p.naam} ${p.code ?? ''} ${(p.varianten?.rijen ?? []).flat().join(' ')}`} hidden>
+              <li data-item data-cat={rubriekVan(p)} data-zoek={`${p.naam} ${p.code ?? ''} ${(p.varianten?.rijen ?? []).flat().join(' ')}`} hidden>
                 <button type="button" class="tile" aria-pressed="false" data-tile data-slug={p.slug} data-code={p.code ?? p.naam} data-naam={p.naam} data-basis={basis(p)} data-uitvoeringen={JSON.stringify(uitvoeringen(p))}>
                   <span class="tile-img" aria-hidden="true" data-photo><ProductImage p={p} size="thumb" alt="" /></span>
                   <span class="tile-check" aria-hidden="true"><Icon name="check" /></span>

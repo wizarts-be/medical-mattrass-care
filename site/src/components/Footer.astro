@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { bedrijf } from '../data/site.mjs';
-import { categorieen, categorieUrl } from '../lib/catalogus.mjs';
+import { rubrieken, categorieUrl } from '../lib/catalogus.mjs';
 const jaar = new Date().getFullYear();
 const [maDo, vr] = bedrijf.uren.map(([, u]) => u);
 ---
@@ -26,7 +26,7 @@ const [maDo, vr] = bedrijf.uren.map(([, u]) => u);
     <nav aria-labelledby="f-prod">
       <h2 id="f-prod">Producten</h2>
       <ul class="two">
-        {categorieen.map((c) => (<li><a href={categorieUrl(c)}>{c.naam}</a></li>))}
+        {rubrieken.map((c) => (<li><a href={categorieUrl(c)}>{c.naam}</a></li>))}
       </ul>
     </nav>
 

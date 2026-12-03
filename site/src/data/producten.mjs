@@ -46,7 +46,7 @@ export const producten = [
   },
   {
     slug: 'mmc-thuis-matras', code: null, naam: 'MMC Thuis matras', categorie: 'matrassen', status: 'actief',
-    toepassingen: ['druk', 'slaap'],
+    toepassingen: ['druk'],
     kort: 'Luxe visco matras van ca. 22 cm, met CNK-code via de apotheek.',
     omschrijving: [
       'De MMC Thuis matras brengt het comfort van de zorgmatras naar huis. Een luxe visco matras van ongeveer 22 cm, met een zachte, volledig afritsbare dubbeldoekhoes en een 3D-ventilatiestrook voor optimale verluchting.',
@@ -59,7 +59,7 @@ export const producten = [
   },
   {
     slug: 'mmc-s-reeks', code: 'MMC S08 A tot S11 A', naam: 'MMC S-reeks', categorie: 'matrassen', status: 'actief',
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Koudschuim matras van 15 cm, in vier densiteiten.',
     omschrijving: [
       'De matrassen van de S-reeks bestaan uit één blok brandvertragend koudschuim van 15 cm. U kiest de densiteit naar het gebruik: hoe hoger het getal, hoe steviger en duurzamer het schuim.',
@@ -116,7 +116,7 @@ export const producten = [
     hoes: PU210, maatwerk: true, foto: 'mmc-hp-04.jpg', fotoAlt: 'MMC hielpositionering, blauw, met klittenband',
   },
   {
-    slug: 'mmc-zp-05', code: 'MMC ZP 05', naam: 'MMC zitpositionering', categorie: 'positioneringskussens', status: 'actief', uitgelicht: true,
+    slug: 'mmc-zp-05', code: 'MMC ZP 05', naam: 'MMC zitpositionering', categorie: 'positioneringskussens', kussen: 'zitkussens', status: 'actief', uitgelicht: true,
     toepassingen: ['zitten', 'druk'],
     kort: 'Zitkussen uit viscoschuim met anti-sliplaag, 43 x 43 x 7 cm.',
     omschrijving: ['Een zitkussen uit gesneden viscoschuim met een anti-sliplaag aan de onderkant. Ideaal als relaxzitkussen in de zetel of de rolstoel.'],
@@ -125,7 +125,7 @@ export const producten = [
   },
   {
     slug: 'mmc-pk-08', code: 'MMC PK 08', naam: 'MMC peluwkussen', categorie: 'positioneringskussens', status: 'actief',
-    toepassingen: ['positionering', 'slaap'],
+    toepassingen: ['positionering'],
     kort: 'Wigvormig kussen, aflopend van 8 naar 2 cm.',
     omschrijving: ['Een wigvormig kussen uit gesneden viscoschuim, aflopend van 8 naar 2 cm. Voor een licht verhoogde lighouding van hoofd of benen.'],
     specs: [['Maat', '40 x 40 x 8 cm'], ['Schuim', 'gesneden viscoschuim'], ['Densiteit', '45 kg/m³']],
@@ -157,7 +157,7 @@ export const producten = [
     ['mmcp-cg-07a', 'MMCP CG 07A', 'MMCP CG 07B', 'MMC cilinder groot', 'Cilinder voor knie of voet bij ruglig.', '50 x 20 cm', 'mmcp-cg-07a.jpg', 'Blauwe cilinder gevuld met polystyreenbolletjes'],
   ].map(([slug, code, badstof, naam, kort, maat, foto, alt]) => ({
     slug, code, naam, categorie: 'positioneringskussens', status: 'actief',
-    toepassingen: slug === 'mmcp-up-06a' ? ['positionering', 'slaap'] : ['positionering', 'druk'],
+    toepassingen: slug === 'mmcp-up-06a' ? ['positionering'] : ['positionering', 'druk'],
     kort,
     omschrijving: ['Gevuld met brandvertragende polystyreenbolletjes die zich naar het lichaamsdeel vormen. Zo krijgt het een volledige en constante ondersteuning, met een anti-decubituswerking.'],
     specs: [['Maat', maat], ['Vulling', 'brandvertragende polystyreenbolletjes'], ['Hoes', 'MMC 210 PU, MRSA-resistent']],
@@ -201,7 +201,7 @@ export const producten = [
   // ───────── Hoofdkussens ─────────
   {
     slug: 'mmc-pup-23', code: 'MMC PUP 23', naam: 'MMC hoofdkussen (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief', uitgelicht: true,
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Hoofdkussen 60 x 60 cm met holle vezel en afneembare PU-hoes.',
     omschrijving: [
       'Een soepel, zijdezacht kussen in MMC 120 PU, afneembaar en apart wasbaar dankzij een binnenhoes. De vulling is gesiliconiseerde polyester holle vezel die zo dicht mogelijk aanleunt bij natuurlijk dons.',
@@ -212,7 +212,7 @@ export const producten = [
   },
   {
     slug: 'mmc-pup-23-sop', code: 'MMC PUP 23 SOP', naam: 'MMC hoofdkussen SOP (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief',
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Zoals het MMC hoofdkussen PUP 23, maar volledig dichtgestikt.',
     omschrijving: ['Hetzelfde hoofdkussen als de PUP 23, met de hoes in MMC 120 PU volledig dichtgestikt. Zonder rits of opening, dus snel af te wassen en te ontsmetten.'],
     specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, volledig dichtgestikt'], ['Verpakking', 'individueel']],
@@ -220,7 +220,7 @@ export const producten = [
   },
   {
     slug: 'mmc-nsp-17', code: 'MMC NSP 17', naam: 'MMC neck support kussen', categorie: 'hoofdkussens', status: 'actief',
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Visco nekkussen dat nek en schouders ontlast.',
     omschrijving: ['Ontworpen met specialisten. Het kussen vormt zich naar nek en hoofd, zodat de spieren van nek en schouders ontlast en ondersteund worden.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours, behandeld tegen huismijt, hypoallergeen, afneembaar en wasbaar'], ['Verpakking', '5 stuks per doos']],
@@ -228,7 +228,7 @@ export const producten = [
   },
   {
     slug: 'mmc-cp-18', code: 'MMC CP 18', naam: 'MMC classic kussen', categorie: 'hoofdkussens', status: 'actief',
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Visco kussen in traditionele vorm, voor elke slaaphouding.',
     omschrijving: ['Een steunkussen in traditionele vorm dat iets zachter aanvoelt. Drukverlagend, comfortverhogend en geschikt voor alle slaaphoudingen.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours, behandeld tegen huismijt, hypoallergeen, afneembaar en wasbaar'], ['Verpakking', '5 stuks per doos']],
@@ -236,7 +236,7 @@ export const producten = [
   },
   {
     slug: 'mmc-tvp-24', code: 'MMC TVP 24', naam: 'MMC tv- en reiskussen', categorie: 'hoofdkussens', status: 'actief',
-    toepassingen: ['slaap', 'zitten'],
+    toepassingen: ['zitten'],
     kort: 'Visco nekkussen voor onderweg of in de zetel.',
     omschrijving: ['Drukverlagende ondersteuning tijdens het reizen of tv-kijken, zodat de nekspieren ontspannen. De hoes heeft een sluiting.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours met sluiting, afneembaar en wasbaar']],
@@ -247,7 +247,7 @@ export const producten = [
   // ───────── Dekbedden ─────────
   {
     slug: 'mmc-bicolor', code: 'MMC DB 2C met flap', naam: 'MMC Bicolor', categorie: 'wasbare-dekbedden', status: 'actief', uitgelicht: true,
-    toepassingen: ['slaap'],
+    toepassingen: [],
     kort: 'Tweekleurig dekbed met huiselijke warmte, 8 jaar mee.',
     omschrijving: [
       'Huiselijke warmte, langs beide zijden bruikbaar dankzij de twee kleuren. Microfiber, horizontaal gestikt met de vulling.',
@@ -267,7 +267,7 @@ export const producten = [
   },
   {
     slug: 'mmc-baby-dekbed', code: null, naam: 'MMC baby dekbed', categorie: 'wasbare-dekbedden', status: 'actief',
-    toepassingen: ['slaap', 'kinderen'],
+    toepassingen: ['kinderen'],
     kort: 'Baby dekbed 120 x 80 cm in baby rose of baby blue.',
     omschrijving: ['Dezelfde opbouw als de MMC Bicolor, op babymaat. Wasvoorschriften zoals de MMC Bicolor.'],
     specs: [['Afmeting', '120 x 80 cm'], ['Stof', '85 g/m²'], ['Vulling', '150 g/m²'], ['Minimale afname', '200 stuks per kleur']],
@@ -325,7 +325,7 @@ export const producten = [
   },
   {
     slug: 'mmc-at-cover', code: 'MMC AT cover', naam: 'MMC AT cover anti-transpiratie hoes', categorie: 'hoezen', status: 'actief',
-    toepassingen: ['hygiene', 'slaap'],
+    toepassingen: ['hygiene'],
     kort: 'Anti-transpiratiehoes met open 3D-honingraatstructuur.',
     omschrijving: ['Een volledig open 3D-honingraatstructuur met gelamineerd breiwerk, waar lucht vrij circuleert. Vermindert zweten en is veilig tegen verstikking, voor baby’s en volwassenen.'],
     specs: [['Stof', 'polykatoen met honingraattextuur'], ['Bevestiging', 'elastiek'], ['Onderhoud', 'wasbaar op 40 °C']],

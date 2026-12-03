@@ -48,7 +48,7 @@ export const categorieen = [
     metaTitel: 'Wasbare dekbedden voor de zorg', metaBeschrijving: 'Wasbare dekbedden met Neotherm-vulling, die gewoon op 40 °C in de wasmachine kunnen. In verschillende formaten, voor de zorg en thuis. Vraag uw prijs.',
     kort: 'Tweekleurige dekbedden en baby dekbedden, wasbaar op 40 °C.',
     intro: 'Warm, licht in gewicht en bijzonder hygiënisch. Elk wasbaar dekbed uit ons assortiment is gevuld met hoogwaardige Neotherm-vulling voor een optimale temperatuurregulatie. Omdat u ze moeiteloos op 40 °C wast, garandeert u altijd een frisse slaapomgeving zonder ingewikkeld onderhoud.', beeld: 'bicolor-navy-grijs.jpg' },
-  { slug: 'onderleggers-en-hoeslakens', naam: 'Onderleggers en hoeslakens', titel: 'Onderleggers en hoeslakens voor zorgbedden',
+  { slug: 'onderleggers-en-hoeslakens', naam: 'Bedtextiel', titel: 'Onderleggers en hoeslakens voor zorgbedden',
     metaTitel: 'Onderleggers voor bed en hoeslakens', metaBeschrijving: 'Wasbare onderleggers voor bed die tot 3 liter opvangen en gebreide hoeslakens die 350 wasbeurten meegaan. Vraag uw prijs.',
     kort: 'Gebreide hoeslakens en wasbare onderleggers.',
     intro: 'Of u nu een onderlegger of een hoeslaken zoekt, wij bieden de juiste oplossing. Onze wasbare onderlegger absorbeert tot 3 liter vocht dankzij een sterke drielaagse structuur. Ons gebreide hoeslaken garandeert een strakke pasvorm en een levensduur van ruim 350 wasbeurten.', beeld: 'mmc-hoeslaken.jpg' },
@@ -77,14 +77,23 @@ export const vorigeCategorieSlugs = {
   babywaskussens: 'verzorgingskussen-en-kindermatras',
 };
 
-export const toepassingen = [
-  { slug: 'druk', naam: 'Drukverlaging en decubituspreventie', kort: 'Drukverlaging', vraag: 'Iemand ligt of zit lang en loopt risico op doorligwonden.' },
-  { slug: 'positionering', naam: 'Positionering in bed', kort: 'Positionering', vraag: 'Een bewoner moet stabiel en ontspannen in bed liggen.' },
-  { slug: 'zitten', naam: 'Zitten en rolstoel', kort: 'Zitten', vraag: 'Iemand zit urenlang in een rolstoel of zetel.' },
-  { slug: 'val', naam: 'Valpreventie en bescherming', kort: 'Valpreventie', vraag: 'Een bewoner is onrustig of valt uit bed.' },
-  { slug: 'hygiene', naam: 'Hygiëne en incontinentie', kort: 'Hygiëne', vraag: 'Alles moet heet wasbaar en goed te ontsmetten zijn.' },
-  { slug: 'slaap', naam: 'Slaapcomfort', kort: 'Slaapcomfort', vraag: 'Kussens en dekbedden die thuis aanvoelen.' },
-  { slug: 'kinderen', naam: 'Kinderen en baby’s', kort: 'Kinderen', vraag: 'Verzorging en slaap voor de kleinsten.' },
+// The three kinds of cushion: label on the card and sub-filter under "Kussens".
+export const kussenSoorten = [
+  { slug: 'zitkussens', naam: 'Zitkussens', label: 'Zitkussen' },
+  { slug: 'hoofdkussens', naam: 'Hoofdkussens', label: 'Hoofdkussen' },
+  { slug: 'positioneringskussens', naam: 'Positioneringskussens', label: 'Positioneringskussen' },
+];
+
+// Filter buttons on the products page (client meeting, 2026-12). Which product answers to which
+// filter: filtersVan() in lib/catalogus.mjs. "Hulpstukken" follows once the client lists its products.
+export const filters = [
+  { slug: 'matrassen', naam: 'Matrassen' },
+  { slug: 'kussens', naam: 'Kussens', sub: kussenSoorten },
+  { slug: 'val', naam: 'Valpreventie' },
+  { slug: 'hygiene', naam: 'Hygiëne' },
+  { slug: 'dekbedden', naam: 'Dekbedden' },
+  { slug: 'bedtextiel', naam: 'Bedtextiel' },
+  { slug: 'kinderen', naam: 'Kinderen' },
 ];
 
 export const hoezen = {

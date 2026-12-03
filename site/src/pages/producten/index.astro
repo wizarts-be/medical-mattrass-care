@@ -4,16 +4,16 @@ import PageHead from '../../components/PageHead.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import QuoteBand from '../../components/QuoteBand.astro';
 import Icon from '../../components/Icon.astro';
-import { categorieen, perCategorie, categorieUrl, zichtbaar, toppers } from '../../lib/catalogus.mjs';
-import { toepassingen } from '../../data/site.mjs';
+import { rubrieken, perRubriek, categorieUrl, zichtbaar, toppers } from '../../lib/catalogus.mjs';
+import { filters } from '../../data/site.mjs';
 
 // Every family is the same calm block: its name stacked above one even grid of cards.
-// Grounds alternate white / sheet; the cushion and the cover get the indigo PU field as colour bands.
-const indigo = new Set(['zitkussens', 'hoezen']);
+// Grounds alternate white / sheet; the cushions and the cover get the indigo PU field as colour bands.
+const indigo = new Set(['kussens', 'hoezen']);
 let light = 0;
-const fams = categorieen
+const fams = rubrieken
   .map((c) => {
-    const all = perCategorie(c.slug);
+    const all = perRubriek(c.slug);
     // first: a client favourite if the family has one, else the first product with a photo
     const lead = all.find((p) => toppers.includes(p)) ?? all.find((p) => p.foto) ?? all[0];
     return { c, items: lead ? [lead, ...all.filter((p) => p !== lead)] : [] };
@@ -21,7 +21,7 @@ const fams = categorieen
   .filter((f) => f.items.length)
   .map((f) => ({ ...f, tone: indigo.has(f.c.slug) ? 'indigo' : light++ % 2 ? 'white' : 'sheet' }));
 ---
-<Base title="Producten" description="Alle producten van Medical Mattress Care: medische matrassen, visco matrassen, positioneringshulpstukken, zitkussens, hoofdkussens, dekbedden, lakens en hoezen voor de zorg.">
+<Base title="Producten" description="Alle producten van Medical Mattress Care: medische matrassen, visco matrassen, zitkussens, hoofdkussens, positioneringskussens, dekbedden, lakens en hoezen voor de zorg.">
   <PageHead
     title="Het gamma."
     lede={`${zichtbaar.length} producten voor de zorg. Filter op wat u nodig hebt, of zoek op naam of bestelcode.`}
@@ -39,10 +39,16 @@ const fams = categorieen
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" /><path d="M13 13l4.5 4.5" /></svg>
         <input type="search" class="input" placeholder="Zoek: visco, PUP 23, kussen…" data-search autocomplete="off" />
       </label>
-      <div class="chips" role="group" aria-label="Filter op toepassing">
+      <div class="chips" role="group" aria-label="Filter op rubriek">
         <button type="button" class="chip" aria-pressed="true" data-filter="">Alles</button>
-        {toepassingen.map((t) => (<button type="button" class="chip" aria-pressed="false" data-filter={t.slug}>{t.kort}</button>))}
+        {filters.map((f) => (<button type="button" class="chip" aria-pressed="false" data-filter={f.slug}>{f.naam}</button>))}
       </div>
+      {filters.filter((f) => f.sub).map((f) => (
+        <div class="chips subs" role="group" aria-label={`Soort ${f.naam.toLowerCase()}`} data-sub={f.slug} hidden>
+          <button type="button" class="chip" aria-pressed="true" data-subfilter="">Alle {f.naam.toLowerCase()}</button>
+          {f.sub!.map((s) => (<button type="button" class="chip" aria-pressed="false" data-subfilter={s.slug}>{s.naam}</button>))}
+        </div>
+      ))}
     </div>
   </div>
 
@@ -85,14 +91,16 @@ const fams = categorieen
   const catalogue = document.querySelector<HTMLElement>('[data-catalogue]');
   const empty = document.querySelector<HTMLElement>('[data-empty]');
   const status = document.querySelector<HTMLElement>('[data-status]');
+  const subs = [...document.querySelectorAll<HTMLElement>('[data-sub]')];
   let filter = '';
+  let sub = '';
 
   const apply = () => {
     const q = (input?.value ?? '').trim().toLowerCase();
     const filtering = Boolean(filter || q);
     let n = 0;
     rows.forEach((r) => {
-      const ok = (!filter || (r.dataset.toepassingen ?? '').split(' ').includes(filter)) && (!q || (r.dataset.zoek ?? '').includes(q));
+      const ok = (!filter || (r.dataset.filters ?? '').split(' ').includes(sub || filter)) && (!q || (r.dataset.zoek ?? '').includes(q));
       r.hidden = !ok;
       if (ok) n++;
     });
@@ -102,8 +110,22 @@ const fams = categorieen
     if (empty) empty.hidden = n > 0;
     if (status) status.textContent = filtering ? `${n} ${n === 1 ? 'product' : 'producten'} gevonden` : '';
   };
+  const setSub = (s: string) => {
+    sub = s;
+    subs.forEach((g) => {
+      g.hidden = g.dataset.sub !== filter;
+      g.querySelectorAll<HTMLButtonElement>('[data-subfilter]').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.subfilter === s)));
+    });
+  };
+  subs.forEach((g) => g.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('[data-subfilter]');
+    if (!b) return;
+    setSub(b.dataset.subfilter ?? '');
+    apply();
+  }));
   chips.forEach((b) => b.addEventListener('click', () => {
     filter = b.dataset.filter ?? '';
+    setSub('');
     chips.forEach((c) => c.setAttribute('aria-pressed', String(c === b)));
     apply();
     if (filter) catalogue?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
@@ -130,6 +152,8 @@ const fams = categorieen
   }
   @media (hover: hover) { .chip:hover { border-color: var(--ink); } }
   .chip[aria-pressed='true'] { background: var(--ink); color: var(--white); border-color: var(--ink); }
+  .subs { grid-column: 1 / -1; }
+  .subs[hidden] { display: none; }
   @media (max-width: 760px) { .tools { grid-template-columns: 1fr; } }
 
   /* ── A family: name, line and link stacked above one even grid ── */

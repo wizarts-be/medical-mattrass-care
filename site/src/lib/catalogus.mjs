@@ -1,5 +1,5 @@
 import { producten } from '../data/producten.mjs';
-import { categorieen, hoezen } from '../data/site.mjs';
+import { categorieen, hoezen, kussenSoorten } from '../data/site.mjs';
 
 export const zichtbaar = producten.filter((p) => p.status !== 'uit-gamma');
 
@@ -12,6 +12,31 @@ export const afbreekbaar = (naam) => naam.replace(/(?<=\p{L}{6})(hulpstukken|zit
 
 export const perCategorie = (slug) => zichtbaar.filter((p) => p.categorie === slug);
 export const categorie = (slug) => categorieen.find((c) => c.slug === slug);
+
+/** Kind of cushion (zitkussens, hoofdkussens, positioneringskussens), or null. */
+export const kussenSoort = (p) => kussenSoorten.find((k) => k.slug === (p.kussen ?? p.categorie)) ?? null;
+export const kussens = zichtbaar.filter(kussenSoort);
+const kussenCategorieen = kussenSoorten.map((k) => k.slug);
+
+/**
+ * Families as visitors see them: the three cushion categories form one family "Kussens".
+ * The categories keep their own page and URL.
+ */
+export const rubrieken = [
+  ...categorieen.filter((c) => c.slug === 'matrassen'),
+  { slug: 'kussens', naam: 'Kussens', kort: 'Zitkussens, hoofdkussens en positioneringskussens.', beeld: 'mmc-pup-23.jpg' },
+  ...categorieen.filter((c) => c.slug !== 'matrassen' && !kussenCategorieen.includes(c.slug)),
+];
+export const rubriekVan = (p) => (kussenSoort(p) ? 'kussens' : p.categorie);
+export const perRubriek = (slug) => zichtbaar.filter((p) => rubriekVan(p) === slug);
+
+/** The filters of the products page this product answers to. */
+export const filtersVan = (p) => {
+  const k = kussenSoort(p);
+  const vast = { matrassen: 'matrassen', 'wasbare-dekbedden': 'dekbedden', 'onderleggers-en-hoeslakens': 'bedtextiel' }[p.categorie];
+  return [...(k ? ['kussens', k.slug] : []), ...(vast ? [vast] : []), ...(p.toepassingen ?? []).filter((t) => ['val', 'hygiene', 'kinderen'].includes(t))];
+};
+
 export const hoes = (key) => (key ? hoezen[key] : null);
 
 export const offerteUrl = (p, type = 'offerte') => {

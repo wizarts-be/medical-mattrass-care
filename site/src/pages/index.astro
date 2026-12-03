@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Pictogram from '../components/Pictogram.astro';
 import { bedrijf } from '../data/site.mjs';
-import { categorieen, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
+import { categorieen, rubrieken, kussens, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
 
 const v10 = toppers.find((p) => p.slug === 'mmc-v10');
 const lagen = [
@@ -18,13 +18,11 @@ const naamVan = (slug: string) => categorieen.find((c) => c.slug === slug)!.naam
 const n = (...slugs: string[]) => slugs.reduce((a, s) => a + perCategorie(s).length, 0);
 const reeks = [
   { slug: 'matrassen', naam: naamVan('matrassen'), picto: 'mattress', top: 'MMC V10', specs: [['Opbouw', '10 cm CMHR 40 + 5 cm Visco 50'], ['Maten', '90 tot 180 × 200 cm'], ['Hoes', 'MMC 210 PU']], n: n('matrassen') },
-  { slug: 'positioneringskussens', naam: naamVan('positioneringskussens'), picto: 'cylinder', top: 'MMC CK 01 · CG 02 · HR 03', specs: [['Schuim', 'traagschuim 45 tot 50 kg/m³'], ['Maten', '50 × 10 tot 50 × 20 cm'], ['Ook', 'kussens met bolletjes']], n: n('positioneringskussens') },
-  { slug: 'zitkussens', naam: naamVan('zitkussens'), picto: 'seat', top: 'MMC R3DV 07', specs: [['Schuim', 'gegoten Visco 60'], ['Vorm', 'met abductieheuvel'], ['Hoes', '210 PU met watergordijn']], n: n('zitkussens') },
-  { slug: 'hoofdkussens', naam: naamVan('hoofdkussens'), picto: 'pillow', top: 'MMC PUP 23', specs: [['Maat', '60 × 60 cm, 700 g'], ['Vulling', 'holle vezel'], ['Hoes', 'MMC 120 PU, afneembaar']], n: n('hoofdkussens') },
+  { slug: 'kussens', naam: 'Kussens', picto: 'pillow', top: 'MMC PUP 23 · R3DV 07 · CG 02', specs: [['Zitten', 'rolstoel en zetel'], ['Slapen', 'holle vezel en traagschuim'], ['Positioneren', 'traagschuim of bolletjes']], n: kussens.length },
   { slug: 'wasbare-dekbedden', naam: naamVan('wasbare-dekbedden'), picto: 'duvet', top: 'MMC Bicolor', specs: [['Maat', '220 × 150 cm'], ['Vulling', '300 g/m² Neotherm'], ['Onderhoud', 'wasbaar op 40 °C']], n: n('wasbare-dekbedden') },
   { slug: 'valbescherming', naam: naamVan('valbescherming'), picto: 'panels', top: 'MMC FO 10', specs: [['Maat', '3 × 60 × 60 cm'], ['Schuim', '7 cm CMHR 25'], ['Gebruik', 'naast het bed, bij evacuatie']], n: n('valbescherming') },
 ] as const;
-const overige = categorieen.filter((c) => !reeks.some((r) => r.slug === c.slug) && c.slug !== 'zitkussens' && perCategorie(c.slug).length);
+const overige = rubrieken.filter((c) => !reeks.some((r) => r.slug === c.slug));
 
 const hoesFeiten = [
   { k: 95, u: '°C', v: 'wasbaar' },

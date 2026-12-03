@@ -5,6 +5,7 @@ import Pictogram from '../components/Pictogram.astro';
 import { bedrijf } from '../data/site.mjs';
 import { categorieen, rubrieken, kussens, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
 
+const bicolor = toppers.find((p) => p.slug === 'mmc-bicolor');
 const v10 = toppers.find((p) => p.slug === 'mmc-v10');
 const lagen = [
   { key: 'sheet', titel: 'MMC hoeslaken', tekst: 'Gebreid en bi-elastisch. Blijft strak, ook als het bed omhoog staat.', dock: 0 },
@@ -143,6 +144,25 @@ const certificaten = [
       </div>
     </div>
   </section>
+
+  <!-- 4b · Dekbedden in kleur -->
+  {bicolor && (
+    <section class="duvets" aria-labelledby="duvets-title">
+      <div class="duvets-head">
+        <h2 id="duvets-title" class="reveal">Dekbedden met kleur.</h2>
+        <p class="reveal">Elke MMC Bicolor heeft twee kleuren, één langs elke kant. Wasbaar op 40 °C, in vijf combinaties.</p>
+        <a class="btn reveal" href={productUrl(bicolor)}>Bekijk de dekbedden <Icon name="arrow" /></a>
+      </div>
+      <ul>
+        {bicolor.kleuren.map((k: any) => (
+          <li class="reveal"><a href={productUrl(bicolor)}>
+            <img src={`/img/producten/${k.foto}`} alt={`MMC Bicolor in ${k.naam}`} width="490" height="525" loading="lazy" />
+            <span>{k.naam}</span>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  )}
 
   <!-- 5 · De hoes -->
   <section class="cover" aria-labelledby="hoes-title">
@@ -420,6 +440,18 @@ const certificaten = [
   }
 
   /* ───────── Cover: copy left, four big facts across the full width ───────── */
+  .duvets { background: var(--white); padding: var(--space-2xl) var(--gutter); display: grid; gap: var(--space-l); }
+  .duvets-head { display: grid; gap: 1.1rem; justify-items: start; }
+  .duvets-head h2 { font-size: clamp(2.4rem, 1rem + 3.6vw, 4.8rem); color: var(--ink); letter-spacing: -0.05em; line-height: 0.95; }
+  .duvets-head p { color: var(--muted); font-size: var(--step-1); line-height: 1.5; max-width: 42ch; }
+  .duvets ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(0.75rem, 1.4vw, 1.25rem); }
+  .duvets li a { display: grid; gap: 0.7rem; color: var(--ink); text-decoration: none; font-weight: 500; }
+  .duvets img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+  .duvets li span::first-letter { text-transform: uppercase; }
+  .duvets li span { display: block; }
+  @media (hover: hover) { .duvets li a:hover span { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 0.2em; } }
+  @media (max-width: 900px) { .duvets ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); } }
+
   .cover { background: var(--indigo); color: var(--white); padding: var(--space-2xl) var(--gutter); }
   .cover-copy { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: var(--space-l) var(--space-xl); align-items: end; }
   .cover-copy h2 { font-size: clamp(2.6rem, 1rem + 4.4vw, 5.6rem); color: var(--white); letter-spacing: -0.05em; line-height: 0.92; }

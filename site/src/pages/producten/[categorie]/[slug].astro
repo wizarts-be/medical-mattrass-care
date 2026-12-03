@@ -7,7 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import QuoteBand from '../../../components/QuoteBand.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { productTekst } from '../../../lib/teksten';
-import { zichtbaar, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
+import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
 import { bedrijf } from '../../../data/site.mjs';
 
 export function getStaticPaths() {
@@ -16,6 +16,8 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const c = categorie(p.categorie);
 const h = hoes(p.hoes);
+// Mattress pages point to the duvets (client meeting, 2026-12)
+const dekbed = p.categorie === 'matrassen' ? zichtbaar.find((x) => x.slug === 'mmc-bicolor') : null;
 const meer = productTekst(p.slug);
 const verwant = perCategorie(p.categorie).filter((x) => x.slug !== p.slug).slice(0, 4);
 const fotos = [
@@ -123,6 +125,17 @@ const jsonld = {
     </div>
   </div>
 
+  {dekbed && (
+    <aside class="upsell" aria-labelledby="upsell">
+      <img src={fotoUrl('bicolor-azur-hemelsblauw.jpg')} alt="MMC Bicolor dekbed in azur en hemelsblauw" width="484" height="530" loading="lazy" />
+      <div>
+        <h2 id="upsell" class="title-xl">Hebt u onze dekbedden al bekeken?</h2>
+        <p>De MMC Bicolor heeft twee kleuren, één langs elke kant, en is wasbaar op 40 °C.</p>
+        <a class="btn btn--light" href={productUrl(dekbed)}>Bekijk de dekbedden <Icon name="arrow" /></a>
+      </div>
+    </aside>
+  )}
+
   <MeerTekst titel={`Meer over ${p.naam}.`} blokken={meer} size="m" tone="white" />
 
   {verwant.length > 0 && (
@@ -200,6 +213,13 @@ const jsonld = {
   .docs a { display: inline-flex; gap: 0.6rem; align-items: center; color: var(--ink); font-weight: 500; }
   .docs :global(svg) { width: 1.1rem; color: var(--orange-deep); }
   .fiche { justify-self: start; color: var(--ink); }
+
+  .upsell { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); background: var(--indigo); color: var(--on-indigo); }
+  .upsell img { width: 100%; height: 100%; max-height: 26rem; object-fit: cover; }
+  .upsell > div { display: grid; gap: 1.1rem; justify-items: start; align-content: center; padding: var(--space-l) var(--gutter); }
+  .upsell h2 { color: var(--white); font-size: var(--step-3); max-width: 18ch; }
+  .upsell p { color: var(--on-indigo-muted); font-size: var(--step-1); max-width: 40ch; }
+  @media (max-width: 700px) { .upsell { grid-template-columns: 1fr; } .upsell img { max-height: 16rem; } }
 
   .related .split-head .link-arrow { justify-self: start; color: var(--ink); margin-bottom: 0.5rem; }
 

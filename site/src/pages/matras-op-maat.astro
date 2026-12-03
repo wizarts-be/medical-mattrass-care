@@ -7,20 +7,20 @@ import Icon from '../components/Icon.astro';
 import { zichtbaar } from '../lib/catalogus.mjs';
 
 const wat = [
-  { t: 'Matrassen', d: 'Lengte, breedte en dikte, en de opbouw: koudschuim, traagschuim en densiteit.' },
-  { t: 'Hulpstukken', d: 'Cilinders, wiggen en zitkussens in de maat van uw bed of rolstoel.' },
-  { t: 'Hoofdkussens', d: 'De MMC PUP 23 in een andere maat.' },
-  { t: 'Hoezen', d: 'De MMC 210 PU-hoes op maat van uw bestaande matrassen.' },
+  { t: 'De maat', d: 'Lengte, breedte en dikte, voor elk bed.' },
+  { t: 'De opbouw', d: 'Koudschuim, traagschuim of een combinatie van beide.' },
+  { t: 'De stevigheid', d: 'De densiteit van het schuim, voor meer of minder steun.' },
+  { t: 'De hoes', d: 'De MMC 210 PU-hoes, gemaakt op de maat van uw matras.' },
 ];
 const stappen = [
-  { t: 'U stuurt de maten.', d: 'Samen met het gebruik: wie ligt of zit erop, hoe lang, op welk bed of in welke rolstoel.' },
+  { t: 'U stuurt de maten.', d: 'Samen met het gebruik: wie ligt erop, hoe lang en op welk bed.' },
   { t: 'Wij stellen een opbouw voor.', d: 'Schuimsoort, densiteit en hoes, met een offerte. Op vraag eerst een staal.' },
   { t: 'Wij maken en leveren.', d: 'In ons Vlaams productiehuis.' },
 ];
-const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex', 'mmc-cg-02', 'mmc-zp-05', 'mmc-km-14'].includes(p.slug));
+const voorbeelden = zichtbaar.filter((p) => p.maatwerk && p.categorie === 'matrassen');
 ---
-<Base title="Medische matras op maat laten maken | Medical Mattress Care" description="Laat uw medische matras, kussen of zitkussen op maat maken in ons eigen productiehuis. U geeft de maten, wij stellen schuim en hoes voor. Vraag uw offerte.">
-  <PageHead title="Medische matrassen en kussens" accent="op maat" lede="Niet elk bed of elke rolstoel heeft een standaardmaat, en niet elke zorgsituatie vraagt dezelfde steun. Daarom maken we uw medische matras op maat, net als kussens en zitkussens. U geeft ons de maten, wij zoeken het schuim en de hoes die erbij passen." crumbs={[{ label: 'Maatwerk' }]}>
+<Base title="Medische matras op maat laten maken | Medical Mattress Care" description="Laat uw medische matras op maat maken in ons eigen productiehuis. U geeft de maten, wij stellen schuim en hoes voor. Vraag uw offerte.">
+  <PageHead title="Medische matrassen" accent="op maat" lede="Niet elk bed heeft een standaardmaat, en niet elke zorgsituatie vraagt dezelfde steun. Daarom maken we uw medische matras op maat. U geeft ons de maten, wij zoeken het schuim en de hoes die erbij passen." crumbs={[{ label: 'Maatwerk' }]}>
     <div class="head-cta">
       <a class="btn" href="/offerte/?type=maatwerk">Vraag een offerte aan <Icon name="arrow" /></a>
       <a class="btn btn--ghost" href="/producten/">Bekijk onze producten</a>
@@ -38,7 +38,7 @@ const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex'
   </section>
 
   <section class="band band--tall band--sheet" aria-labelledby="wat">
-    <h2 id="wat" class="title-xl what-title">Wat kunnen we op maat maken?</h2>
+    <h2 id="wat" class="title-xl what-title">Wat kunnen we aan uw matras op maat maken?</h2>
     <dl class="ruled">
       {wat.map((w) => (<div><dt>{w.t}</dt><dd>{w.d}</dd></div>))}
     </dl>
@@ -61,12 +61,12 @@ const voorbeelden = zichtbaar.filter((p) => p.maatwerk && ['mmc-v10', 'mmc-flex'
   <section class="band band--white" aria-labelledby="ook">
     <div class="split-head">
       <h2 id="ook" class="title-xl">Ook op maat<br />verkrijgbaar.</h2>
-      <p>Een paar producten die we vaak in een andere maat of opbouw maken.</p>
+      <p>Matrassen die we vaak in een andere maat of opbouw maken.</p>
     </div>
     <ul class="grid-cards">{voorbeelden.map((p) => <ProductCard p={p} />)}</ul>
   </section>
 
-  <QuoteBand steps={[]} lines={['Vraag uw matras of kussen', 'op maat aan.']} text="Niet zeker van de maten of de opbouw? Geen probleem. Vertel ons wat u nodig hebt, dan zoeken we samen naar de beste oplossing. U krijgt van ons een voorstel en een prijs." href="/offerte/?type=maatwerk" label="Vraag een offerte aan" />
+  <QuoteBand steps={[]} lines={['Vraag uw matras', 'op maat aan.']} text="Niet zeker van de maten of de opbouw? Geen probleem. Vertel ons wat u nodig hebt, dan zoeken we samen naar de beste oplossing. U krijgt van ons een voorstel en een prijs." href="/offerte/?type=maatwerk" label="Vraag een offerte aan" />
 </Base>
 
 <style>

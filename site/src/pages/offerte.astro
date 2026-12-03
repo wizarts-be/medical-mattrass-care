@@ -27,9 +27,20 @@ const groepen = rubrieken
   .filter((c) => c.items.length);
 ---
 <Base title="Offerte aanvragen" description="Vraag een offerte, een staal of een technische fiche aan bij Medical Mattress Care. Geef de producten en aantallen door, u krijgt snel antwoord.">
-  <PageHead title="Vraag" accent="uw prijs." lede="Geef door welke producten en hoeveel. Wij sturen een offerte, een staal of de technische fiche." crumbs={[{ label: 'Offerte' }]} />
+  <PageHead title="Vraag" accent="uw prijs." lede="Geef door welke producten en hoeveel. Wij sturen een offerte, een staal of de technische fiche." crumbs={[{ label: 'Offerte' }]} tone="image" image={{ src: '/img/hero/hero-bed-2560.webp', mobile: '/img/hero/hero-bed-1280.webp', position: '70% 60%' }}>
+    <a class="btn btn--light" href="#aanvraag">Start uw aanvraag <Icon name="arrow" /></a>
+  </PageHead>
 
-  <div class="band band--sheet layout">
+  <section class="band band--white zo" aria-labelledby="zo">
+    <h2 id="zo" class="title-xl">Zo werkt het.</h2>
+    <ol class="ruled" style="--cols:3">
+      <li><strong>Kies uw producten</strong><span>Tik aan wat u nodig hebt en geef het aantal door.</span></li>
+      <li><strong>Verstuur uw aanvraag</strong><span>Vul uw gegevens in. Een bestelcode hoeft niet.</span></li>
+      <li><strong>Ontvang uw offerte</strong><span>Wij sturen uw prijs, een staal of de technische fiche.</span></li>
+    </ol>
+  </section>
+
+  <div class="band band--sheet layout" id="aanvraag">
     <form class="form" novalidate data-form data-type="offerte" data-endpoint={ENDPOINT} data-mail={bedrijf.email}>
       <fieldset class="field">
         <legend>Wat wilt u aanvragen?</legend>
@@ -434,7 +445,8 @@ const groepen = rubrieken
 </script>
 
 <style>
-  .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); gap: var(--space-l) var(--space-xl); align-items: start; padding-top: var(--space-l); }
+  .zo { display: grid; gap: var(--space-l); padding-block: var(--space-l) var(--space-xl); }
+  .layout { scroll-margin-top: var(--header-h); display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 24rem); gap: var(--space-l) var(--space-xl); align-items: start; padding-top: var(--space-xl); }
   .form { display: grid; gap: var(--space-l); background: var(--white); padding: clamp(1.25rem, 1rem + 2.5vw, 3rem); max-width: 56rem; min-width: 0; }
   .form legend, .form > .field > label { font-family: var(--display); font-stretch: 112%; font-weight: 680; font-size: var(--step-1); letter-spacing: -0.02em; color: var(--ink); }
   fieldset { border: 0; padding: 0; min-width: 0; }

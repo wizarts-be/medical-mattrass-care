@@ -17,13 +17,14 @@ const code = p.code && p.code !== p.naam ? p.code : null;
 const len = Math.max(...p.naam.split(/\s+/).map((w: string) => w.length));
 const big = variant === 'lead' || variant === 'feature';
 const h = big ? hoes(p.hoes) : null;
-const fam = kussenSoort(p)?.label ?? categorie(p.categorie)?.naam;
+const soort = kussenSoort(p);
+const fam = soort?.label ?? categorie(p.categorie)?.naam;
 ---
 <li class:list={['card', `v-${variant}`]} style={style} data-filters={filtersVan(p).join(' ')} data-zoek={`${p.naam} ${p.code ?? ''} ${p.kort}`.toLowerCase()}>
   <a href={productUrl(p)}>
     <span class="img"><ProductImage p={p} size={big ? 'large' : 'thumb'} /></span>
     <span class="txt">
-      {fam && <span class="fam">{fam}</span>}
+      {fam && <span class:list={['fam', { label: soort }]}>{fam}</span>}
       {code && <span class="code">{code}</span>}
       <H class="name" style={`--len:${len}`}>{p.naam}</H>
       <span class="kort">{p.kort}</span>
@@ -61,6 +62,8 @@ const fam = kussenSoort(p)?.label ?? categorie(p.categorie)?.naam;
   .kort { font-size: var(--step--1); color: var(--muted); line-height: 1.45; max-width: 44ch; }
   /* family name: only in the filtered catalogue, where the family heads are gone */
   .fam { display: none; font-size: var(--step--1); color: var(--muted); }
+  /* cushions always show their kind */
+  .card .fam.label { display: block; justify-self: start; padding: 0.15rem 0.55rem; border: 1px solid var(--lilac); color: var(--ink); font-size: 0.8125rem; font-weight: 500; }
   .meta { font-size: var(--step--1); font-weight: 500; font-variant-numeric: tabular-nums; }
   .facts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
   .facts span { font-size: var(--step--1); font-weight: 500; padding: 0.3rem 0.7rem; border: 1px solid var(--sheet-line); background: var(--white); }

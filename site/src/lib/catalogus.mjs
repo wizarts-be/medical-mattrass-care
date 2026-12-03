@@ -15,7 +15,8 @@ export const categorie = (slug) => categorieen.find((c) => c.slug === slug);
 
 /** Kind of cushion (zitkussens, hoofdkussens, positioneringskussens), or null. */
 export const kussenSoort = (p) => kussenSoorten.find((k) => k.slug === (p.kussen ?? p.categorie)) ?? null;
-export const kussens = zichtbaar.filter(kussenSoort);
+/** All cushions, grouped by kind. */
+export const kussens = kussenSoorten.flatMap((k) => zichtbaar.filter((p) => kussenSoort(p) === k));
 const kussenCategorieen = kussenSoorten.map((k) => k.slug);
 
 /**
@@ -28,7 +29,10 @@ export const rubrieken = [
   ...categorieen.filter((c) => c.slug !== 'matrassen' && !kussenCategorieen.includes(c.slug)),
 ];
 export const rubriekVan = (p) => (kussenSoort(p) ? 'kussens' : p.categorie);
-export const perRubriek = (slug) => zichtbaar.filter((p) => rubriekVan(p) === slug);
+export const perRubriek = (slug) => slug === 'kussens' ? kussens : zichtbaar.filter((p) => rubriekVan(p) === slug);
+
+/** Breadcrumb step for a cushion category: these sit under Kussens. */
+export const kussenKruimel = (slug) => (kussenCategorieen.includes(slug) ? [{ href: '/producten/kussens/', label: 'Kussens' }] : []);
 
 /** The filters of the products page this product answers to. */
 export const filtersVan = (p) => {

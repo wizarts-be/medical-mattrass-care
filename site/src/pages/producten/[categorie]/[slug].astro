@@ -7,7 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import QuoteBand from '../../../components/QuoteBand.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { productTekst } from '../../../lib/teksten';
-import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
+import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar, kussenKruimel } from '../../../lib/catalogus.mjs';
 import { bedrijf } from '../../../data/site.mjs';
 
 export function getStaticPaths() {
@@ -32,7 +32,7 @@ const jsonld = {
 };
 ---
 <Base title={p.naam} description={`${p.naam}${p.code ? ` (${p.code})` : ''}: ${p.kort} Van Medical Mattress Care. Vraag uw offerte aan.`} jsonld={jsonld}>
-  <PageHead title={p.naam} crumbs={[{ href: '/producten/', label: 'Producten' }, { href: categorieUrl(c), label: c.naam }, { label: p.naam }]}>
+  <PageHead title={p.naam} crumbs={[{ href: '/producten/', label: 'Producten' }, ...kussenKruimel(c.slug), { href: categorieUrl(c), label: c.naam }, { label: p.naam }]}>
     <Fragment slot="above">{p.code && p.code !== p.naam && <p class="pcode">{p.code}</p>}</Fragment>
     <Fragment slot="below">
       <p class="kort">{p.kort}</p>

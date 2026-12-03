@@ -6,7 +6,7 @@ import QuoteBand from '../../../components/QuoteBand.astro';
 import Icon from '../../../components/Icon.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { categorieTekst } from '../../../lib/teksten';
-import { categorieen, perCategorie, categorieUrl, afbreekbaar } from '../../../lib/catalogus.mjs';
+import { categorieen, perCategorie, categorieUrl, afbreekbaar, kussenKruimel } from '../../../lib/catalogus.mjs';
 
 export function getStaticPaths() {
   return categorieen.filter((c) => perCategorie(c.slug).length).map((c) => ({ params: { categorie: c.slug }, props: { c } }));
@@ -32,7 +32,7 @@ const rest = (n - 1) % cols;
 const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full row
 ---
 <Base title={c.metaTitel ?? c.naam} description={c.metaBeschrijving ?? `${c.naam} van Medical Mattress Care. ${c.intro}`}>
-  <PageHead title={c.titel ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, { label: c.naam }]} compact split>
+  <PageHead title={c.titel ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, ...kussenKruimel(c.slug), { label: c.naam }]} compact split>
     <dl class="facts">
       {feiten.map(([k, v, s]) => (<div><dt>{k}</dt><dd><strong>{v}</strong>{s && <span>{s}</span>}</dd></div>))}
     </dl>

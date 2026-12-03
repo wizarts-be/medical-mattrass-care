@@ -9,7 +9,7 @@ export const producten = [
   // ───────── Matrassen ─────────
   {
     slug: 'mmc-v10', code: 'MMC V10', naam: 'MMC V10', categorie: 'matrassen', status: 'actief', uitgelicht: true,
-    toepassingen: ['druk', 'hygiene'],
+    toepassingen: ['druk'],
     kort: 'Visco matras in vier breedtes: 10 cm koudschuim onder 5 cm traagschuim.',
     omschrijving: [
       'De MMC V10 is een van onze toppers. Een kern van 10 cm brandvertragend koudschuim (CMHR 40) draagt een toplaag van 5 cm traagschuim (Visco 50), die zich naar het lichaam vormt en de druk spreidt.',
@@ -59,7 +59,7 @@ export const producten = [
   },
   {
     slug: 'mmc-s-reeks', code: 'MMC S08 A tot S11 A', naam: 'MMC S-reeks', categorie: 'matrassen', status: 'actief',
-    toepassingen: ['hygiene', 'slaap'],
+    toepassingen: ['slaap'],
     kort: 'Koudschuim matras van 15 cm, in vier densiteiten.',
     omschrijving: [
       'De matrassen van de S-reeks bestaan uit één blok brandvertragend koudschuim van 15 cm. U kiest de densiteit naar het gebruik: hoe hoger het getal, hoe steviger en duurzamer het schuim.',
@@ -71,7 +71,7 @@ export const producten = [
   },
   {
     slug: 'politiecelmatras', code: null, naam: 'Politiecelmatras', categorie: 'matrassen', status: 'actief',
-    toepassingen: ['hygiene', 'val'],
+    toepassingen: ['val'],
     kort: 'Dichtgestikte matras van 12 cm CMHR 35, voor cellen en crisisruimtes.',
     omschrijving: [
       'Een robuuste matras van 12 cm brandvertragend koudschuim, volledig dichtgestikt in de hoes. Zonder rits, zodat er niets te openen valt en de matras snel te reinigen is.',
@@ -201,7 +201,7 @@ export const producten = [
   // ───────── Hoofdkussens ─────────
   {
     slug: 'mmc-pup-23', code: 'MMC PUP 23', naam: 'MMC hoofdkussen (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief', uitgelicht: true,
-    toepassingen: ['slaap', 'hygiene'],
+    toepassingen: ['slaap'],
     kort: 'Hoofdkussen 60 x 60 cm met holle vezel en afneembare PU-hoes.',
     omschrijving: [
       'Een soepel, zijdezacht kussen in MMC 120 PU, afneembaar en apart wasbaar dankzij een binnenhoes. De vulling is gesiliconiseerde polyester holle vezel die zo dicht mogelijk aanleunt bij natuurlijk dons.',
@@ -212,7 +212,7 @@ export const producten = [
   },
   {
     slug: 'mmc-pup-23-sop', code: 'MMC PUP 23 SOP', naam: 'MMC hoofdkussen SOP (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief',
-    toepassingen: ['slaap', 'hygiene'],
+    toepassingen: ['slaap'],
     kort: 'Zoals het MMC hoofdkussen PUP 23, maar volledig dichtgestikt.',
     omschrijving: ['Hetzelfde hoofdkussen als de PUP 23, met de hoes in MMC 120 PU volledig dichtgestikt. Zonder rits of opening, dus snel af te wassen en te ontsmetten.'],
     specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, volledig dichtgestikt'], ['Verpakking', 'individueel']],
@@ -278,7 +278,7 @@ export const producten = [
   // ───────── Onderleggers en hoeslakens ─────────
   {
     slug: 'mmc-hoeslaken', code: 'MMC HOESLAKEN', naam: 'MMC hoeslaken', categorie: 'onderleggers-en-hoeslakens', status: 'actief',
-    toepassingen: ['hygiene', 'druk'],
+    toepassingen: ['druk'],
     kort: 'Gebreid zorghoeslaken, door één persoon op te leggen.',
     omschrijving: [
       'Een gebreid hoeslaken voor de zorg, door één persoon op te leggen en dus minder arbeidsintensief. De rek zit in de lengte van de stof, zodat het laken strak blijft zitten, ook als het bed omhoog staat.',
@@ -289,7 +289,7 @@ export const producten = [
   },
   {
     slug: 'mmc-incopad-flap', code: 'MMC Incopad Flap', naam: 'MMC Incopad met flap', categorie: 'onderleggers-en-hoeslakens', status: 'actief',
-    toepassingen: ['hygiene'],
+    toepassingen: [],
     kort: 'Wasbare onderlegger die tot 3 liter opvangt.',
     omschrijving: ['Een wasbare onderlegger die de persoon droog en comfortabel houdt. Drie lagen: onderaan ondoordringbaar, bovenaan uiterst zacht polyester voor een super droog gevoel. De onderlegger absorbeert pas goed na de eerste wasbeurt.'],
     specs: [['Opbouw', 'drie lagen'], ['Opvangcapaciteit', 'maximaal 3 liter'], ['Bovenlaag', 'zacht polyester']],
@@ -299,7 +299,7 @@ export const producten = [
   // ───────── Verzorgingskussens en kindermatrassen ─────────
   {
     slug: 'mmc-bwk-13', code: 'MMC BWK 13', naam: 'MMC Verzorgingskussen', categorie: 'verzorgingskussen-en-kindermatras', status: 'actief',
-    toepassingen: ['kinderen', 'hygiene'],
+    toepassingen: ['kinderen'],
     kort: 'Verzorgingskussen (babywaskussen) in HR 25, met afritsbare PU-hoes.',
     omschrijving: ['Een verzorgingskussen uit HR 25, schuim met een densiteit van 25 kg/m³, brandvertragend. De MMC 210 PU-hoes ritst u eenvoudig af dankzij de L-sluiting, dus gemakkelijk wasbaar.'],
     specs: [['Schuim', 'HR 25, brandvertragend'], ['Hoes', 'MMC 210 PU-hoes met L-sluiting']],
@@ -350,7 +350,7 @@ export const producten = [
     ['mmc-wasbare-overall', 'Wasbare overall met capuchon', 'Herbruikbare overall met vaste capuchon, in drie maten.', 'Een overall met vaste capuchon en een afgedekte ritssluiting. Elastiek rond het gezicht, verstelbaar in de taille en aan manchetten en enkels.', [['Sluiting', 'rits met afdekking'], ['Elastiek', 'gezicht, taille, manchetten en enkels'], ['Classificatie', 'persoonlijk beschermingsmiddel (PBM)'], ['Maten', 'M (170 cm), L (185 cm), XL (200 cm)']], 'mmc-wasbare-overall.jpg', 'Tekening van de wasbare overall met capuchon'],
   ].map(([slug, naam, kort, tekst, eigen, foto, alt]) => ({
     slug, code: null, naam, categorie: 'corona', status: 'actief', staal: false,
-    toepassingen: ['hygiene'],
+    toepassingen: slug === 'mmc-wasbare-schort' ? ['hygiene'] : [],
     kort,
     omschrijving: [tekst, 'Gemaakt uit een waterbestendige en ademende stof: gebreid polyester met een membraan van polyurethaan, dezelfde technologie als in onze bedbescherming. Gegarandeerd 30 wasbeurten op 95 °C. Was voor het eerste gebruik en na elk gebruik, met neutrale zeep zonder bleekmiddel.'],
     specs: [...eigen, ['Stof', 'gebreide interlock 100% polyester 65 g/m² op membraan 100% polyurethaan, 95 g/m²'], ['Waterbestendig', '> 500 cm (UNE EN ISO 20811)'], ['Ademend', '> 150 g/m² per 24 u (BS 7209)'], ['Wassen', '30 keer op 95 °C, niet strijken, geen chloor'], ['Normen', 'EN 13795-1:2020, Oeko-Tex klasse I en II'], ['Kleur', 'wit']],

@@ -350,7 +350,7 @@ export const producten = [
     ['mmc-wasbare-overall', 'Wasbare overall met capuchon', 'Herbruikbare overall met vaste capuchon, in drie maten.', 'Een overall met vaste capuchon en een afgedekte ritssluiting. Elastiek rond het gezicht, verstelbaar in de taille en aan manchetten en enkels.', [['Sluiting', 'rits met afdekking'], ['Elastiek', 'gezicht, taille, manchetten en enkels'], ['Classificatie', 'persoonlijk beschermingsmiddel (PBM)'], ['Maten', 'M (170 cm), L (185 cm), XL (200 cm)']], 'mmc-wasbare-overall.jpg', 'Tekening van de wasbare overall met capuchon'],
   ].map(([slug, naam, kort, tekst, eigen, foto, alt]) => ({
     slug, code: null, naam, categorie: 'corona', status: 'actief', staal: false,
-    toepassingen: slug === 'mmc-wasbare-schort' ? ['hygiene'] : [],
+    toepassingen: ['hygiene'],
     kort,
     omschrijving: [tekst, 'Gemaakt uit een waterbestendige en ademende stof: gebreid polyester met een membraan van polyurethaan, dezelfde technologie als in onze bedbescherming. Gegarandeerd 30 wasbeurten op 95 °C. Was voor het eerste gebruik en na elk gebruik, met neutrale zeep zonder bleekmiddel.'],
     specs: [...eigen, ['Stof', 'gebreide interlock 100% polyester 65 g/m² op membraan 100% polyurethaan, 95 g/m²'], ['Waterbestendig', '> 500 cm (UNE EN ISO 20811)'], ['Ademend', '> 150 g/m² per 24 u (BS 7209)'], ['Wassen', '30 keer op 95 °C, niet strijken, geen chloor'], ['Normen', 'EN 13795-1:2020, Oeko-Tex klasse I en II'], ['Kleur', 'wit']],

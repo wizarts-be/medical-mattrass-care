@@ -16,7 +16,7 @@ export function alleRedirects() {
   const r = { ...oudeUrls };
   for (const [oud, nieuw] of Object.entries(vorigeCategorieSlugs)) {
     r[`/producten/${oud}/`] = `/producten/${nieuw}/`;
-    for (const p of producten.filter((x) => x.categorie === nieuw && !x.eigenPagina)) {
+    for (const p of producten.filter((x) => x.categorie === nieuw && !x.eigenPagina && x.status !== 'uit-gamma')) {
       r[`/producten/${oud}/${p.slug}/`] = `/producten/${nieuw}/${p.slug}/`;
     }
   }

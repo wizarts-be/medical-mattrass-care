@@ -266,7 +266,7 @@ export const producten = [
     aanname: 'Naam van de vijfde kleurcombinatie te bevestigen (op de foto donkerbruin / beige).',
   },
   {
-    slug: 'mmc-baby-dekbed', code: null, naam: 'MMC baby dekbed', categorie: 'wasbare-dekbedden', status: 'actief',
+    slug: 'mmc-baby-dekbed', code: null, naam: 'MMC baby dekbed', categorie: 'wasbare-dekbedden', status: 'uit-gamma', // post-it 2026-12-01: mag weg
     toepassingen: ['kinderen'],
     kort: 'Baby dekbed 120 x 80 cm in baby rose of baby blue.',
     omschrijving: ['Dezelfde opbouw als de MMC Bicolor, op babymaat. Wasvoorschriften zoals de MMC Bicolor.'],

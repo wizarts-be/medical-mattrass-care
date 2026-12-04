@@ -64,7 +64,6 @@ export const categorieTeksten = {
       { kop: 'Twee kleuren, één dekbed', tekst: 'De MMC Bicolor is een wasbaar dekbed dat langs beide zijden bruikbaar is, telkens in een andere kleur. Zo wisselt u het uitzicht van een kamer zonder een tweede dekbed. U kiest uit onder meer navy blauw en grijs, bordeaux en grijs, of azur en hemelsblauw.' },
       { kop: 'Vulling en levensduur', tekst: 'De vulling is 300 g/m² soft Neotherm holle vezel, die zo dicht mogelijk aanleunt bij natuurlijk dons. Ze blijft elastisch, soepel en veerkrachtig, en is horizontaal gestikt samen met de microfiber stof. Bij normaal gebruik gaat de MMC Bicolor 8 jaar mee.' },
       { kop: 'Wassen en brandveiligheid', tekst: 'Dit wasbare dekbed gaat op 40 °C in de wasmachine en mag naar de droogkuis; bleken mag niet. Het is brandveilig getest volgens EN ISO 12952:2010, de sigarettentest. Elk dekbed is individueel verpakt, met 8 stuks per kleur in een doos.' },
-      { kop: 'Voor de kleinsten', tekst: 'Het MMC baby dekbed heeft dezelfde opbouw op babymaat: 120 x 80 cm, met 150 g/m² vulling, in baby rose of baby blue. U bestelt minimaal 200 stuks per kleur. Wilt u eerst voelen? Vraag een staal of een offerte aan.' },
     ],
   },
 
@@ -86,7 +85,7 @@ export const categorieTeksten = {
       { kop: 'Schuim op kindermaat', tekst: 'Het verzorgingskussen en de kindermatras zijn gemaakt uit HR 25, brandvertragend koudschuim met een densiteit van 25 kg/m³. De kindermatras meet 120 x 60 x 8 cm en is ook op maat te maken.' },
       { kop: 'Afritsen met de L-sluiting', tekst: 'Beide producten zitten in de MMC 210 PU-hoes met L-sluiting. Zo neemt u de hoes snel af en brengt u ze weer aan. Ze is wasbaar op 95 °C, ondoordringbaar voor water en urine en bestand tegen de gangbare ontsmettingsmiddelen.' },
       { kop: 'Voor welke plek', tekst: 'Het verzorgingskussen, ook babywaskussen genoemd, ligt op de verzorgingstafel op een kraamafdeling of in een kinderdagverblijf. De kindermatras past in een kinderbed in de opvang of op pediatrie.' },
-      { kop: 'Maat en bestelling', tekst: 'Heeft uw bed een andere maat dan 120 x 60 cm, dan maakt MMC de kindermatras op maat, in dezelfde hoes. Zoekt u ook een dekbed op babymaat, kijk dan bij de dekbedden: het MMC baby dekbed bestaat in baby rose en baby blue. Vraag een offerte of een staal aan.' },
+      { kop: 'Maat en bestelling', tekst: 'Heeft uw bed een andere maat dan 120 x 60 cm, dan maakt MMC de kindermatras op maat, in dezelfde hoes. Vraag een offerte of een staal aan.' },
     ],
   },
 

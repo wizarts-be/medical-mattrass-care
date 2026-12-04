@@ -20,8 +20,10 @@
 /dekbedden /producten/wasbare-dekbedden/ 301
 /mmc-bicolor/ /producten/wasbare-dekbedden/mmc-bicolor/ 301
 /mmc-bicolor /producten/wasbare-dekbedden/mmc-bicolor/ 301
-/mmc-baby-dekbed/ /producten/wasbare-dekbedden/mmc-baby-dekbed/ 301
-/mmc-baby-dekbed /producten/wasbare-dekbedden/mmc-baby-dekbed/ 301
+/mmc-baby-dekbed/ /producten/wasbare-dekbedden/ 301
+/mmc-baby-dekbed /producten/wasbare-dekbedden/ 301
+/producten/wasbare-dekbedden/mmc-baby-dekbed/ /producten/wasbare-dekbedden/ 301
+/producten/wasbare-dekbedden/mmc-baby-dekbed /producten/wasbare-dekbedden/ 301
 /hoes-wegwerplakens/ /producten/onderleggers-en-hoeslakens/ 301
 /hoes-wegwerplakens /producten/onderleggers-en-hoeslakens/ 301
 /hoes-baby-kinder/ /producten/verzorgingskussen-en-kindermatras/ 301
@@ -138,8 +140,6 @@
 /producten/dekbedden /producten/wasbare-dekbedden/ 301
 /producten/dekbedden/mmc-bicolor/ /producten/wasbare-dekbedden/mmc-bicolor/ 301
 /producten/dekbedden/mmc-bicolor /producten/wasbare-dekbedden/mmc-bicolor/ 301
-/producten/dekbedden/mmc-baby-dekbed/ /producten/wasbare-dekbedden/mmc-baby-dekbed/ 301
-/producten/dekbedden/mmc-baby-dekbed /producten/wasbare-dekbedden/mmc-baby-dekbed/ 301
 /producten/lakens/ /producten/onderleggers-en-hoeslakens/ 301
 /producten/lakens /producten/onderleggers-en-hoeslakens/ 301
 /producten/lakens/mmc-hoeslaken/ /producten/onderleggers-en-hoeslakens/mmc-hoeslaken/ 301

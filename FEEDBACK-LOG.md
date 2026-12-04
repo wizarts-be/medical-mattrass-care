@@ -1,6 +1,6 @@
 # Feedback log, client meeting (branch `feedback`)
 
-State on 2026-12-04. Branch `feedback`, started from `main` (fd077e3). Local only: not pushed, not merged, not deployed.
+State on 2026-12-04. Branch `feedback`, started from `main` (fd077e3). On 2026-12-04 merged into `main` and pushed. The old version is kept in branch `pre-feedback` (fd077e3): go back to it if the client is not happy. The GitHub Pages preview is not updated yet.
 Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad recording: the client sat far from the microphone). Meeting with Jasper, Stijn and the client.
 
 ## Done (one commit per point, so each can be reverted)

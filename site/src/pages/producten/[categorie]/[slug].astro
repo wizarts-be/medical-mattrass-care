@@ -7,7 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import QuoteBand from '../../../components/QuoteBand.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { productTekst } from '../../../lib/teksten';
-import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar, kussenKruimel } from '../../../lib/catalogus.mjs';
+import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar, kussenKruimel, kussenEnHoes } from '../../../lib/catalogus.mjs';
 import { bedrijf } from '../../../data/site.mjs';
 
 export function getStaticPaths() {
@@ -36,6 +36,7 @@ const jsonld = {
     <Fragment slot="above">{p.code && p.code !== p.naam && <p class="pcode">{p.code}</p>}</Fragment>
     <Fragment slot="below">
       <p class="kort">{p.kort}</p>
+      {kussenEnHoes(p) && <p class="kh">Kussen + hoes</p>}
       {p.status === 'te-bevestigen' && <p class="note">Beschikbaarheid op aanvraag.</p>}
     </Fragment>
     <div class="head-cta">
@@ -85,6 +86,7 @@ const jsonld = {
         <table class="spec">
           <caption>Specificaties</caption>
           <tbody>
+            {kussenEnHoes(p) && <tr><th scope="row">Geleverd als</th><td>kussen + hoes</td></tr>}
             {p.specs.map(([k, v]: string[]) => (<tr><th scope="row">{k}</th><td>{v}</td></tr>))}
             {p.badstof && <tr><th scope="row">Badstofhoes apart</th><td><span class="code">{p.badstof}</span></td></tr>}
           </tbody>
@@ -178,6 +180,7 @@ const jsonld = {
 <style>
   .pcode { font-weight: 500; letter-spacing: 0.04em; color: var(--orange-deep); font-size: var(--step-0); margin-bottom: 1rem; font-variant-numeric: tabular-nums; }
   .kort { margin-top: 1.4rem; font-size: var(--step-1); color: var(--muted); max-width: 36ch; line-height: 1.45; }
+  .kh { margin-top: 0.8rem; font-weight: 600; color: var(--orange-deep); }
   .note { margin-top: 0.8rem; color: var(--orange-deep); font-weight: 500; }
   .head-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .head-cta .btn--ghost { --fg: var(--ink); --bd: var(--sheet-line); }

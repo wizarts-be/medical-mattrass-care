@@ -31,6 +31,10 @@ export const rubrieken = [
 export const rubriekVan = (p) => (kussenSoort(p) ? 'kussens' : p.categorie);
 export const perRubriek = (slug) => slug === 'kussens' ? kussens : zichtbaar.filter((p) => rubriekVan(p) === slug);
 
+/** Cushions delivered as cushion + cover. Post-its 2026-12-01: not the HP 04, ZP 05 and R3DV 07. */
+const zonderHoes = ['mmc-hp-04', 'mmc-zp-05', 'mmc-r3dv-07'];
+export const kussenEnHoes = (p) => !!kussenSoort(p) && !zonderHoes.includes(p.slug);
+
 /** Breadcrumb step for a cushion category: these sit under Kussens. */
 export const kussenKruimel = (slug) => (kussenCategorieen.includes(slug) ? [{ href: '/producten/kussens/', label: 'Kussens' }] : []);
 

@@ -7,7 +7,7 @@
 // Inside a filtered catalogue (.is-filtering) every variant falls back to a plain card.
 import ProductImage from './ProductImage.astro';
 import Icon from './Icon.astro';
-import { productUrl, hoes, categorie, kussenSoort, filtersVan } from '../lib/catalogus.mjs';
+import { productUrl, hoes, categorie, kussenSoort, filtersVan, kussenEnHoes } from '../lib/catalogus.mjs';
 interface Props { p: any; headingLevel?: 'h2' | 'h3'; variant?: 'card' | 'lead' | 'row' | 'feature'; style?: string }
 const { p, headingLevel = 'h3', variant = 'card', style } = Astro.props;
 const H = headingLevel;
@@ -36,6 +36,7 @@ const fam = soort?.label ?? categorie(p.categorie)?.naam;
         </span>
       )}
       {!big && maat && <span class="meta">{maat}</span>}
+      {kussenEnHoes(p) && <span class="kh">Kussen + hoes</span>}
       <span class="go">Bekijk product <Icon name="arrow" /></span>
     </span>
   </a>
@@ -64,6 +65,7 @@ const fam = soort?.label ?? categorie(p.categorie)?.naam;
   .fam { display: none; font-size: var(--step--1); color: var(--muted); }
   /* cushions always show their kind */
   .card .fam.label { display: block; justify-self: start; padding: 0.15rem 0.55rem; border: 1px solid var(--lilac); color: var(--ink); font-size: 0.8125rem; font-weight: 500; }
+  .kh { justify-self: start; font-size: var(--step--1); font-weight: 600; color: var(--orange-deep); }
   .meta { font-size: var(--step--1); font-weight: 500; font-variant-numeric: tabular-nums; }
   .facts { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
   .facts span { font-size: var(--step--1); font-weight: 500; padding: 0.3rem 0.7rem; border: 1px solid var(--sheet-line); background: var(--white); }

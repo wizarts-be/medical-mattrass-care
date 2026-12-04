@@ -18,6 +18,9 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 
+| Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
+| "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |
+
 Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. No filter: Normocare, voorbindschort, capuchon, overmouwen, overall (they stay on the site, under Coronaproducten).
 Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.
 
@@ -32,7 +35,7 @@ Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus
 ## Waiting for Jasper / the client
 
 1. **Hulpstukken**: which products? In the transcript the client links hulpstukken to positioning (3:30, 14:34) and says "hulpstukken is maybe the wrong word". It may already be covered by Kussens > Positioneringskussens. Jasper's notes still name it separately. Nothing built yet.
-2. **"kussens + hoes"**: the transcript (11:38–13:22) says this is about the separate fabric cover (code ending in B), ordered on its own, for example for home use (hospitals use the PU cover). Almost every cushion gets the line; the client marked the exceptions in the post-its. The post-it Sheet could not be opened. Now only the 7 bead cushions show "Badstofhoes apart".
+Post-its: all 5 open ones from 2026-12-01 are processed (police-cell mattress was already under mattresses).
 
 ## Claude's choices, to check
 

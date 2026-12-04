@@ -15,10 +15,10 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Every mattress page (6): block pointing to the Bicolor duvets (no popup) | 974a802 |
 | `/matras-op-maat/`: only about mattresses | 010867c |
 | Quote page: photo head, intro and button on the right, 3 steps | d66c200, 6674faa |
-| Hygiene filter (8): 210 PU cover, AT cover, masks type II, and all 5 washable protective items | 6ec68d5 + this round |
+| Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 
-Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. Only Normocare has no filter.
+Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. No filter: Normocare, voorbindschort, capuchon, overmouwen, overall (they stay on the site, under Coronaproducten).
 Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.
 
 ## Decided

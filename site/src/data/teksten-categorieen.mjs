@@ -25,7 +25,7 @@ export const categorieTeksten = {
   },
 
   zitkussens: {
-    titel: 'Een rolstoelkussen kiezen.',
+    titel: 'Rolstoelkussen of zitkussen?',
     intro: 'Wie urenlang in een rolstoel zit, draagt het gewicht op een klein oppervlak. Een goed rolstoelkussen verdeelt die druk en houdt het bekken op zijn plaats.',
     blokken: [
       { kop: 'Waarom zithouding telt', tekst: 'Wie onderuitzakt, schuift over het kussen. Die schuifkrachten belasten de huid extra, bovenop de druk op stuit en zitbeenderen. Een stabiele, rechte zithouding beperkt beide en verkleint zo het risico op decubitus.' },

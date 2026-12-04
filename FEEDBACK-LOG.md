@@ -1,47 +1,53 @@
 # Feedback log, client meeting (branch `feedback`)
 
-State on 2026-12-03. Branch `feedback`, started from `main` (fd077e3). Local only: not pushed, not merged, not deployed.
-Sources: Jasper's meeting notes and an AI summary of a poorly recorded meeting. Not everything is certain.
+State on 2026-12-04. Branch `feedback`, started from `main` (fd077e3). Local only: not pushed, not merged, not deployed.
+Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad recording: the client sat far from the microphone). Meeting with Jasper, Stijn and the client.
 
 ## Done (one commit per point, so each can be reverted)
 
-| Commit | What |
+| What | Commit |
 |---|---|
-| 7e9f069 | Furniture: 18 products, category and 17 photos removed; old links go to `/producten/` |
-| 6ec68d5 | Filter Hygiëne: only AT cover, masks type II, washable apron, 210 PU cover |
-| 1119ec7 | One family Kussens (19): labels and sub-filters zit 2, hoofd 5, positionering 12; page `/producten/kussens/`. Slaapcomfort filter gone. "Onderleggers en hoeslakens" is now called Bedtextiel |
-| 9b5bf97 | Home: duvet section with the 5 Bicolor colours |
-| 974a802 | Mattress pages: block pointing to the Bicolor (no popup) |
-| 010867c | `/matras-op-maat/`: only about mattresses |
-| d66c200 | Quote page: photo head and 3 steps |
-| 6674faa | Polish: quote head, word breaks, even grids |
-| 83775d3 | Kussens: label always visible on all 19 cards, sorted by kind, breadcrumb Producten > Kussens > kind |
-| (latest) | MMC ZP 05 moved to category zitkussens (old link redirects); category Rolstoelkussens is now called Zitkussens |
+| Furniture gone: 18 products, the category and 17 photos. Old links go to `/producten/` | 7e9f069 |
+| Kussens is one family (19): labels and sub-filters Zitkussen 2, Hoofdkussen 5, Positioneringskussen 12. Page `/producten/kussens/`. Slaapcomfort and Drukverlaging filters gone. "Onderleggers en hoeslakens" is now called Bedtextiel | 1119ec7, 83775d3 |
+| MMC ZP 05 moved to category zitkussens (old link redirects). Category Rolstoelkussens is now called Zitkussens | ce20c0f |
+| Zitkussens page: title and intro cover both cushions | (last commit) |
+| Home: section "Dekbedden met kleur." with the 5 Bicolor colours | 9b5bf97 |
+| Every mattress page (6): block pointing to the Bicolor duvets (no popup) | 974a802 |
+| `/matras-op-maat/`: only about mattresses | 010867c |
+| Quote page: photo head, intro and button on the right, 3 steps | d66c200, 6674faa |
+| Hygiene filter (8): 210 PU cover, AT cover, masks type II, and all 5 washable protective items | 6ec68d5 + this round |
+| Filter Valpreventie renamed Valbescherming, same as the category | this round |
 
-Filters now: Alles, Matrassen, Kussens, Valpreventie, Hygiëne, Dekbedden, Bedtextiel, Kinderen.
-Category URLs are unchanged (SEO); families and filters are in `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.
+Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. Only Normocare has no filter.
+Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.
 
-## Decided by Jasper
+## Decided
 
-- All furniture goes. Other products and their photos stay.
+- All furniture goes. All other products and their photos stay.
 - Page for nicest clients: skipped.
-- Duvets, children, loose covers, corona and Normocare keep their families; duvets get a filter.
+- Duvets, children, loose covers, corona and Normocare keep their families.
+- Duvets keep the name MMC Bicolor (transcript 21:25).
 
-## Waiting for Jasper
+## Waiting for Jasper / the client
 
-1. **Hulpstukken**: which products? No family or filter yet.
-2. **"kussens + hoes"** line on cushions: which ones do not get it ("niet kussens + hoes" in the post-its)? The post-it Sheet could not be opened. Nothing added yet.
+1. **Hulpstukken**: which products? In the transcript the client links hulpstukken to positioning (3:30, 14:34) and says "hulpstukken is maybe the wrong word". It may already be covered by Kussens > Positioneringskussens. Jasper's notes still name it separately. Nothing built yet.
+2. **"kussens + hoes"**: the transcript (11:38–13:22) says this is about the separate fabric cover (code ending in B), ordered on its own, for example for home use (hospitals use the PU cover). Almost every cushion gets the line; the client marked the exceptions in the post-its. The post-it Sheet could not be opened. Now only the 7 bead cushions show "Badstofhoes apart".
 
-## To check with Jasper (Claude's choices)
+## Claude's choices, to check
 
-- Filters Drukverlaging and Zitten were dropped; they were not in the new structure.
-- No filter (only Alles, search or family): Normocare, voorbindschort, capuchon, overmouwen, overall.
-- Some cushion product pages still say "Maatwerk mogelijk"; the home custom section was not changed.
-- Duvet photos are about 490 px wide: ask the supplier for better ones.
-- Bedtextiel: no pillowcases exist in the data, so none added.
-- Jasper's note for "positionering" breaks off ("komt er een filter met:"); read as the three cushion labels.
+- 8 cushion product pages still say "Maatwerk mogelijk" (true: visco cushions can be made to measure). Only the custom page was limited to mattresses.
+- Bedtextiel page: H1 is still "Onderleggers en hoeslakens voor zorgbedden" (Amber's SEO title).
+- The police-cell mattress is not in "Ook op maat" on the custom page, so the grid is full.
+- The word "hulpstukken" is still in general sentences ("matrassen en hulpstukken"), until question 1 is answered.
+- Duvet photos are about 490 px wide.
 
-## For Jasper himself
+## From the transcript, not for the site
 
-- Ask the supplier for photos.
+- Story about the masks during corona, and group figures (the recording is too unclear to quote).
+- Largest client group: "6 of the 7" buy from MMC. That is for the clients page, which was skipped.
+- Competitors as in PRODUCT.md.
+
+## To do outside the site
+
+- Photos: request them from the supplier. The transcript (18:58) does not make clear whether Jasper or the client does this.
 - Send the client the mail with the changes.

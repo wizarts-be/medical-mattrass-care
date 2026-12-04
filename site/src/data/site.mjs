@@ -89,7 +89,7 @@ export const kussenSoorten = [
 export const filters = [
   { slug: 'matrassen', naam: 'Matrassen' },
   { slug: 'kussens', naam: 'Kussens', sub: kussenSoorten },
-  { slug: 'val', naam: 'Valpreventie' },
+  { slug: 'val', naam: 'Valbescherming' },
   { slug: 'hygiene', naam: 'Hygiëne' },
   { slug: 'dekbedden', naam: 'Dekbedden' },
   { slug: 'bedtextiel', naam: 'Bedtextiel' },

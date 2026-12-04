@@ -27,6 +27,7 @@ Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus
 - Page for nicest clients: skipped.
 - Duvets, children, loose covers, corona and Normocare keep their families.
 - Duvets keep the name MMC Bicolor (transcript 21:25).
+- Bedtextiel stays as it is (hoeslaken + Incopad). No pillowcases exist; the fabric covers (B codes) stay as a line on the bead-cushion pages (Jasper, 2026-12-04).
 
 ## Waiting for Jasper / the client
 

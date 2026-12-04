@@ -96,6 +96,21 @@ export const filters = [
   { slug: 'kinderen', naam: 'Kinderen' },
 ];
 
+// Why MMC, and its proof: on the home page and beside the quote form.
+export const principes = [
+  { t: 'Uit stock', d: 'Bijna alle standaardproducten liggen klaar, voor een snelle levering.' },
+  { t: 'Op maat', d: 'Andere maat of opbouw? Wij snijden en maken het voor u.' },
+  { t: 'Scherp geprijsd', d: 'Hoge kwaliteit, dankzij een lage kostenstructuur.' },
+  { t: 'Sinds 2005', d: 'Een Vlaams familiebedrijf, ontwikkeld met onderzoeksinstellingen.' },
+];
+export const certificaten = [
+  { naam: 'ISO 14001', tekst: 'Productiehuis met eigen groene stroom' },
+  { naam: 'Fairsales', tekst: 'Gecertificeerd sinds 2016', href: '/docs/fairsales-certificaat-2026.pdf' },
+  { naam: 'CRIB 5', tekst: 'Brandtest Centexbel 58974/B' },
+  { naam: 'Oeko-Tex 100', tekst: 'Hoes getest op schadelijke stoffen' },
+  { naam: 'MDR klasse I', tekst: 'MMC V10, medisch hulpmiddel', href: '/docs/mmc-v10-eu-conformiteitsverklaring.pdf' },
+];
+
 export const hoezen = {
   '210': { naam: 'MMC 210 PU-hoes', regel: 'MRSA-bestendig, wasbaar op 95 °C, steriliseerbaar tot 115 °C.' },
   '120': { naam: 'MMC 120 PU-hoes', regel: 'Dezelfde kwaliteit als de 210 PU, lichter uitgevoerd.' },

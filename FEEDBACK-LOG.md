@@ -14,7 +14,7 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Home: section "Dekbedden met kleur." with the 5 Bicolor colours | 9b5bf97 |
 | Every mattress page (6): block pointing to the Bicolor duvets (no popup) | 974a802 |
 | `/matras-op-maat/`: only about mattresses | 010867c |
-| Quote page: photo head, intro and button on the right, 3 steps | d66c200, 6674faa |
+| Quote page: photo head, intro and button on the right, 3 steps; beside the form a "Waarom MMC?" card; certificates band at the bottom | d66c200, 6674faa + this round |
 | Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 

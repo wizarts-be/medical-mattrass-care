@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Pictogram from '../components/Pictogram.astro';
-import { bedrijf } from '../data/site.mjs';
+import { bedrijf, principes, certificaten } from '../data/site.mjs';
 import { categorieen, rubrieken, kussens, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
 
 const bicolor = toppers.find((p) => p.slug === 'mmc-bicolor');
@@ -31,23 +31,10 @@ const hoesFeiten = [
   { k: 200, u: 'cm', v: 'waterkolom', pre: '>' },
   { k: 5, u: '', v: 'brandnorm', pre: 'CRIB ' },
 ];
-const principes = [
-  { t: 'Uit stock', d: 'Bijna alle standaardproducten liggen klaar, voor een snelle levering.' },
-  { t: 'Op maat', d: 'Andere maat of opbouw? Wij snijden en maken het voor u.' },
-  { t: 'Scherp geprijsd', d: 'Hoge kwaliteit, dankzij een lage kostenstructuur.' },
-  { t: 'Sinds 2005', d: 'Een Vlaams familiebedrijf, ontwikkeld met onderzoeksinstellingen.' },
-];
 const stappen = [
   { t: 'U stuurt uw maten', d: 'Lengte, breedte, dikte en het gebruik.' },
   { t: 'Wij stellen de opbouw voor', d: 'Schuim, densiteit en hoes, met een offerte.' },
   { t: 'Wij maken en leveren', d: 'In ons Vlaams productiehuis.' },
-];
-const certificaten = [
-  { naam: 'ISO 14001', tekst: 'Productiehuis met eigen groene stroom' },
-  { naam: 'Fairsales', tekst: 'Gecertificeerd sinds 2016', href: '/docs/fairsales-certificaat-2026.pdf' },
-  { naam: 'CRIB 5', tekst: 'Brandtest Centexbel 58974/B' },
-  { naam: 'Oeko-Tex 100', tekst: 'Hoes getest op schadelijke stoffen' },
-  { naam: 'MDR klasse I', tekst: 'MMC V10, medisch hulpmiddel', href: '/docs/mmc-v10-eu-conformiteitsverklaring.pdf' },
 ];
 ---
 <Base

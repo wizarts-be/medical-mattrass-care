@@ -171,7 +171,7 @@ export const producten = [
     kort: 'Zachte bekleding voor het onrusthek, 200 x 70 cm.',
     omschrijving: ['Bekleedt het onrusthek zodat armen en benen niet tussen de spijlen raken en stoten minder hard aankomen. De hoes in MMC 120 PU heeft dezelfde kwaliteit als de 210 PU, maar is lichter omdat ze minder te lijden heeft.'],
     specs: [['Maat', '200 x 70 cm'], ['Hoes', 'MMC 120 PU']],
-    hoes: '120', maatwerk: true, foto: 'mmc-ob-09.jpg', fotoAlt: 'MMC onrusthekkenbeschermer, gele beschermkussens',
+    hoes: '120', maatwerk: true, foto: 'mmc-ob-09-studio.jpg', fotoAlt: 'MMC onrusthekkenbeschermer, gele beschermkussens',
   },
   {
     slug: 'mmc-fo-10', code: 'MMC FO 10', naam: 'MMC fall out matras', categorie: 'valbescherming', status: 'actief',
@@ -224,7 +224,7 @@ export const producten = [
     kort: 'Visco nekkussen dat nek en schouders ontlast.',
     omschrijving: ['Ontworpen met specialisten. Het kussen vormt zich naar nek en hoofd, zodat de spieren van nek en schouders ontlast en ondersteund worden.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours, behandeld tegen huismijt, hypoallergeen, afneembaar en wasbaar'], ['Verpakking', '5 stuks per doos']],
-    hoes: 'velours', maatwerk: false, foto: 'mmc-nsp-17.jpg', fotoAlt: 'MMC neck support kussen in verpakking',
+    hoes: 'velours', maatwerk: false, foto: 'mmc-nsp-17-studio.jpg', fotoAlt: 'MMC neck support kussen, wit ergonomisch kussen met contourvorm',
   },
   {
     slug: 'mmc-cp-18', code: 'MMC CP 18', naam: 'MMC classic kussen', categorie: 'hoofdkussens', status: 'actief',
@@ -232,7 +232,7 @@ export const producten = [
     kort: 'Visco kussen in traditionele vorm, voor elke slaaphouding.',
     omschrijving: ['Een steunkussen in traditionele vorm dat iets zachter aanvoelt. Drukverlagend, comfortverhogend en geschikt voor alle slaaphoudingen.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours, behandeld tegen huismijt, hypoallergeen, afneembaar en wasbaar'], ['Verpakking', '5 stuks per doos']],
-    hoes: 'velours', maatwerk: false, foto: 'mmc-cp-18.jpg', fotoAlt: 'MMC classic kussen in verpakking',
+    hoes: 'velours', maatwerk: false, foto: 'mmc-cp-18-studio.jpg', fotoAlt: 'MMC classic kussen, wit rechthoekig kussen',
   },
   {
     slug: 'mmc-tvp-24', code: 'MMC TVP 24', naam: 'MMC tv- en reiskussen', categorie: 'hoofdkussens', status: 'actief',
@@ -240,7 +240,7 @@ export const producten = [
     kort: 'Visco nekkussen voor onderweg of in de zetel.',
     omschrijving: ['Drukverlagende ondersteuning tijdens het reizen of tv-kijken, zodat de nekspieren ontspannen. De hoes heeft een sluiting.'],
     specs: [['Kern', 'visco'], ['Hoes', 'velours met sluiting, afneembaar en wasbaar']],
-    hoes: 'velours', maatwerk: false, foto: 'mmc-tvp-24.jpg', fotoAlt: 'MMC tv- en reiskussen, wit U-vormig nekkussen',
+    hoes: 'velours', maatwerk: false, foto: 'mmc-tvp-24-studio.jpg', fotoAlt: 'MMC tv- en reiskussen, wit U-vormig nekkussen',
     aanname: 'Aantal per doos te bevestigen (de catalogus vermeldt 30, maar die regel is doorstreept).',
   },
 

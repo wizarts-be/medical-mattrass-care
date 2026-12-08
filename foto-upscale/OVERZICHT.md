@@ -25,11 +25,11 @@ Eerder opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in 
 
 | Product | Variant | Origineel | Nieuw | Datum |
 |---|---|---|---|---|
-| MMC Bicolor dekbed | navy blauw / grijs | 496 x 519 | 2016 x 2112 | 2026-12-08 |
+| MMC Bicolor dekbed | navy blauw / grijs | 496 x 519 | 1984 x 2144 | 2026-12-08 |
 | MMC Bicolor dekbed | kastanjebruin / beige | 484 x 519 | 1984 x 2144 | 2026-12-08 |
 | MMC Bicolor dekbed | bordeaux / grijs (basisfoto) | 496 x 530 | 1984 x 2144 | 2026-12-08 |
-| MMC Bicolor dekbed | azur / hemelsblauw | 484 x 530 | 1984 x 2176 | 2026-12-08 |
-| MMC Bicolor dekbed | donkerbruin / beige | 491 x 519 | 2016 x 2112 | 2026-12-08 |
+| MMC Bicolor dekbed | azur / hemelsblauw | 484 x 530 | 1984 x 2144 | 2026-12-08 |
+| MMC Bicolor dekbed | donkerbruin / beige | 491 x 519 | 1984 x 2144 | 2026-12-08 |
 | MMC Flex | wafelprofiel schuim | 1400 x 628 | 3104 x 1376 | 2026-12-08 |
 | MMC Thuis matras | gequilte hoes | 1400 x 924 | 2560 x 1664 | 2026-12-08 |
 | MMC classic kussen (cp-18) | wit, gebreide hoes | 640 x 427 | 2250 x 1500 | 2026-12-08 |

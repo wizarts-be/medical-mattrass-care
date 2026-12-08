@@ -47,7 +47,7 @@ export const categorieen = [
   { slug: 'wasbare-dekbedden', naam: 'Wasbare dekbedden',
     metaTitel: 'Wasbare dekbedden voor de zorg', metaBeschrijving: 'Wasbare dekbedden met Neotherm-vulling, die gewoon op 40 °C in de wasmachine kunnen. In verschillende formaten, voor de zorg en thuis. Vraag uw prijs.',
     kort: 'Tweekleurige dekbedden, wasbaar op 40 °C.',
-    intro: 'Warm, licht in gewicht en bijzonder hygiënisch. Elk wasbaar dekbed uit ons assortiment is gevuld met hoogwaardige Neotherm-vulling voor een optimale temperatuurregulatie. Omdat u ze moeiteloos op 40 °C wast, garandeert u altijd een frisse slaapomgeving zonder ingewikkeld onderhoud.', beeld: 'bicolor-navy-grijs.jpg' },
+    intro: 'Warm, licht in gewicht en bijzonder hygiënisch. Elk wasbaar dekbed uit ons assortiment is gevuld met hoogwaardige Neotherm-vulling voor een optimale temperatuurregulatie. Omdat u ze moeiteloos op 40 °C wast, garandeert u altijd een frisse slaapomgeving zonder ingewikkeld onderhoud.', beeld: 'bicolor-navy-grijs-studio.jpg' },
   { slug: 'onderleggers-en-hoeslakens', naam: 'Bedtextiel', titel: 'Onderleggers en hoeslakens voor zorgbedden',
     metaTitel: 'Onderleggers voor bed en hoeslakens', metaBeschrijving: 'Wasbare onderleggers voor bed die tot 3 liter opvangen en gebreide hoeslakens die 350 wasbeurten meegaan. Vraag uw prijs.',
     kort: 'Gebreide hoeslakens en wasbare onderleggers.',

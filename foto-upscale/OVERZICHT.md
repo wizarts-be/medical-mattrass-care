@@ -17,7 +17,9 @@ Weavy (Figma Weave), workflow **"MMC dekbedden studiofoto upscale"**: File-node 
 
 Per foto een eigen prompt: eerst beschrijven wat er precies op de foto staat (anders verzint het model een ander product), het product, de kleuren, de textuur en de kijkhoek letterlijk behouden, en alleen de achtergrond vervangen door de studioset hierboven. Bij matrassen en kussens staat erbij dat de textuur (wafelprofiel, quiltnaden, gebreide hoes) scherp zichtbaar moet blijven. Als input diende de versie 1-foto, behalve voor de onrusthekkenbeschermer (origineel).
 
-Opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in de vloer), classic kussen (eerste poging veranderde de kijkhoek; van de tweede is een donkere rand onderaan weggesneden), tv-kussen (eerste poging stond rechtop in plaats van plat).
+Dekbedden (versie 2b): de vijf Bicolor-kleuren zijn nu exact dezelfde foto. De bordeaux/grijs-foto is de basis; die is in Weavy alleen herkleurd naar de andere vier kleurcombinaties, zodat vorm, plooien, hoek en studio overal identiek zijn. Kleuren afgestemd op de originele foto's. MMC Thuis matras is opnieuw gemaakt zodat de matras echt op de vloer ligt (iets uitgezoomd, met contactschaduw). Site-bestanden: `<naam>-studio2.jpg`, met kopieën onder de oudere namen.
+
+Eerder opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in de vloer), classic kussen (eerste poging veranderde de kijkhoek; van de tweede is een donkere rand onderaan weggesneden), tv-kussen (eerste poging stond rechtop in plaats van plat).
 
 ## Status
 
@@ -25,7 +27,7 @@ Opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in de vloe
 |---|---|---|---|---|
 | MMC Bicolor dekbed | navy blauw / grijs | 496 x 519 | 2016 x 2112 | 2026-12-08 |
 | MMC Bicolor dekbed | kastanjebruin / beige | 484 x 519 | 1984 x 2144 | 2026-12-08 |
-| MMC Bicolor dekbed | bordeaux / grijs | 496 x 530 | 1984 x 2144 | 2026-12-08 |
+| MMC Bicolor dekbed | bordeaux / grijs (basisfoto) | 496 x 530 | 1984 x 2144 | 2026-12-08 |
 | MMC Bicolor dekbed | azur / hemelsblauw | 484 x 530 | 1984 x 2176 | 2026-12-08 |
 | MMC Bicolor dekbed | donkerbruin / beige | 491 x 519 | 2016 x 2112 | 2026-12-08 |
 | MMC Flex | wafelprofiel schuim | 1400 x 628 | 3104 x 1376 | 2026-12-08 |

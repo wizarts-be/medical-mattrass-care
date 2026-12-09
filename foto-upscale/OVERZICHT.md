@@ -36,5 +36,40 @@ Eerder opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in 
 | MMC neck support kussen (nsp-17) | wit, contourvorm | 640 x 427 | 2528 x 1696 | 2026-12-08 |
 | MMC tv- en reiskussen (tvp-24) | wit, U-vorm | 640 x 427 | 2528 x 1696 | 2026-12-08 |
 | MMC onrusthekkenbeschermer (ob-09) | lichtgeel | 320 x 480 | 1696 x 2528 | 2026-12-08 |
+| Positioneringsrol (ck-01) | zwart PU | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Positioneringsrol dik (cg-02) | zwart PU | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Halfrolkussen (hr-03) | zwart PU | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Hoofdsteun C-vorm (hp-04) | blauw, met riem | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Zitpositionering (zp-05) | zwart PU | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Wigkussen (pk-08) | schuim + hoes | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Rolstoelkussen (r3dv-07) | schuim + hoes | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Rolstoelkussen schuim (r3dv-07) | freesprofiel | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Positioneringskussen (ak-01a) | blauw | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Positioneringskussen (abp-02a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Positioneringskussen (uk-03a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Positioneringskussen (ug-04a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Positioneringskussen S-vorm (ps-05a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Positioneringskussen U-vorm (up-06a) | blauw | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Positioneringsrol (cg-07a) | blauw | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Fall out matras (fo-10) | blauw, met riemen | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Positioneringsset (p3-11) | beige wiggen | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Zijwaartse positionering (sw-12) | blauw | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Hoofdkussen 60x60 (pup-23) | wit | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Kindermatras (km14) | navy, logo | 320 x 480 | 1696 x 2528 | 2026-12-09 |
+| Rolstoelkussen (bwk-13) | zwart, logo | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Incopad | bovenaanzicht | 640 x 426 | 2752 x 1536 | 2026-12-09 |
+| MMC V10 (close-up) | enkel opgeschaald | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| PU-hoes flap (close-up) | enkel opgeschaald | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| PU-hoes rits (close-up) | enkel opgeschaald, ook mmc-210-pu-hoes | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Hoeslaken (close-up) | enkel opgeschaald | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| AT-cover (close-up) | enkel opgeschaald | 640 x 426 | 2528 x 1696 | 2026-12-09 |
 
-Nog niet gedaan: alle andere productfoto's.
+## Ronde 2 (2026-12-09)
+
+27 foto's erbij, zelfde studiostijl en werkwijze. Bij de close-ups (V10, PU-hoes flap en rits, hoeslaken, AT-cover) is de uitsnede behouden en is de foto enkel scherper en groter gemaakt, omdat daar nauwelijks achtergrond te zien is. De incopad is een bovenaanzicht gebleven, op de lichte studiovloer met lichtbanen (zonder achterwand). `mmc-210-pu-hoes` is dezelfde foto als `mmc-pu-hoes-rits`.
+
+Opnieuw gedaan: S-vormig positioneringskussen ps-05a (eerste poging veranderde de vorm en kijkhoek), hoofdkussen pup-23 (twee pogingen: eerst te rechthoekig, dan gedraaid met een hoek omhoog), rolstoelkussen bwk-13 (logotekst was verzonnen; nu staat 'Medical Mattress Care' juist), incopad (eerste poging was schuin in plaats van bovenaanzicht). De verworpen versies staan in `upscaled/verworpen/`.
+
+Bij bwk-13 en het kindermatras km14 is de piepkleine tekst onder het logo (website en wasvoorschriften, op het origineel ook onleesbaar) lichtjes vervaagd, omdat het model daar onzintekst van maakte.
+
+Niet omgezet: de vijf icoontjes van de wasbare kledij, de mondmasker-stockfoto, de groepsfoto in schorten en de Normocare-ruimte. Dat zijn geen productfoto's.

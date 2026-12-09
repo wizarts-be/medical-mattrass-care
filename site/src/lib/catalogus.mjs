@@ -25,7 +25,7 @@ const kussenCategorieen = kussenSoorten.map((k) => k.slug);
  */
 export const rubrieken = [
   ...categorieen.filter((c) => c.slug === 'matrassen'),
-  { slug: 'kussens', naam: 'Kussens', kort: 'Zitkussens, hoofdkussens en positioneringskussens.', beeld: 'mmc-pup-23.jpg' },
+  { slug: 'kussens', naam: 'Kussens', kort: 'Zitkussens, hoofdkussens en positioneringskussens.', beeld: 'mmc-pup-23-studio.jpg' },
   ...categorieen.filter((c) => c.slug !== 'matrassen' && !kussenCategorieen.includes(c.slug)),
 ];
 export const rubriekVan = (p) => (kussenSoort(p) ? 'kussens' : p.categorie);

@@ -18,7 +18,7 @@ export const producten = [
     specs: [['Opbouw', '10 cm CMHR 40 + 5 cm Visco 50'], ['Dikte', '15 cm'], ['Hoes', 'MMC 210 PU-hoes'], ['Classificatie', 'Medisch hulpmiddel klasse I (MDR)'], ['Norm', 'EN 12182']],
     varianten: { kolommen: ['Bestelcode', 'Afmeting'], rijen: [['MMC V10 A', '200 x 90 x 15 cm'], ['MMC V10 B', '200 x 140 x 15 cm'], ['MMC V10 C', '200 x 160 x 15 cm'], ['MMC V10 D', '200 x 180 x 15 cm']] },
     hoes: PU210, maatwerk: true,
-    foto: 'mmc-v10.jpg', fotoAlt: 'MMC V10 met de MMC 210 PU-hoes half opengeritst, het traagschuim zichtbaar',
+    foto: 'mmc-v10-studio.jpg', fotoAlt: 'MMC V10 met de MMC 210 PU-hoes half opengeritst, het traagschuim zichtbaar',
     documenten: [{ label: 'EU-conformiteitsverklaring', href: '/docs/mmc-v10-eu-conformiteitsverklaring.pdf' }],
   },
   {
@@ -30,7 +30,7 @@ export const producten = [
     ],
     specs: [['Opbouw', '10 cm CMHR 50 + 4 cm Visco 85'], ['Afmeting', '200 x 90 x 14 cm'], ['Hoes', 'MMC 210 PU-hoes']],
     varianten: null, hoes: PU210, maatwerk: true,
-    foto: 'mmc-pu-hoes-rits.jpg', fotoAlt: 'Matras in de MMC 210 PU-hoes met verborgen rits', fotoIsHoes: true,
+    foto: 'mmc-pu-hoes-rits-studio.jpg', fotoAlt: 'Matras in de MMC 210 PU-hoes met verborgen rits', fotoIsHoes: true,
   },
   {
     slug: 'mmc-flex', code: 'MMC FLEX', naam: 'MMC Flex', categorie: 'matrassen', status: 'actief', uitgelicht: true,
@@ -67,7 +67,7 @@ export const producten = [
     specs: [['Afmeting', '200 x 90 x 15 cm'], ['Schuim', 'CMHR, brandvertragend koudschuim'], ['Hoes', 'MMC 210 PU-hoes']],
     varianten: { kolommen: ['Bestelcode', 'Samenstelling'], rijen: [['MMC S08 A', '15 cm CMHR 35'], ['MMC S09 A', '15 cm CMHR 40'], ['MMC S10 A', '15 cm CMHR 50'], ['MMC S11 A', '15 cm CMHR 65']] },
     hoes: PU210, maatwerk: true,
-    foto: 'mmc-pu-hoes-flap.jpg', fotoAlt: 'Hoek van een matras in de MMC 210 PU-hoes', fotoIsHoes: true,
+    foto: 'mmc-pu-hoes-flap-studio.jpg', fotoAlt: 'Hoek van een matras in de MMC 210 PU-hoes', fotoIsHoes: true,
   },
   {
     slug: 'politiecelmatras', code: null, naam: 'Politiecelmatras', categorie: 'matrassen', status: 'actief',
@@ -78,7 +78,7 @@ export const producten = [
     ],
     specs: [['Afmeting', '195 x 90 x 12 cm'], ['Schuim', '12 cm CMHR 35'], ['Afwerking', 'dichtgestikt']],
     varianten: null, hoes: PU210, maatwerk: true,
-    foto: 'mmc-pu-hoes-rits.jpg', fotoAlt: 'Detail van de MMC 210 PU-hoes', fotoIsHoes: true,
+    foto: 'mmc-pu-hoes-rits-studio.jpg', fotoAlt: 'Detail van de MMC 210 PU-hoes', fotoIsHoes: true,
     aanname: 'Bestelcode en exacte hoesuitvoering van de politiecelmatras te bevestigen.',
   },
 
@@ -89,7 +89,7 @@ export const producten = [
     kort: 'Kleine cilinder uit gesneden viscoschuim, 50 x 10 cm.',
     omschrijving: ['Een kleine steunrol uit gesneden viscoschuim, om enkels, knieën of de nek te ondersteunen en drukpunten te ontlasten.'],
     specs: [['Maat', '50 x 10 cm'], ['Schuim', 'gesneden viscoschuim'], ['Densiteit', '45 kg/m³']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-ck-01.jpg', fotoAlt: 'MMC cilinder klein in donkere PU-hoes',
+    hoes: PU210, maatwerk: true, foto: 'mmc-ck-01-studio.jpg', fotoAlt: 'MMC cilinder klein in donkere PU-hoes',
   },
   {
     slug: 'mmc-cg-02', code: 'MMC CG 02', naam: 'MMC cilinder groot', categorie: 'positioneringskussens', status: 'actief',
@@ -97,7 +97,7 @@ export const producten = [
     kort: 'Grote cilinder uit viscoschuim, 50 x 20 cm.',
     omschrijving: ['Een grote steunrol uit viscoschuim, voor de knieholte of onder de onderbenen bij ruglig.'],
     specs: [['Maat', '50 x 20 cm'], ['Schuim', 'viscoschuim'], ['Densiteit', '50 kg/m³']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-cg-02.jpg', fotoAlt: 'MMC cilinder groot in donkere PU-hoes',
+    hoes: PU210, maatwerk: true, foto: 'mmc-cg-02-studio.jpg', fotoAlt: 'MMC cilinder groot in donkere PU-hoes',
   },
   {
     slug: 'mmc-hr-03', code: 'MMC HR 03', naam: 'MMC half rond', categorie: 'positioneringskussens', status: 'actief',
@@ -105,7 +105,7 @@ export const producten = [
     kort: 'Halfronde steun uit in de mal gegoten viscoschuim.',
     omschrijving: ['Een halfronde steun met een vlakke onderkant, zodat hij stabiel blijft liggen. Het viscoschuim is in de mal gegoten.'],
     specs: [['Maat', '50 x 20 x 10 cm'], ['Schuim', 'viscoschuim, in de mal gegoten'], ['Densiteit', '45 kg/m³']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-hr-03.jpg', fotoAlt: 'MMC half rond in donkere PU-hoes',
+    hoes: PU210, maatwerk: true, foto: 'mmc-hr-03-studio.jpg', fotoAlt: 'MMC half rond in donkere PU-hoes',
   },
   {
     slug: 'mmc-hp-04', code: 'MMC HP 04', naam: 'MMC hielpositionering', categorie: 'positioneringskussens', status: 'actief',
@@ -113,7 +113,7 @@ export const producten = [
     kort: 'Hielbeschermer met holle vezel en klittenbandsluiting.',
     omschrijving: ['Houdt de hiel vrij van de matras en verlaagt zo de druk op een van de meest kwetsbare plekken. Gevuld met holle gesiliconiseerde polyestervezel, gesloten met klittenband.'],
     specs: [['Vulling', 'holle gesiliconiseerde polyestervezel'], ['Sluiting', 'klittenband']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-hp-04.jpg', fotoAlt: 'MMC hielpositionering, blauw, met klittenband',
+    hoes: PU210, maatwerk: true, foto: 'mmc-hp-04-studio.jpg', fotoAlt: 'MMC hielpositionering, blauw, met klittenband',
   },
   {
     slug: 'mmc-zp-05', code: 'MMC ZP 05', naam: 'MMC zitpositionering', categorie: 'zitkussens', status: 'actief', uitgelicht: true,
@@ -121,7 +121,7 @@ export const producten = [
     kort: 'Zitkussen uit viscoschuim met anti-sliplaag, 43 x 43 x 7 cm.',
     omschrijving: ['Een zitkussen uit gesneden viscoschuim met een anti-sliplaag aan de onderkant. Ideaal als relaxzitkussen in de zetel of de rolstoel.'],
     specs: [['Maat', '43 x 43 x 7 cm'], ['Schuim', 'gesneden viscoschuim'], ['Densiteit', '50 kg/m³'], ['Onderkant', 'anti-sliplaag']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-zp-05.jpg', fotoAlt: 'MMC zitpositionering, vierkant zitkussen in donkere hoes',
+    hoes: PU210, maatwerk: true, foto: 'mmc-zp-05-studio.jpg', fotoAlt: 'MMC zitpositionering, vierkant zitkussen in donkere hoes',
   },
   {
     slug: 'mmc-pk-08', code: 'MMC PK 08', naam: 'MMC peluwkussen', categorie: 'positioneringskussens', status: 'actief',
@@ -129,7 +129,7 @@ export const producten = [
     kort: 'Wigvormig kussen, aflopend van 8 naar 2 cm.',
     omschrijving: ['Een wigvormig kussen uit gesneden viscoschuim, aflopend van 8 naar 2 cm. Voor een licht verhoogde lighouding van hoofd of benen.'],
     specs: [['Maat', '40 x 40 x 8 cm'], ['Schuim', 'gesneden viscoschuim'], ['Densiteit', '45 kg/m³']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-pk-08.jpg', fotoAlt: 'MMC peluwkussen met de hoes half eraf',
+    hoes: PU210, maatwerk: true, foto: 'mmc-pk-08-studio.jpg', fotoAlt: 'MMC peluwkussen met de hoes half eraf',
   },
 
   // ───────── Rolstoelkussens ─────────
@@ -142,19 +142,19 @@ export const producten = [
       'Het rasterpatroon verbetert de luchtcirculatie en vermindert schuifkrachten. De afgeronde blokjes leiden de druk weg van de drukpunten, voor een stabiele zithouding die decubitus helpt voorkomen.',
     ],
     specs: [['Schuim', 'gegoten Visco 60, brandvertragend'], ['Densiteit', '60 kg/m³'], ['Vorm', 'anatomisch, met abductieheuvel'], ['Hoes', 'MMC 210 PU met watergordijn']],
-    hoes: PU210, maatwerk: false, foto: 'mmc-r3dv-07.jpg', fotoAlt: 'MMC R3DV 07 rolstoelkussen met de hoes deels open',
-    extraFotos: [{ src: 'mmc-r3dv-07-schuim.jpg', alt: 'Het gegoten viscoschuim van de MMC R3DV 07 met rasterpatroon' }],
+    hoes: PU210, maatwerk: false, foto: 'mmc-r3dv-07-studio.jpg', fotoAlt: 'MMC R3DV 07 rolstoelkussen met de hoes deels open',
+    extraFotos: [{ src: 'mmc-r3dv-07-schuim-studio.jpg', alt: 'Het gegoten viscoschuim van de MMC R3DV 07 met rasterpatroon' }],
   },
 
   // ───────── Positioneringskussens: polystyreenbolletjes ─────────
   ...[
-    ['mmcp-ak-01a', 'MMCP AK 01A', 'MMCP AK 01B', 'MMC abductie knie (halve boog)', 'Halve boog voor de ondersteuning van de knie.', '65 x 35 cm', 'mmcp-ak-01a.jpg', 'MMC abductie knie, blauwe halve boog'],
-    ['mmcp-abp-02a', 'MMCP ABP 02A', 'MMCP ABP 02B', 'MMC arm/been positionering', 'Kussen voor de ondersteuning van arm of been.', '39 x 21 cm', 'mmcp-abp-02a.jpg', 'Blauw positioneringskussen voor arm of been'],
-    ['mmcp-uk-03a', 'MMCP UK 03A', 'MMCP UK 03B', 'MMC universeel klein', 'Klein kussen voor algemene ondersteuning.', '40 x 28,5/25,5 cm', 'mmcp-uk-03a.jpg', 'MMC universeel klein, blauw kussen'],
-    ['mmcp-ug-04a', 'MMCP UG 04A', 'MMCP UG 04B', 'MMC universeel groot', 'Groot kussen voor algemene ondersteuning.', '68 x 42/36 cm', 'mmcp-ug-04a.jpg', 'MMC universeel groot, blauw kussen'],
-    ['mmcp-ps-05a', 'MMCP PS 05A', 'MMCP PS 05B', 'MMC positionering slang', 'Lange slang voor de ondersteuning van de benen.', '179 x 34 cm', 'mmcp-ps-05a.jpg', 'MMC positionering slang in S-vorm'],
-    ['mmcp-up-06a', 'MMCP UP 06A', 'MMCP UP 06B', 'MMC U-pillow', 'U-vormig kussen voor nek en schouders.', '161 x 80 cm', 'mmcp-up-06a.jpg', 'MMC U-pillow, lange blauwe boog'],
-    ['mmcp-cg-07a', 'MMCP CG 07A', 'MMCP CG 07B', 'MMC cilinder groot', 'Cilinder voor knie of voet bij ruglig.', '50 x 20 cm', 'mmcp-cg-07a.jpg', 'Blauwe cilinder gevuld met polystyreenbolletjes'],
+    ['mmcp-ak-01a', 'MMCP AK 01A', 'MMCP AK 01B', 'MMC abductie knie (halve boog)', 'Halve boog voor de ondersteuning van de knie.', '65 x 35 cm', 'mmcp-ak-01a-studio.jpg', 'MMC abductie knie, blauwe halve boog'],
+    ['mmcp-abp-02a', 'MMCP ABP 02A', 'MMCP ABP 02B', 'MMC arm/been positionering', 'Kussen voor de ondersteuning van arm of been.', '39 x 21 cm', 'mmcp-abp-02a-studio.jpg', 'Blauw positioneringskussen voor arm of been'],
+    ['mmcp-uk-03a', 'MMCP UK 03A', 'MMCP UK 03B', 'MMC universeel klein', 'Klein kussen voor algemene ondersteuning.', '40 x 28,5/25,5 cm', 'mmcp-uk-03a-studio.jpg', 'MMC universeel klein, blauw kussen'],
+    ['mmcp-ug-04a', 'MMCP UG 04A', 'MMCP UG 04B', 'MMC universeel groot', 'Groot kussen voor algemene ondersteuning.', '68 x 42/36 cm', 'mmcp-ug-04a-studio.jpg', 'MMC universeel groot, blauw kussen'],
+    ['mmcp-ps-05a', 'MMCP PS 05A', 'MMCP PS 05B', 'MMC positionering slang', 'Lange slang voor de ondersteuning van de benen.', '179 x 34 cm', 'mmcp-ps-05a-studio.jpg', 'MMC positionering slang in S-vorm'],
+    ['mmcp-up-06a', 'MMCP UP 06A', 'MMCP UP 06B', 'MMC U-pillow', 'U-vormig kussen voor nek en schouders.', '161 x 80 cm', 'mmcp-up-06a-studio.jpg', 'MMC U-pillow, lange blauwe boog'],
+    ['mmcp-cg-07a', 'MMCP CG 07A', 'MMCP CG 07B', 'MMC cilinder groot', 'Cilinder voor knie of voet bij ruglig.', '50 x 20 cm', 'mmcp-cg-07a-studio.jpg', 'Blauwe cilinder gevuld met polystyreenbolletjes'],
   ].map(([slug, code, badstof, naam, kort, maat, foto, alt]) => ({
     slug, code, naam, categorie: 'positioneringskussens', status: 'actief',
     toepassingen: slug === 'mmcp-up-06a' ? ['positionering'] : ['positionering', 'druk'],
@@ -179,7 +179,7 @@ export const producten = [
     kort: 'Valmatras in drie delen voor naast het bed.',
     omschrijving: ['Ligt naast het bed en vangt de val op als iemand uit bed valt. Ook bruikbaar bij evacuatie: de persoon wordt op de matras verplaatst.'],
     specs: [['Maat', '3 x 60 x 60 cm'], ['Schuim', '7 cm CMHR 25, brandvertragend'], ['Opbouw', 'drie delen, plooibaar']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-fo-10.jpg', fotoAlt: 'MMC fall out matras, blauw, in drie delen met handgrepen',
+    hoes: PU210, maatwerk: true, foto: 'mmc-fo-10-studio.jpg', fotoAlt: 'MMC fall out matras, blauw, in drie delen met handgrepen',
   },
   {
     slug: 'mmc-p3-11', code: 'MMC P3 11', naam: 'MMC positioneringsdriehoek', categorie: 'valbescherming', status: 'actief',
@@ -187,7 +187,7 @@ export const producten = [
     kort: 'Twee driehoeken die uit bed rollen voorkomen.',
     omschrijving: ['Twee driehoeken die voorkomen dat iemand uit bed rolt, zonder de bewegingsvrijheid te veel te remmen.'],
     specs: [['Maat', '20 x 20 x 90 cm'], ['Schuim', 'CMHR 25']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-p3-11.jpg', fotoAlt: 'MMC positioneringsdriehoek, twee schuimdriehoeken met banden',
+    hoes: PU210, maatwerk: true, foto: 'mmc-p3-11-studio.jpg', fotoAlt: 'MMC positioneringsdriehoek, twee schuimdriehoeken met banden',
   },
   {
     slug: 'mmc-sw-12', code: 'MMC SW 12', naam: 'MMC side wedges', categorie: 'valbescherming', status: 'actief',
@@ -195,7 +195,7 @@ export const producten = [
     kort: 'Driehoeken met banden onder de matras door.',
     omschrijving: ['Driehoeken vastgezet met klittenband, met banden die onder de matras doorlopen. Wie op bed ligt, kan ze niet lostrekken.'],
     specs: [['Maat', '20 x 20 x 90 cm'], ['Schuim', 'CMHR 25'], ['Bevestiging', 'klittenband, banden onder de matras']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-sw-12.jpg', fotoAlt: 'MMC side wedges, blauwe driehoeken op een basis',
+    hoes: PU210, maatwerk: true, foto: 'mmc-sw-12-studio.jpg', fotoAlt: 'MMC side wedges, blauwe driehoeken op een basis',
   },
 
   // ───────── Hoofdkussens ─────────
@@ -208,7 +208,7 @@ export const producten = [
       'Uiterst dunne vezels met flinterdunne kanaaltjes in de kern bootsen het isolerende effect van dons na.',
     ],
     specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, afneembaar, met binnenhoes'], ['Verpakking', 'individueel']],
-    hoes: '120', maatwerk: true, foto: 'mmc-pup-23.jpg', fotoAlt: 'MMC PUP 23 hoofdkussen, wit, op donkere achtergrond',
+    hoes: '120', maatwerk: true, foto: 'mmc-pup-23-studio.jpg', fotoAlt: 'MMC PUP 23 hoofdkussen, wit, op donkere achtergrond',
   },
   {
     slug: 'mmc-pup-23-sop', code: 'MMC PUP 23 SOP', naam: 'MMC hoofdkussen SOP (60 x 60 cm)', categorie: 'hoofdkussens', status: 'actief',
@@ -216,7 +216,7 @@ export const producten = [
     kort: 'Zoals het MMC hoofdkussen PUP 23, maar volledig dichtgestikt.',
     omschrijving: ['Hetzelfde hoofdkussen als de PUP 23, met de hoes in MMC 120 PU volledig dichtgestikt. Zonder rits of opening, dus snel af te wassen en te ontsmetten.'],
     specs: [['Maat', '60 x 60 cm'], ['Gewicht', '700 g'], ['Vulling', 'gesiliconiseerde polyester holle vezel'], ['Hoes', 'MMC 120 PU, volledig dichtgestikt'], ['Verpakking', 'individueel']],
-    hoes: '120', maatwerk: true, foto: 'mmc-pup-23.jpg', fotoAlt: 'MMC hoofdkussen SOP, wit, op donkere achtergrond',
+    hoes: '120', maatwerk: true, foto: 'mmc-pup-23-studio.jpg', fotoAlt: 'MMC hoofdkussen SOP, wit, op donkere achtergrond',
   },
   {
     slug: 'mmc-nsp-17', code: 'MMC NSP 17', naam: 'MMC neck support kussen', categorie: 'hoofdkussens', status: 'actief',
@@ -285,7 +285,7 @@ export const producten = [
       'Zonder plooien, dus preventief tegen decubitus. 350 keer wasbaar zonder kwaliteitsverlies, en het hoeft nooit gestreken.',
     ],
     specs: [['Stof', 'gebreid, 100% polyester, 150 g/m², bi-elastisch'], ['Hoeken', 'elastische polyester twill tape'], ['Wasbaar', '350 keer zonder kwaliteitsverlies'], ['Brandveiligheid', 'brandvrij']],
-    hoes: null, maatwerk: false, foto: 'mmc-hoeslaken.jpg', fotoAlt: 'MMC hoeslaken strak over een matras gespannen',
+    hoes: null, maatwerk: false, foto: 'mmc-hoeslaken-studio.jpg', fotoAlt: 'MMC hoeslaken strak over een matras gespannen',
   },
   {
     slug: 'mmc-incopad-flap', code: 'MMC Incopad Flap', naam: 'MMC Incopad met flap', categorie: 'onderleggers-en-hoeslakens', status: 'actief',
@@ -293,7 +293,7 @@ export const producten = [
     kort: 'Wasbare onderlegger die tot 3 liter opvangt.',
     omschrijving: ['Een wasbare onderlegger die de persoon droog en comfortabel houdt. Drie lagen: onderaan ondoordringbaar, bovenaan uiterst zacht polyester voor een super droog gevoel. De onderlegger absorbeert pas goed na de eerste wasbeurt.'],
     specs: [['Opbouw', 'drie lagen'], ['Opvangcapaciteit', 'maximaal 3 liter'], ['Bovenlaag', 'zacht polyester']],
-    hoes: null, maatwerk: false, foto: 'mmc-incopad-flap.jpg', fotoAlt: 'MMC Incopad met flap, witte onderlegger met blauwe onderkant',
+    hoes: null, maatwerk: false, foto: 'mmc-incopad-flap-studio.jpg', fotoAlt: 'MMC Incopad met flap, witte onderlegger met blauwe onderkant',
   },
 
   // ───────── Verzorgingskussens en kindermatrassen ─────────
@@ -303,7 +303,7 @@ export const producten = [
     kort: 'Verzorgingskussen (babywaskussen) in HR 25, met afritsbare PU-hoes.',
     omschrijving: ['Een verzorgingskussen uit HR 25, schuim met een densiteit van 25 kg/m³, brandvertragend. De MMC 210 PU-hoes ritst u eenvoudig af dankzij de L-sluiting, dus gemakkelijk wasbaar.'],
     specs: [['Schuim', 'HR 25, brandvertragend'], ['Hoes', 'MMC 210 PU-hoes met L-sluiting']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-bwk-13.jpg', fotoAlt: 'MMC Verzorgingskussen, schuin aflopend kussen in donkere hoes',
+    hoes: PU210, maatwerk: true, foto: 'mmc-bwk-13-studio.jpg', fotoAlt: 'MMC Verzorgingskussen, schuin aflopend kussen in donkere hoes',
   },
   {
     slug: 'mmc-km-14', code: 'MMC KM14', naam: 'MMC kindermatras', categorie: 'verzorgingskussen-en-kindermatras', status: 'actief',
@@ -311,7 +311,7 @@ export const producten = [
     kort: 'Kindermatras 120 x 60 x 8 cm in HR 25.',
     omschrijving: ['Een kindermatras uit brandvertragend HR 25, in de MMC 210 PU-hoes met L-sluiting.'],
     specs: [['Afmeting', '120 x 60 x 8 cm'], ['Schuim', 'HR 25, brandvertragend'], ['Hoes', 'MMC 210 PU-hoes met L-sluiting']],
-    hoes: PU210, maatwerk: true, foto: 'mmc-km14.jpg', fotoAlt: 'MMC kindermatras in donkere PU-hoes met MMC-logo',
+    hoes: PU210, maatwerk: true, foto: 'mmc-km14-studio.jpg', fotoAlt: 'MMC kindermatras in donkere PU-hoes met MMC-logo',
   },
 
   // ───────── Hoezen ─────────
@@ -321,7 +321,7 @@ export const producten = [
     toepassingen: ['hygiene'],
     kort: 'MRSA-bestendig, wasbaar op 95 °C, steriliseerbaar tot 115 °C.',
     omschrijving: ['De hoes die standaard rond onze matrassen en hulpstukken zit, ook los te bestellen.'],
-    specs: [], hoes: PU210, maatwerk: true, foto: 'mmc-210-pu-hoes.jpg', fotoAlt: 'Verborgen rits in de MMC 210 PU-hoes',
+    specs: [], hoes: PU210, maatwerk: true, foto: 'mmc-210-pu-hoes-studio.jpg', fotoAlt: 'Verborgen rits in de MMC 210 PU-hoes',
   },
   {
     slug: 'mmc-at-cover', code: 'MMC AT cover', naam: 'MMC AT cover anti-transpiratie hoes', categorie: 'hoezen', status: 'actief',
@@ -330,7 +330,7 @@ export const producten = [
     omschrijving: ['Een volledig open 3D-honingraatstructuur met gelamineerd breiwerk, waar lucht vrij circuleert. Vermindert zweten en is veilig tegen verstikking, voor baby’s en volwassenen.'],
     specs: [['Stof', 'polykatoen met honingraattextuur'], ['Bevestiging', 'elastiek'], ['Onderhoud', 'wasbaar op 40 °C']],
     varianten: { kolommen: ['Afmeting'], rijen: [['200 x 90 cm'], ['200 x 140 cm'], ['200 x 160 cm'], ['200 x 180 cm']] },
-    hoes: null, maatwerk: false, foto: 'mmc-at-cover.jpg', fotoAlt: 'MMC AT cover met honingraatstructuur, omgeslagen over een matras',
+    hoes: null, maatwerk: false, foto: 'mmc-at-cover-studio.jpg', fotoAlt: 'MMC AT cover met honingraatstructuur, omgeslagen over een matras',
     // Catalogus: doorstreept op p. 19, niet op p. 20. Onder Hoezen op vraag van Amber (SEO-plan hoezenpagina).
   },
   // ───────── Coronaproducten (oude site, niet in de catalogus) ─────────

@@ -19,6 +19,7 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 | Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | not committed |
 | Dekbedden: one card per Bicolor colour (5) on the duvets page and in the overview, all in one row; each card and the home photos open the product page on that colour (Jasper, 2026-12-10) | not committed |
+| Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | not committed |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |

@@ -10,6 +10,9 @@ import { filters } from '../../data/site.mjs';
 // Every family is the same calm block: its name stacked above one even grid of cards.
 // Grounds alternate white / sheet; the cushions and the cover get the indigo PU field as colour bands.
 const indigo = new Set(['kussens', 'hoezen']);
+// Not listed as a family (Jasper, 2026-12-10): its products only appear through a filter or a search
+// (mask and apron are in Hygiëne). The category page /producten/corona/ stays.
+const alleenFilter = new Set(['corona']);
 let light = 0;
 const fams = rubrieken
   .map((c) => {
@@ -19,7 +22,7 @@ const fams = rubrieken
     return { c, items: lead ? perKleur([lead, ...all.filter((p) => p !== lead)]) : [] };
   })
   .filter((f) => f.items.length)
-  .map((f) => ({ ...f, tone: indigo.has(f.c.slug) ? 'indigo' : light++ % 2 ? 'white' : 'sheet' }));
+  .map((f) => ({ ...f, tone: alleenFilter.has(f.c.slug) ? 'sheet' : indigo.has(f.c.slug) ? 'indigo' : light++ % 2 ? 'white' : 'sheet' }));
 ---
 <Base title="Producten" description="Alle producten van Medical Mattress Care: medische matrassen, visco matrassen, zitkussens, hoofdkussens, positioneringskussens, dekbedden, lakens en hoezen voor de zorg.">
   <PageHead
@@ -56,7 +59,7 @@ const fams = rubrieken
     <p class="status" role="status" aria-live="polite" data-status></p>
     {fams.map((f) => (
       <section
-        class:list={['fam', `t-${f.tone}`, { 'l-one': f.items.length === 1, 'l-kleur': f.items.every((p) => p.kleur) }]}
+        class:list={['fam', `t-${f.tone}`, { 'l-one': f.items.length === 1, 'l-kleur': f.items.every((p) => p.kleur), 'only-filter': alleenFilter.has(f.c.slug) }]}
         id={f.c.slug}
         data-cat
         aria-labelledby={`h-${f.c.slug}`}
@@ -199,6 +202,7 @@ const fams = rubrieken
   }
   .is-filtering :is(.fam, .items) { display: contents; }
   .is-filtering .fam[hidden], .is-filtering .fam-head { display: none; }
+  .catalogue:not(.is-filtering) .only-filter { display: none; }
   .is-filtering .status, .is-filtering .empty { grid-column: 1 / -1; }
   .is-filtering .items > :global(li) { --card-bg: var(--white); }
   .is-filtering .empty { padding: var(--space-m) 0; background: none; }

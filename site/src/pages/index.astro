@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Pictogram from '../components/Pictogram.astro';
 import { bedrijf, principes, certificaten } from '../data/site.mjs';
-import { categorieen, rubrieken, kussens, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar } from '../lib/catalogus.mjs';
+import { categorieen, rubrieken, kussens, categorieUrl, perCategorie, zichtbaar, toppers, productUrl, afbreekbaar, kleurSlug } from '../lib/catalogus.mjs';
 
 const bicolor = toppers.find((p) => p.slug === 'mmc-bicolor');
 const v10 = toppers.find((p) => p.slug === 'mmc-v10');
@@ -142,7 +142,7 @@ const stappen = [
       </div>
       <ul>
         {bicolor.kleuren.map((k: any) => (
-          <li class="reveal"><a href={productUrl(bicolor)}>
+          <li class="reveal"><a href={`${productUrl(bicolor)}?kleur=${kleurSlug(k.naam)}`}>
             <img src={`/img/producten/${k.foto}`} alt={`MMC Bicolor in ${k.naam}`} width="490" height="525" loading="lazy" />
             <span>{k.naam}</span>
           </a></li>

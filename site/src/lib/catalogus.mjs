@@ -13,6 +13,15 @@ export const afbreekbaar = (naam) => naam.replace(/(?<=\p{L}{6})(hulpstukken|zit
 export const perCategorie = (slug) => zichtbaar.filter((p) => p.categorie === slug);
 export const categorie = (slug) => categorieen.find((c) => c.slug === slug);
 
+/** Colour name as a URL value: 'navy blauw / grijs' → 'navy-blauw-grijs'. */
+export const kleurSlug = (naam) => naam.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/** Cards for a list of products: a product with colours (the Bicolor duvets) becomes one card
+ *  per colour, so every duvet is visible at a glance (Jasper, 2026-12-10). */
+export const perKleur = (items) => items.flatMap((p) => p.kleuren?.length
+  ? p.kleuren.map((k) => ({ ...p, foto: k.foto, fotoAlt: `${p.naam} in ${k.naam}`, kleur: k.naam, kleurUrl: `${productUrl(p)}?kleur=${kleurSlug(k.naam)}` }))
+  : [p]);
+
 /** Kind of cushion (zitkussens, hoofdkussens, positioneringskussens), or null. */
 export const kussenSoort = (p) => kussenSoorten.find((k) => k.slug === p.categorie) ?? null;
 /** All cushions, grouped by kind. */

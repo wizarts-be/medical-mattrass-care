@@ -6,13 +6,13 @@ import QuoteBand from '../../../components/QuoteBand.astro';
 import Icon from '../../../components/Icon.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { categorieTekst } from '../../../lib/teksten';
-import { categorieen, perCategorie, categorieUrl, afbreekbaar, kussenKruimel } from '../../../lib/catalogus.mjs';
+import { categorieen, perCategorie, perKleur, categorieUrl, afbreekbaar, kussenKruimel } from '../../../lib/catalogus.mjs';
 
 export function getStaticPaths() {
   return categorieen.filter((c) => perCategorie(c.slug).length).map((c) => ({ params: { categorie: c.slug }, props: { c } }));
 }
 const { c } = Astro.props;
-const items = perCategorie(c.slug);
+const items = perKleur(perCategorie(c.slug));
 const andere = categorieen.filter((x) => x.slug !== c.slug && perCategorie(x.slug).length);
 const maatwerk = items.some((p) => p.maatwerk);
 const tekst = categorieTekst(c.slug);
@@ -26,10 +26,12 @@ const feiten = [
 ].filter(Boolean) as string[][];
 // Grid that always fills its rows: up to 4 products in one row; more in rows of 3 or 4,
 // with the first product widened so the last row is never half empty.
+// Colour cards (the duvets) are one product: all in one even row, no widened lead.
 const n = items.length;
-const cols = n <= 4 ? n : n % 3 === 0 ? 3 : 4;
+const kleuren = items.every((p: any) => p.kleur);
+const cols = kleuren ? n : n <= 4 ? n : n % 3 === 0 ? 3 : 4;
 const rest = (n - 1) % cols;
-const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full row
+const leadSpan = kleuren || n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full row
 ---
 <Base title={c.metaTitel ?? c.naam} description={c.metaBeschrijving ?? `${c.naam} van Medical Mattress Care. ${c.intro}`}>
   <PageHead title={c.titel ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, ...kussenKruimel(c.slug), { label: c.naam }]} compact split>
@@ -47,7 +49,7 @@ const leadSpan = n <= 4 ? 1 : cols - rest; // rest 0 → the lead takes a full r
         <ProductCard
           p={p}
           headingLevel="h3"
-          variant={n <= 2 || (i === 0 && leadSpan > 1) ? 'feature' : 'card'}
+          variant={(!kleuren && n <= 2) || (i === 0 && leadSpan > 1) ? 'feature' : 'card'}
           style={`--i:${i};${i === 0 && leadSpan > 1 ? `grid-column: span ${leadSpan}` : ''}`}
         />
       ))}

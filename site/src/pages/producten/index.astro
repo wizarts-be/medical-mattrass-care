@@ -4,7 +4,7 @@ import PageHead from '../../components/PageHead.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import QuoteBand from '../../components/QuoteBand.astro';
 import Icon from '../../components/Icon.astro';
-import { rubrieken, perRubriek, categorieUrl, zichtbaar, toppers } from '../../lib/catalogus.mjs';
+import { rubrieken, perRubriek, perKleur, categorieUrl, zichtbaar, toppers } from '../../lib/catalogus.mjs';
 import { filters } from '../../data/site.mjs';
 
 // Every family is the same calm block: its name stacked above one even grid of cards.
@@ -16,7 +16,7 @@ const fams = rubrieken
     const all = perRubriek(c.slug);
     // first: a client favourite if the family has one, else the first product with a photo
     const lead = all.find((p) => toppers.includes(p)) ?? all.find((p) => p.foto) ?? all[0];
-    return { c, items: lead ? [lead, ...all.filter((p) => p !== lead)] : [] };
+    return { c, items: lead ? perKleur([lead, ...all.filter((p) => p !== lead)]) : [] };
   })
   .filter((f) => f.items.length)
   .map((f) => ({ ...f, tone: indigo.has(f.c.slug) ? 'indigo' : light++ % 2 ? 'white' : 'sheet' }));
@@ -56,7 +56,7 @@ const fams = rubrieken
     <p class="status" role="status" aria-live="polite" data-status></p>
     {fams.map((f) => (
       <section
-        class:list={['fam', `t-${f.tone}`, { 'l-one': f.items.length === 1 }]}
+        class:list={['fam', `t-${f.tone}`, { 'l-one': f.items.length === 1, 'l-kleur': f.items.every((p) => p.kleur) }]}
         id={f.c.slug}
         data-cat
         aria-labelledby={`h-${f.c.slug}`}
@@ -184,6 +184,7 @@ const fams = rubrieken
   .items { list-style: none; padding: 0; display: grid; gap: clamp(0.75rem, 1.4vw, 1.25rem); grid-template-columns: repeat(4, minmax(0, 1fr)); }
   /* a family of one: a single wide feature */
   .l-one .items { grid-template-columns: minmax(0, 1fr); max-width: 72rem; }
+  .l-kleur .items { grid-template-columns: repeat(5, minmax(0, 1fr)); } /* the duvet colours: all in one row */
   /* a card without photo must not melt into the indigo field */
   .t-indigo :global(.nofoto) { background-color: var(--indigo-soft); }
 

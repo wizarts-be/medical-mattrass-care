@@ -20,14 +20,14 @@ const h = big ? hoes(p.hoes) : null;
 const soort = kussenSoort(p);
 const fam = soort?.label ?? categorie(p.categorie)?.naam;
 ---
-<li class:list={['card', `v-${variant}`]} style={style} data-filters={filtersVan(p).join(' ')} data-zoek={`${p.naam} ${p.code ?? ''} ${p.kort}`.toLowerCase()}>
-  <a href={productUrl(p)}>
+<li class:list={['card', `v-${variant}`]} style={style} data-filters={filtersVan(p).join(' ')} data-zoek={`${p.naam} ${p.code ?? ''} ${p.kleur ?? ''} ${p.kort}`.toLowerCase()}>
+  <a href={p.kleurUrl ?? productUrl(p)}>
     <span class="img"><ProductImage p={p} size={big ? 'large' : 'thumb'} /></span>
     <span class="txt">
       {fam && <span class:list={['fam', { label: soort }]}>{fam}</span>}
       {code && <span class="code">{code}</span>}
       <H class="name" style={`--len:${len}`}>{p.naam}</H>
-      <span class="kort">{p.kort}</span>
+      {p.kleur ? <span class="kleur">{p.kleur}</span> : <span class="kort">{p.kort}</span>}
       {big && (h || p.maatwerk || maat) && (
         <span class="facts">
           {h && p.categorie !== 'hoezen' && <span>{h.naam}</span>}
@@ -61,6 +61,7 @@ const fam = soort?.label ?? categorie(p.categorie)?.naam;
     --fs: var(--step-1); font-size: min(var(--fs), 100cqi / (var(--len) * 0.6)); hyphens: manual; overflow-wrap: normal;
   }
   .kort { font-size: var(--step--1); color: var(--muted); line-height: 1.45; max-width: 44ch; }
+  .kleur { font-weight: 600; color: var(--ink); line-height: 1.3; }
   /* family name: only in the filtered catalogue, where the family heads are gone */
   .fam { display: none; font-size: var(--step--1); color: var(--muted); }
   /* cushions always show their kind */

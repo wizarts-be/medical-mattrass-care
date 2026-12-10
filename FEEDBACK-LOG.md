@@ -18,6 +18,7 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 | Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | not committed |
+| Dekbedden: one card per Bicolor colour (5) on the duvets page and in the overview, all in one row; each card and the home photos open the product page on that colour (Jasper, 2026-12-10) | not committed |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |

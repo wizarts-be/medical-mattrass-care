@@ -7,7 +7,7 @@ import Icon from '../../../components/Icon.astro';
 import QuoteBand from '../../../components/QuoteBand.astro';
 import MeerTekst from '../../../components/MeerTekst.astro';
 import { productTekst } from '../../../lib/teksten';
-import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar, kussenKruimel, kussenEnHoes } from '../../../lib/catalogus.mjs';
+import { zichtbaar, productUrl, categorie, categorieUrl, perCategorie, hoes, offerteUrl, fotoUrl, afbreekbaar, kussenKruimel, kussenEnHoes, kleurSlug } from '../../../lib/catalogus.mjs';
 import { bedrijf } from '../../../data/site.mjs';
 
 export function getStaticPaths() {
@@ -71,7 +71,7 @@ const jsonld = {
           <h2>Kleuren</h2>
           <ul>
             {p.kleuren.map((k: any, i: number) => (
-              <li><button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-src={fotoUrl(k.foto)} data-alt={`${p.naam} in ${k.naam}`}><img src={fotoUrl(k.foto)} alt="" width="96" height="64" loading="lazy" /><span>{k.naam}</span></button></li>
+              <li><button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-kleur={kleurSlug(k.naam)} data-src={fotoUrl(k.foto)} data-alt={`${p.naam} in ${k.naam}`}><img src={fotoUrl(k.foto)} alt="" width="96" height="64" loading="lazy" /><span>{k.naam}</span></button></li>
             ))}
           </ul>
         </div>
@@ -171,6 +171,9 @@ const jsonld = {
     main.alt = b.dataset.alt ?? '';
     buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   }));
+  // a colour card links here with ?kleur=…: show that colour straight away
+  const kleur = new URLSearchParams(location.search).get('kleur');
+  if (kleur) document.querySelector<HTMLButtonElement>(`button[data-kleur="${CSS.escape(kleur)}"]`)?.click();
   // a quote bar appears once the header's buttons have scrolled away
   const bar = document.querySelector<HTMLElement>('[data-sticky]');
   const head = document.querySelector('.head-cta');

@@ -71,7 +71,6 @@ export const producten = [
   },
   {
     slug: 'politiecelmatras', code: null, naam: 'Politiecelmatras', categorie: 'matrassen', status: 'actief',
-    toepassingen: ['val'],
     kort: 'Dichtgestikte matras van 12 cm CMHR 35, voor cellen en crisisruimtes.',
     omschrijving: [
       'Een robuuste matras van 12 cm brandvertragend koudschuim, volledig dichtgestikt in de hoes. Zonder rits, zodat er niets te openen valt en de matras snel te reinigen is.',

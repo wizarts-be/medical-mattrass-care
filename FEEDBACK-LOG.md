@@ -17,6 +17,7 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Quote page: photo head, intro and button on the right, 3 steps; beside the form a "Waarom MMC?" card; certificates band at the bottom | d66c200, 6674faa + this round |
 | Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
+| Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | not committed |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |

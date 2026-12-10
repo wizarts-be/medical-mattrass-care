@@ -17,9 +17,9 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Quote page: photo head, intro and button on the right, 3 steps; beside the form a "Waarom MMC?" card; certificates band at the bottom | d66c200, 6674faa + this round |
 | Hygiene filter (4): 210 PU cover, AT cover, masks type II, washable apron. Jasper confirmed on 2026-12-04: voorbindschort, capuchon, overmouwen and overall are not in it | 6ec68d5 |
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
-| Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | not committed |
-| Dekbedden: one card per Bicolor colour (5) on the duvets page and in the overview, all in one row; each card and the home photos open the product page on that colour (Jasper, 2026-12-10) | not committed |
-| Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | not committed |
+| Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | 76574ba |
+| Dekbedden: one card per Bicolor colour (5) on the duvets page and in the overview, all in one row; each card and the home photos open the product page on that colour (Jasper, 2026-12-10) | 098d336 |
+| Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | 5f2d3e8 |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |

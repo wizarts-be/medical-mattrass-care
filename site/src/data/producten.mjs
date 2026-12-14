@@ -332,9 +332,9 @@ export const producten = [
     hoes: null, maatwerk: false, foto: 'mmc-at-cover-studio.jpg', fotoAlt: 'MMC AT cover met honingraatstructuur, omgeslagen over een matras',
     // Catalogus: doorstreept op p. 19, niet op p. 20. Onder Hoezen op vraag van Amber (SEO-plan hoezenpagina).
   },
-  // ───────── Coronaproducten (oude site, niet in de catalogus) ─────────
+  // ───────── Beschermingsmaterialen, vroeger Coronaproducten (oude site, niet in de catalogus) ─────────
   {
-    slug: 'mmc-mondmasker', code: null, naam: 'Mondmaskers type twee', categorie: 'corona', status: 'actief', staal: false,
+    slug: 'mmc-mondmasker', code: null, naam: 'Mondmaskers type twee', categorie: 'beschermingsmaterialen', status: 'actief', staal: false,
     toepassingen: ['hygiene'],
     kort: 'Mondmasker met drie lagen, gemaakt in België.',
     omschrijving: ['Een mondmasker type II met drie lagen, geproduceerd in België en getest volgens de Europese norm. Constante aanvoer, steeds in dezelfde kwaliteit.'],
@@ -348,7 +348,7 @@ export const producten = [
     ['mmc-wasbare-overmouwen', 'Wasbare overmouwen', 'Herbruikbare overmouwen voor onder- en bovenarm.', 'Beschermende overmouwen voor onder- en bovenarm, met verstelbaar elastiek aan de manchet en de arm.', [['Sluiting', 'verstelbaar elastiek aan manchet en arm'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat']], 'mmc-wasbare-overmouwen.jpg', 'Tekening van de wasbare overmouw'],
     ['mmc-wasbare-overall', 'Wasbare overall met capuchon', 'Herbruikbare overall met vaste capuchon, in drie maten.', 'Een overall met vaste capuchon en een afgedekte ritssluiting. Elastiek rond het gezicht, verstelbaar in de taille en aan manchetten en enkels.', [['Sluiting', 'rits met afdekking'], ['Elastiek', 'gezicht, taille, manchetten en enkels'], ['Classificatie', 'persoonlijk beschermingsmiddel (PBM)'], ['Maten', 'M (170 cm), L (185 cm), XL (200 cm)']], 'mmc-wasbare-overall.jpg', 'Tekening van de wasbare overall met capuchon'],
   ].map(([slug, naam, kort, tekst, eigen, foto, alt]) => ({
-    slug, code: null, naam, categorie: 'corona', status: 'actief', staal: false,
+    slug, code: null, naam, categorie: 'beschermingsmaterialen', status: 'actief', staal: false,
     toepassingen: slug === 'mmc-wasbare-schort' ? ['hygiene'] : [],
     kort,
     omschrijving: [tekst, 'Gemaakt uit een waterbestendige en ademende stof: gebreid polyester met een membraan van polyurethaan, dezelfde technologie als in onze bedbescherming. Gegarandeerd 30 wasbeurten op 95 °C. Was voor het eerste gebruik en na elk gebruik, met neutrale zeep zonder bleekmiddel.'],

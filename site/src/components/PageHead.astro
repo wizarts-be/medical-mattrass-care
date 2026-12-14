@@ -20,12 +20,13 @@ const trail = [{ href: '/', label: 'Home' }, ...crumbs];
 
 // Long Dutch compounds ("Positioneringshulpstukken") are wider than the screen at title size.
 // 1) give them a soft hyphen at the joint, 2) cap the size so the longest unbreakable piece always fits.
-const joints = /(?<=\p{L}{3})(hulpstukken|zitkussen|kussen|matras|hoes|preventie|positionering|beschermer|driehoek)/giu;
+const joints = /(?<=\p{L}{3})(hulpstukken|zitkussen|kussen|matras|hoes|preventie|positionering|beschermer|driehoek|materialen)/giu;
 const soft = (t?: string) => t?.split(' ').map((w) => (w.length > 12 ? w.replace(joints, '­$1') : w)).join(' ');
 const titleH = soft(title)!;
 const accentH = soft(accent);
 const longest = Math.max(...[titleH, accentH ?? ''].join(' ').split(/[\s­]+/).map((w) => w.length + 1));
-const fit = `--fit: calc((100vw - 2 * var(--gutter)) / ${(longest * 0.66).toFixed(2)})`;
+// --fit-n: the longest piece in title-size ems; the CSS turns it into a max font size for the column width.
+const fit = `--fit-n: ${(longest * 0.66).toFixed(2)}`;
 const dark = tone !== 'light';
 ---
 <section class:list={['page-head', `tone-${tone}`, { dark, compact }]}>
@@ -95,7 +96,7 @@ const dark = tone !== 'light';
   .grid { align-self: end; margin-top: clamp(3rem, 2rem + 5vw, 7rem); display: grid; justify-items: start; }
   .tone-image .grid { margin-top: var(--space-2xl); }
 
-  h1 { font-size: min(clamp(3rem, 1rem + 6.6vw, 8rem), var(--fit, 100vw)); font-stretch: 112%; font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; color: var(--ink); hyphens: manual; overflow-wrap: break-word; }
+  h1 { --fit: calc((100vw - 2 * var(--gutter)) / var(--fit-n, 1)); font-size: min(clamp(3rem, 1rem + 6.6vw, 8rem), var(--fit)); font-stretch: 112%; font-weight: 700; letter-spacing: -0.05em; line-height: 0.9; color: var(--ink); hyphens: manual; overflow-wrap: break-word; }
   .dark h1 { color: var(--white); }
   h1 em { font-style: normal; color: var(--orange); }
   .lede { margin-top: 2rem; max-width: 40ch; color: var(--muted); font-size: var(--step-1); line-height: 1.5; }
@@ -109,9 +110,11 @@ const dark = tone !== 'light';
   .grid.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-l) var(--space-xl); align-items: end; }
   .split .titles, .split .aside { min-width: 0; }
   .split .aside { margin-top: 0; justify-self: stretch; }
+  /* split: the title has half the width, so the cap is computed on half */
+  @media (min-width: 901px) { .split h1 { --fit: calc((100vw - 2 * var(--gutter) - var(--space-xl)) / 2 / var(--fit-n, 1)); } }
   @media (max-width: 900px) { .grid.split { grid-template-columns: 1fr; } }
   .compact .inner { padding-bottom: var(--space-m); }
   .compact .grid { margin-top: var(--space-l); }
-  .compact h1 { font-size: min(clamp(2.6rem, 1rem + 4.6vw, 5.5rem), var(--fit, 100vw)); }
+  .compact h1 { font-size: min(clamp(2.6rem, 1rem + 4.6vw, 5.5rem), var(--fit)); }
   .compact .lede { margin-top: 1.25rem; }
 </style>

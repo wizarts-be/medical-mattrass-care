@@ -35,7 +35,7 @@ const leadSpan = kleuren || n <= 4 ? 1 : cols - rest; // rest 0 → the lead tak
 ---
 <Base title={c.metaTitel ?? c.naam} description={c.metaBeschrijving ?? `${c.naam} van Medical Mattress Care. ${c.intro}`}>
   <PageHead title={c.titel ?? c.naam} lede={c.intro} crumbs={[{ href: '/producten/', label: 'Producten' }, ...kussenKruimel(c.slug), { label: c.naam }]} compact split>
-    <dl class="facts">
+    <dl class="facts" style={`--n:${feiten.length}`}>
       {feiten.map(([k, v, s]) => (<div><dt>{k}</dt><dd><strong>{v}</strong>{s && <span>{s}</span>}</dd></div>))}
     </dl>
     {c.extern
@@ -73,7 +73,7 @@ const leadSpan = kleuren || n <= 4 ? 1 : cols - rest; // rest 0 → the lead tak
 </Base>
 
 <style>
-  .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-m); width: 100%; min-width: 0; margin: 0; }
+  .facts { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: var(--space-m); width: 100%; min-width: 0; margin: 0; }
   .facts > div { min-width: 0; display: grid; gap: 0.5rem; align-content: start; padding-top: 1rem; border-top: 2px solid var(--orange); }
   .facts dt { font-size: var(--step--1); color: var(--muted); }
   .facts dd { margin: 0; display: grid; gap: 0.2rem; }

@@ -8,7 +8,7 @@ export const bedrijf = {
   gemeente: 'Sint-Pauwels',
   land: 'België',
   btw: '0875.860.609',
-  telefoon: '0473 59 11 71',
+  telefoon: '+32 473 59 11 71',
   telefoonHref: '+32473591171',
   // Beslist 2026-11: michel@ is het contactadres op de site (ook voor offerte-aanvragen).
   email: 'michel@medicalmattresscare.com',

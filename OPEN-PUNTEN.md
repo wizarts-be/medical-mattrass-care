@@ -15,7 +15,7 @@
 4. **MMC V10 widths**: the home says "In vier breedtes, van 90 tot 180 cm" (V10 A to D). OK?
 5. **Form destination**: where should quote requests go? Now they open as an email to michel@medicalmattresscare.com.
 6. **Status**: MMC AT cover (shown as "Beschikbaarheid op aanvraag"), Bicolor fifth colour name, TVP 24 per box, missing order codes (Thuis matras, police-cell mattress, baby duvet, AT cover).
-7. **Legal texts**: privacy, cookies, disclaimer still to be supplied.
+7. **Legal texts**: privacy, cookies, disclaimer still to be supplied, and the **algemene voorwaarden** (client wants a link to them; asked via PM, 2026-12-14).
 8. **FR/EN**: translations (pages `/fr/` and `/en/` now show a holding message).
 
 ## Photos

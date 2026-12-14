@@ -19,12 +19,14 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Filter Valpreventie renamed Valbescherming, same as the category | this round |
 | Politiecelmatras no longer under the Valbescherming filter (Jasper, 2026-12-10); stays under Matrassen | 76574ba |
 | Dekbedden: one card per Bicolor colour (5) on the duvets page and in the overview, all in one row; each card and the home photos open the product page on that colour (Jasper, 2026-12-10) | 098d336 |
+| Phone number shown as +32 473 59 11 71 (header, menu, footer, quote band) (client, 2026-12-14) | 395a23b |
+| Coronaproducten renamed **Beschermingsmaterialen**; URL now /producten/beschermingsmaterialen/, old /producten/corona/ links redirect (client, 2026-12-14) | 3e06f69 |
 | Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | 5f2d3e8 |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |
 
-Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. No filter: Normocare, voorbindschort, capuchon, overmouwen, overall (they stay on the site, under Coronaproducten).
+Filters now: Alles, Matrassen, Kussens (Zitkussens, Hoofdkussens, Positioneringskussens), Valbescherming, Hygiëne, Dekbedden, Bedtextiel, Kinderen. No filter: Normocare, voorbindschort, capuchon, overmouwen, overall (they stay on the site, under Beschermingsmaterialen).
 Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus.mjs` and `site/src/data/site.mjs`.
 
 ## Decided
@@ -38,6 +40,8 @@ Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus
 ## Waiting for Jasper / the client
 
 1. **Hulpstukken**: which products? In the transcript the client links hulpstukken to positioning (3:30, 14:34) and says "hulpstukken is maybe the wrong word". It may already be covered by Kussens > Positioneringskussens. Jasper's notes still name it separately. Nothing built yet.
+2. **Algemene voorwaarden**: the client wants a link to them. There is no such page on the old site and no text in the briefing. Jasper asks PM for the text or PDF (2026-12-14). Then: page /algemene-voorwaarden/ (or the PDF) plus a link in the footer beside Privacy, Cookies, Disclaimer, and on the quote page.
+3. **Post-it 2026-12-10** "politiecelmatras hoort hier niet thuis", pinned on the police-cell mattress in the Matrassen block of the overview. Still open: does it leave Matrassen too?
 Post-its: all 5 open ones from 2026-12-01 are processed (police-cell mattress was already under mattresses).
 
 ## Claude's choices, to check

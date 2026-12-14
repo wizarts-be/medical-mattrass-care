@@ -148,6 +148,8 @@ const fams = rubrieken
   .search .input:focus { background: var(--white); }
   .chips { display: flex; gap: 0.4rem; overflow-x: auto; scrollbar-width: none; padding-block: 2px; overscroll-behavior-x: contain; }
   .chips::-webkit-scrollbar { display: none; }
+  /* run out of the screen on the right; the gutter comes back as end padding once scrolled */
+  .chips { margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); }
   .chip {
     flex: none; min-height: 2.75rem; padding: 0.45rem 1rem; border: 1px solid var(--sheet-line); background: var(--white);
     color: var(--ink); font-size: var(--step--1); font-weight: 500; border-radius: 0;

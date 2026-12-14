@@ -50,7 +50,7 @@ export const kussenKruimel = (slug) => (kussenCategorieen.includes(slug) ? [{ hr
 /** The filters of the products page this product answers to. */
 export const filtersVan = (p) => {
   const k = kussenSoort(p);
-  const vast = { matrassen: 'matrassen', 'wasbare-dekbedden': 'dekbedden', 'onderleggers-en-hoeslakens': 'bedtextiel' }[p.categorie];
+  const vast = { matrassen: 'matrassen', 'wasbare-dekbedden': 'dekbedden', 'onderleggers-en-hoeslakens': 'bedtextiel', beschermingsmaterialen: 'bescherming' }[p.categorie];
   return [...(k ? ['kussens', k.slug] : []), ...(vast ? [vast] : []), ...(p.toepassingen ?? []).filter((t) => ['val', 'hygiene', 'kinderen'].includes(t))];
 };
 

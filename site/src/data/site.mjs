@@ -92,6 +92,7 @@ export const filters = [
   { slug: 'kussens', naam: 'Kussens', sub: kussenSoorten },
   { slug: 'val', naam: 'Valbescherming' },
   { slug: 'hygiene', naam: 'Hygiëne' },
+  { slug: 'bescherming', naam: 'Beschermingsmaterialen' },
   { slug: 'dekbedden', naam: 'Dekbedden' },
   { slug: 'bedtextiel', naam: 'Bedtextiel' },
   { slug: 'kinderen', naam: 'Kinderen' },

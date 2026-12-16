@@ -23,6 +23,7 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Coronaproducten renamed **Beschermingsmaterialen**; URL now /producten/beschermingsmaterialen/, old /producten/corona/ links redirect (client, 2026-12-14) | 3e06f69 |
 | Overview /producten/: Beschermingsmaterialen shown as a block again, between Hoezen and Normocare (Jasper, 2026-12-14). Category head: long titles stay in their column | 2c970fb, a854bc4 |
 | Filter **Beschermingsmaterialen** after Hygiëne: all 6 products (mask and apron stay in Hygiëne too) (Jasper, 2026-12-14) | latest |
+| Page **/algemene-voorwaarden/**: the 19 articles verbatim (NL), grouped by subject with their own numbers kept, contents list beside them, PDF (NL, EN, FR) to download. Link in the footer beside Disclaimer (Jasper, 2026-12-16) | latest |
 | Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | 5f2d3e8 |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
@@ -42,7 +43,7 @@ Category URLs are unchanged (SEO). Families and filters: `site/src/lib/catalogus
 ## Waiting for Jasper / the client
 
 1. **Hulpstukken**: which products? In the transcript the client links hulpstukken to positioning (3:30, 14:34) and says "hulpstukken is maybe the wrong word". It may already be covered by Kussens > Positioneringskussens. Jasper's notes still name it separately. Nothing built yet.
-2. **Algemene voorwaarden**: the client wants a link to them. There is no such page on the old site and no text in the briefing. Jasper asks PM for the text or PDF (2026-12-14). Then: page /algemene-voorwaarden/ (or the PDF) plus a link in the footer beside Privacy, Cookies, Disclaimer, and on the quote page.
+2. **Algemene voorwaarden**: done, see the table above.
 3. **Post-it 2026-12-10** "politiecelmatras hoort hier niet thuis", pinned on the police-cell mattress in the Matrassen block of the overview. Still open: does it leave Matrassen too?
 Post-its: all 5 open ones from 2026-12-01 are processed (police-cell mattress was already under mattresses).
 

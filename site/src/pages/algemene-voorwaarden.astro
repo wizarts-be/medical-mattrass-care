@@ -1,0 +1,113 @@
+---
+// General terms, text verbatim from assets/algemene-voorwaarden (NL column of the client's doc).
+// The 19 articles keep their own numbers; they are only grouped by subject so you find a rule fast.
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { bedrijf } from '../data/site.mjs';
+
+const art: Record<number, string> = {
+  1: 'Behoudens andersluidende schriftelijke overeenkomst wordt de rechtsverhouding tussen partijen door deze algemene voorwaarden, waarvan de klant verklaart kennis te hebben genomen, en die prevaleren op de gebeurlijke eigen aankoopvoorwaarden van de klant.',
+  2: 'Alle offertes zijn vrijblijvend. Taksen zijn niet in de prijzen begrepen. Al de gegeven prijzen zijn steeds gebaseerd op de lonen, sociale lasten en materiaalprijzen, zoals ze van kracht zijn op de dag van de offerte. Officiële prijswijzigingen, zoals voorzien door wettelijke beschikkingen, brengen automatisch overeenstemmende wijzigingen van de in het contract vastgelegde prijzen mee. Deze evenredige verhoging kan ook van toepassing zijn op een gedeelte van de bestelling of opdracht.',
+  3: 'Een bestelling is slechts bindend na schriftelijke bevestiging door onze firma. Elke persoon of vennootschap die een bestelling plaatst voor rekening van een derde, of te factureren aan een derde, maakt zich sterk voor deze derde, overeenkomstig artikel 1120 van het Burgerlijk Wetboek, en zal verantwoordelijk zijn voor de betaling.',
+  4: 'Het vervoer of de verzending van onze goederen, via om het even welk vervoermiddel, geschiedt op risico van de bestemmeling, zelfs wanneer dit franco gebeurt. Terugzendingen kunnen enkel na schriftelijke goedkeuring door onze firma en geschieden altijd franco.',
+  5: 'Wanneer wij als tussenpersoon fungeren, is de waarborg op de door onze geleverde goederen beperkt tot deze toegekend door onze leverancier of fabrikant.',
+  6: 'Al onze facturen zijn contant betaalbaar op het adres vermeld op de factuur, tenzij anders bedongen wordt in tussen partijen bindende stukken, of indien er een vervaldatum vermeld werd op de factuur.',
+  7: 'Alle goederen die niet volledig betaald zijn, blijven in hun totaliteit onze volledige eigendom, bij afwijking van art. 1583 van het Burgerlijk Wetboek; eventueel betaalde voorschotten dienen dan als vergoeding voor kosten en winstderving.',
+  8: 'Niet-tijdige betaling geeft ons het recht verdere leveringen of diensten te staken, teneinde de tegoeden niet verder te laten oplopen, en dit zonder aanmaning van onzentwege.',
+  9: 'Het leveren van goederen of van prestaties op een latere dan de voorziene datum kan, wanneer dit niet te wijten is aan kwade trouw of een grove fout van de leverancier, nooit een reden zijn tot afbestelling of verbreking van de overeenkomst, noch recht geven op enige schadevergoeding.',
+  10: 'Bij verzuim van contante betaling of bij niet-betaling op de voorziene vervaldag zal, zonder enige ingebrekestelling van rechtswege op het factuurbedrag een conventionele intrest verschuldigd zijn van 1 % per maand, te rekenen vanaf de dag der afgifte van de factuur, of vanaf de voorziene vervaldag. Elke begonnen maand zal als volledige maand aangerekend worden.',
+  11: 'Bovendien zal het factuurbedrag van rechtswege, en zonder ingebrekestelling, ten titel van forfaitair en onherroepelijk beding, verhoogd worden met 15 % met een minimum van 75 EUR, als schadeloosstelling voor de inningskosten van de schuldvordering (zoals personeels- en administratiekosten, beheer en opvolging van het dossier, invloeden op het financieel beheer, enz.), dit bij toepassing van art. 1147 B.W. en 1152 B.W. Deze vergoeding is verschuldigd naast de verwijlintresten, de invorderbare procedurekosten, en de eventuele vergoeding voor materiële schade en winstderving. Partijen gaan er derhalve uitdrukkelijk over akkoord dat deze vergoeding forfaitair is, en dat deze bij afwijking van art. 1231 B.W. niet kan gewijzigd worden, zelfs indien de tekortkoming slechts gedeeltelijk zou zijn.',
+  12: 'Cheques en wissels gelden slechts als betaling na hun inlossing. Eventuele kosten ervan vallen ten laste van de koper of opdrachtgever.',
+  13: 'Het trekken en/of aanvaarden van wissels of andere verhandelbare documenten houdt geen schuldvernieuwing in, en vormt geen afwijking van de algemene voorwaarden. De kosten bij acceptatie van wissels vallen ten laste van de koper of opdrachtgever.',
+  14: 'De niet-betaling op de vervaldag van één enkele factuur, maakt het verschuldigde saldo van alle andere, zelfs niet vervallen facturen, van rechtswege onmiddellijk opeisbaar.',
+  15: 'Elk geschil of vordering zal worden beslecht door het Scheidsgerecht aangeduid door het Instituut voor Arbitrage (St-Annadreef 68b, 1020 Brussel, fax +32 (0)70 233 620) volgens het reglement van arbitrage SDR (Standard Dispute Rules). Deze bepaling vervangt alle hiermee strijdige bevoegdheidsclausules.',
+  16: 'Zonder afbreuk te doen aan hoger vermelde arbitrage, mag een partij zich richten tot de rechtbank om het bekomen van bewarende of voorlopige maatregelen. Dit betekent niet dat partijen afzien van arbitrage.',
+  17: 'Klachten in verband met levering van goederen en diensten of de uitvoering van werken moeten geschieden bij aflevering en bevestigd worden per gemotiveerd aangetekend schrijven, binnen de acht dagen na de leverings- of uitvoeringsdatum. Deze klachten schorsen betalingsverplichting niet op.',
+  18: 'Opmerkingen en restricties in verband met de factuur en/of de daarop vermelde algemene voorwaarden dienen per gemotiveerd aangetekend schrijven binnen de 8 dagen na factuurdatum aan ons overgemaakt worden, in verband met de geschillenregeling bedraagt deze termijn 30 dagen.',
+  19: 'Enkel het recht van het land van de woonplaats van onze zetel is van toepassing en voor alle betwistingen die niet kunnen beslecht worden via arbitrage, zonder afbreuk te doen aan hoger vermelde punten 15 en 16, zijn binnen de perken van het Reglement Brussel I, ook enkel de rechtbanken van deze woonplaats bevoegd.',
+};
+
+const groepen = [
+  { id: 'toepassing', titel: 'Toepassing', nrs: [1] },
+  { id: 'offertes', titel: 'Offertes en bestellingen', nrs: [2, 3] },
+  { id: 'levering', titel: 'Levering en waarborg', nrs: [4, 5, 9] },
+  { id: 'betaling', titel: 'Betaling', nrs: [6, 7, 8, 12, 13] },
+  { id: 'laattijdig', titel: 'Laattijdige betaling', nrs: [10, 11, 14] },
+  { id: 'klachten', titel: 'Klachten en opmerkingen', nrs: [17, 18] },
+  { id: 'geschillen', titel: 'Geschillen en toepasselijk recht', nrs: [15, 16, 19] },
+];
+---
+<Base title="Algemene voorwaarden" description={`De algemene voorwaarden van ${bedrijf.naam}: offertes, bestellingen, levering, betaling, klachten en geschillen.`}>
+  <PageHead title="Algemene" accent="voorwaarden." lede="Deze voorwaarden gelden voor elke offerte, bestelling en levering van Medical Mattress Care, tenzij we schriftelijk iets anders afspreken." crumbs={[{ label: 'Algemene voorwaarden' }]} compact split>
+    <a class="link-arrow" href="/docs/mmc-algemene-voorwaarden.pdf"><Icon name="download" />Download als pdf (NL, EN, FR)</a>
+  </PageHead>
+
+  <div class="band band--sheet">
+    <div class="terms">
+      <nav class="toc" aria-labelledby="toc-h">
+        <h2 id="toc-h">Inhoud</h2>
+        <ol>
+          {groepen.map((g) => (
+            <li><a href={`#${g.id}`}>{g.titel}<span>art. {g.nrs.join(', ')}</span></a></li>
+          ))}
+        </ol>
+      </nav>
+
+      <div class="groups">
+        {groepen.map((g) => (
+          <section id={g.id} aria-labelledby={`${g.id}-h`}>
+            <h2 id={`${g.id}-h`}>{g.titel}</h2>
+            <ol>
+              {g.nrs.map((n) => (
+                <li id={`artikel-${n}`}>
+                  <span class="nr">Art. {n}</span>
+                  <p>{art[n]}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+        ))}
+
+        <p class="who">{bedrijf.naam}, {bedrijf.straat}, {bedrijf.postcode} {bedrijf.gemeente}. Ondernemingsnummer {bedrijf.btw}. Vragen over deze voorwaarden? Mail naar <a href={`mailto:${bedrijf.email}`}>{bedrijf.email}</a>.</p>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .link-arrow { color: var(--ink); }
+  .link-arrow :global(svg) { color: var(--orange-deep); }
+
+  .terms { display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.4fr); gap: var(--space-xl); align-items: start; }
+
+  /* Contents: sticky beside the articles on wide screens */
+  .toc { position: sticky; top: calc(var(--header-h, 5rem) + 1.5rem); }
+  .toc h2 { font-family: var(--text-face); font-stretch: 100%; font-size: var(--step--1); font-weight: 600; letter-spacing: 0; color: var(--muted); margin-bottom: 1rem; }
+  .toc ol { list-style: none; padding: 0; border-top: 1px solid var(--sheet-line); }
+  .toc li { border-bottom: 1px solid var(--sheet-line); }
+  .toc a { display: grid; gap: 0.15rem; padding: 0.75rem 0; color: var(--ink); text-decoration: none; font-weight: 600; }
+  .toc a span { font-weight: 400; font-size: var(--step--1); color: var(--muted); font-variant-numeric: tabular-nums; }
+  @media (hover: hover) { .toc a:hover { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 0.2em; } }
+
+  /* Articles */
+  .groups { display: grid; gap: var(--space-l); min-width: 0; }
+  section { scroll-margin-top: calc(var(--header-h, 5rem) + 1.5rem); }
+  section h2 { font-size: var(--step-3); font-weight: 700; letter-spacing: -0.045em; line-height: 1; padding-bottom: 1rem; border-bottom: 2px solid var(--orange); }
+  section ol { list-style: none; padding: 0; }
+  section li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding-block: 1.25rem; border-bottom: 1px solid var(--sheet-line); scroll-margin-top: calc(var(--header-h, 5rem) + 1.5rem); }
+  .nr { font-weight: 600; color: var(--orange-deep); font-variant-numeric: tabular-nums; padding-top: 0.15em; }
+  section p { max-width: var(--measure); color: var(--text); font-size: var(--step-1); line-height: 1.6; }
+  li:target { background: var(--white); box-shadow: -1rem 0 0 var(--white), 1rem 0 0 var(--white); }
+
+  .who { color: var(--muted); font-size: var(--step-0); max-width: var(--measure); }
+  .who a { color: var(--ink); }
+
+  @media (max-width: 900px) {
+    .terms { grid-template-columns: 1fr; gap: var(--space-l); }
+    .toc { position: static; }
+  }
+  @media (max-width: 560px) {
+    section li { grid-template-columns: 1fr; gap: 0.35rem; }
+  }
+</style>

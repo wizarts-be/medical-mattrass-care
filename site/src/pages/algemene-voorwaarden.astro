@@ -39,39 +39,37 @@ const groepen = [
 ];
 ---
 <Base title="Algemene voorwaarden" description={`De algemene voorwaarden van ${bedrijf.naam}: offertes, bestellingen, levering, betaling, klachten en geschillen.`}>
-  <PageHead title="Algemene" accent="voorwaarden." lede="Deze voorwaarden gelden voor elke offerte, bestelling en levering van Medical Mattress Care, tenzij we schriftelijk iets anders afspreken." crumbs={[{ label: 'Algemene voorwaarden' }]} compact split>
+  <PageHead title="Algemene" accent="voorwaarden." lede="Deze voorwaarden gelden voor elke offerte, bestelling en levering van Medical Mattress Care, tenzij we schriftelijk iets anders afspreken." crumbs={[{ label: 'Algemene voorwaarden' }]} compact>
     <a class="link-arrow" href="/docs/mmc-algemene-voorwaarden.pdf"><Icon name="download" />Download als pdf (NL, EN, FR)</a>
   </PageHead>
 
-  <div class="band band--sheet">
-    <div class="terms">
-      <nav class="toc" aria-labelledby="toc-h">
-        <h2 id="toc-h">Inhoud</h2>
+  <nav class="toc" aria-label="Onderwerpen">
+    <ol>
+      {groepen.map((g, i) => (
+        <li><a href={`#${g.id}`}><span class="i">{String(i + 1).padStart(2, '0')}</span>{g.titel}</a></li>
+      ))}
+    </ol>
+  </nav>
+
+  <div class="band band--sheet terms">
+    {groepen.map((g, i) => (
+      <section id={g.id} aria-labelledby={`${g.id}-h`}>
+        <header>
+          <span class="i">{String(i + 1).padStart(2, '0')}</span>
+          <h2 id={`${g.id}-h`}>{g.titel}</h2>
+        </header>
         <ol>
-          {groepen.map((g) => (
-            <li><a href={`#${g.id}`}>{g.titel}<span>art. {g.nrs.join(', ')}</span></a></li>
+          {g.nrs.map((n) => (
+            <li id={`artikel-${n}`}>
+              <span class="nr">Art. {n}</span>
+              <p>{art[n]}</p>
+            </li>
           ))}
         </ol>
-      </nav>
+      </section>
+    ))}
 
-      <div class="groups">
-        {groepen.map((g) => (
-          <section id={g.id} aria-labelledby={`${g.id}-h`}>
-            <h2 id={`${g.id}-h`}>{g.titel}</h2>
-            <ol>
-              {g.nrs.map((n) => (
-                <li id={`artikel-${n}`}>
-                  <span class="nr">Art. {n}</span>
-                  <p>{art[n]}</p>
-                </li>
-              ))}
-            </ol>
-          </section>
-        ))}
-
-        <p class="who">{bedrijf.naam}, {bedrijf.straat}, {bedrijf.postcode} {bedrijf.gemeente}. Ondernemingsnummer {bedrijf.btw}. Vragen over deze voorwaarden? Mail naar <a href={`mailto:${bedrijf.email}`}>{bedrijf.email}</a>.</p>
-      </div>
-    </div>
+    <p class="who">{bedrijf.naam}, {bedrijf.straat}, {bedrijf.postcode} {bedrijf.gemeente}. Ondernemingsnummer {bedrijf.btw}.<br />Vragen over deze voorwaarden? Mail naar <a href={`mailto:${bedrijf.email}`}>{bedrijf.email}</a>.</p>
   </div>
 </Base>
 
@@ -79,33 +77,42 @@ const groepen = [
   .link-arrow { color: var(--ink); }
   .link-arrow :global(svg) { color: var(--orange-deep); }
 
-  .terms { display: grid; grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.4fr); gap: var(--space-xl); align-items: start; }
+  /* Topics: one calm row under the head, same left edge as the title */
+  .toc { background: var(--white); padding: 0 var(--gutter) var(--space-m); }
+  .toc ol { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .toc a {
+    display: inline-flex; align-items: baseline; gap: 0.5em; padding: 0.55rem 0.95rem;
+    border: 1px solid var(--sheet-line); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 500; font-size: var(--step--1);
+    transition: border-color 0.2s var(--ease-out), background-color 0.2s var(--ease-out);
+  }
+  .toc .i { color: var(--orange-deep); font-variant-numeric: tabular-nums; }
+  @media (hover: hover) { .toc a:hover { border-color: var(--orange); background: var(--sheet); } }
 
-  /* Contents: sticky beside the articles on wide screens */
-  .toc { position: sticky; top: calc(var(--header-h, 5rem) + 1.5rem); }
-  .toc h2 { font-family: var(--text-face); font-stretch: 100%; font-size: var(--step--1); font-weight: 600; letter-spacing: 0; color: var(--muted); margin-bottom: 1rem; }
-  .toc ol { list-style: none; padding: 0; border-top: 1px solid var(--sheet-line); }
-  .toc li { border-bottom: 1px solid var(--sheet-line); }
-  .toc a { display: grid; gap: 0.15rem; padding: 0.75rem 0; color: var(--ink); text-decoration: none; font-weight: 600; }
-  .toc a span { font-weight: 400; font-size: var(--step--1); color: var(--muted); font-variant-numeric: tabular-nums; }
-  @media (hover: hover) { .toc a:hover { text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 0.2em; } }
+  /* Each topic: title left, its articles right, on one line */
+  .terms { display: grid; }
+  section {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--space-l);
+    padding-block: var(--space-l); border-top: 1px solid var(--sheet-line);
+    scroll-margin-top: calc(var(--header-h) + 1rem);
+  }
+  section:first-child { border-top: 0; padding-top: 0; }
+  header { align-self: start; position: sticky; top: calc(var(--header-h) + 1.5rem); display: grid; gap: 0.6rem; }
+  header .i { color: var(--orange-deep); font-weight: 600; font-variant-numeric: tabular-nums; }
+  h2 { font-size: var(--step-3); font-weight: 700; letter-spacing: -0.045em; line-height: 1; max-width: 12ch; text-wrap: balance; }
 
-  /* Articles */
-  .groups { display: grid; gap: var(--space-l); min-width: 0; }
-  section { scroll-margin-top: calc(var(--header-h, 5rem) + 1.5rem); }
-  section h2 { font-size: var(--step-3); font-weight: 700; letter-spacing: -0.045em; line-height: 1; padding-bottom: 1rem; border-bottom: 2px solid var(--orange); }
-  section ol { list-style: none; padding: 0; }
-  section li { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding-block: 1.25rem; border-bottom: 1px solid var(--sheet-line); scroll-margin-top: calc(var(--header-h, 5rem) + 1.5rem); }
-  .nr { font-weight: 600; color: var(--orange-deep); font-variant-numeric: tabular-nums; padding-top: 0.15em; }
+  section ol { list-style: none; padding: 0; display: grid; gap: var(--space-m); }
+  section li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; scroll-margin-top: calc(var(--header-h) + 1rem); }
+  .nr { font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 0.2em; white-space: nowrap; }
   section p { max-width: var(--measure); color: var(--text); font-size: var(--step-1); line-height: 1.6; }
-  li:target { background: var(--white); box-shadow: -1rem 0 0 var(--white), 1rem 0 0 var(--white); }
+  li:target .nr { color: var(--orange-deep); }
 
-  .who { color: var(--muted); font-size: var(--step-0); max-width: var(--measure); }
+  .who { padding-top: var(--space-l); border-top: 1px solid var(--sheet-line); color: var(--muted); font-size: var(--step-0); line-height: 1.6; }
   .who a { color: var(--ink); }
 
   @media (max-width: 900px) {
-    .terms { grid-template-columns: 1fr; gap: var(--space-l); }
-    .toc { position: static; }
+    section { grid-template-columns: 1fr; gap: var(--space-m); }
+    header { position: static; }
+    h2 { max-width: none; }
   }
   @media (max-width: 560px) {
     section li { grid-template-columns: 1fr; gap: 0.35rem; }

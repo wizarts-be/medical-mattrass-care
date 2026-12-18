@@ -29,7 +29,7 @@ npm run build    # writes dist/
 
 ## Preview on GitHub Pages
 
-https://wizarts-be.github.io/medical-mattrass-care/ (noindex). Update after a change, from the mmc_v2 folder: `sh site/deploy-pages.sh`. It builds, prefixes all paths with the Pages sub-path and publishes the gh-pages branch (it needs `gh auth login` with access to wizarts-be).
+https://wizarts-be.github.io/medical-mattress-care/ (noindex). Update after a change, from the mmc_v2 folder: `sh site/deploy-pages.sh`. It builds, prefixes all paths with the Pages sub-path and publishes the gh-pages branch (it needs `gh auth login` with access to wizarts-be).
 
 ## Notes
 

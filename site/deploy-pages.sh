@@ -2,8 +2,8 @@
 # Builds the site for the GitHub Pages preview (sub-path, noindex) and publishes it on the gh-pages branch.
 # Usage (from the mmc_v2 folder): sh site/deploy-pages.sh
 set -e
-REPO=wizarts-be/medical-mattrass-care
-NAME=medical-mattrass-care
+REPO=wizarts-be/medical-mattress-care
+NAME=medical-mattress-care
 URL=git@github-work:$REPO.git
 TMP=$(mktemp -d)
 

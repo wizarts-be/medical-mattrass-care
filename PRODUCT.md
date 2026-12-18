@@ -59,4 +59,4 @@ ISO 14001 production house (own green power), Fairsales certified since 10.01.20
 
 ## Open
 
-Client references and numbers; FR/EN translations; per-product technical PDFs; form destination; confirm showroom address and hours are still current; MMC AT cover status; Bicolor fifth colour name; TVP 24 per-box count.
+Client references and numbers; FR/EN translations; per-product technical PDFs; form destination; confirm showroom address and hours are still current; MMC AT cover status; TVP 24 per-box count.

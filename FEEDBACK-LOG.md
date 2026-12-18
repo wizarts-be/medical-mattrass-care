@@ -25,6 +25,8 @@ Sources: Jasper's meeting notes, an AI summary, and the full transcript (bad rec
 | Filter **Beschermingsmaterialen** after Hygiëne: all 6 products (mask and apron stay in Hygiëne too) (Jasper, 2026-12-14) | latest |
 | Page **/algemene-voorwaarden/**: the 19 articles verbatim (NL), grouped by subject with their own numbers kept, contents list beside them, PDF (NL, EN, FR) to download. Link in the footer beside Disclaimer (Jasper, 2026-12-16) | latest |
 | Overview /producten/: the Coronaproducten block is gone. Mask and apron still show under the Hygiëne filter, all corona products still turn up in a search; /producten/corona/ and the product pages stay (Jasper, 2026-12-10) | 5f2d3e8 |
+| Beschermingsmaterialen: only the mask and the washable apron stay; voorbindschort, capuchon, overmouwen and overall removed, their links go to the category page (Jasper, 2026-12-18) | 2026-12-18 |
+| Bicolor duvets: fifth colour is taupe / beige (was donkerbruin / beige); new close-up photos in all 5 colours, matched to p. 16 of the catalogue (client, 2026-12-18) | 2026-12-18 |
 
 | Post-it: MMC baby dekbed removed (old links go to the duvets) | e415d17 |
 | "Kussen + hoes" line on 16 cushions (card and product page). Not on HP 04, ZP 05, R3DV 07 (post-its) | latest |

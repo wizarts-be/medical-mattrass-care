@@ -222,7 +222,7 @@ Alle kussens worden individueel verpakt geleverd.
 **MMC Bicolor (bestelcode MMC DB 2C met flap).** Comfort, afwerking en huiselijke warmte, langs beide zijden bruikbaar dankzij de twee kleuren. Stof 100% polyester microfiber, horizontaal gestikt samen met de vulling. Vulling 300 g/m² soft Neotherm holle gesiliconiseerde vezel, die zo dicht mogelijk aanleunt bij natuurlijk dons; blijvend elastisch, soepel, licht en veerkrachtig. Gaat 8 jaar mee bij normaal gebruik (handgeschreven toevoeging).
 
 - Afmeting 220 x 150 cm, stof 85 g/m², vulling 300 g/m²
-- Kleuren: navy blauw / grijs, kastanjebruin / beige, bordeaux / grijs, azur / hemelsblauw, en een vijfde combinatie waarvan de naam ontbreekt (op de foto donkerbruin / beige)
+- Kleuren: navy blauw / grijs, kastanjebruin / beige, bordeaux / grijs, azur / hemelsblauw, taupe / beige (naam ontbreekt in de catalogus, volgt uit feedback van de klant, 2026-12-18)
 - Wasbaar op 40 °C, niet bleken, droogkuis (P)
 - Brandveilig EN ISO 12952:2010 (sigarettentest)
 - Individueel verpakt, 8 stuks per kleur per doos
@@ -269,7 +269,7 @@ Pagina's op de huidige site (oude URL's): `/matrassen-flex/`, `/matrassen-210pu-
 - Gewenst gevoel van de site: klinisch of warm, technisch of toegankelijk.
 - Referenties van instellingen (namen en logo's) en cijfers.
 - Status van coronaproducten, MMC Meubelen, Normocare en de AT cover.
-- Naam van de vijfde kleurcombinatie MMC Bicolor; aantal per doos MMC TVP 24.
+- Aantal per doos MMC TVP 24.
 - Welk e-mailadres op de site komt.
 - Waar formulieraanvragen naartoe moeten.
 - Technische fiches als pdf per product (bestaan nog niet).

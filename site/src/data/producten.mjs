@@ -256,16 +256,15 @@ export const producten = [
       'Soft Neotherm holle vezel die aanleunt bij natuurlijk dons. Gaat 8 jaar mee bij normaal gebruik.',
     ],
     specs: [['Afmeting', '220 x 150 cm'], ['Stof', '100% polyester microfiber, 85 g/m²'], ['Vulling', '300 g/m² soft Neotherm holle vezel'], ['Onderhoud', 'wasbaar op 40 °C, niet bleken, droogkuis (P)'], ['Brandveiligheid', 'EN ISO 12952:2010 (sigarettentest)'], ['Verpakking', 'individueel, 8 stuks per kleur per doos']],
-    varianten: { kolommen: ['Kleur', 'Afmeting'], rijen: [['navy blauw / grijs', '220 x 150 cm'], ['kastanjebruin / beige', '220 x 150 cm'], ['bordeaux / grijs', '220 x 150 cm'], ['azur / hemelsblauw', '220 x 150 cm'], ['donkerbruin / beige', '220 x 150 cm']] },
-    hoes: null, maatwerk: false, foto: 'bicolor-navy-grijs-studio2.jpg', fotoAlt: 'MMC Bicolor dekbed in navy blauw en grijs op een bed',
+    varianten: { kolommen: ['Kleur', 'Afmeting'], rijen: [['navy blauw / grijs', '220 x 150 cm'], ['kastanjebruin / beige', '220 x 150 cm'], ['bordeaux / grijs', '220 x 150 cm'], ['azur / hemelsblauw', '220 x 150 cm'], ['taupe / beige', '220 x 150 cm']] },
+    hoes: null, maatwerk: false, foto: 'bicolor-navy-grijs-studio3.jpg', fotoAlt: 'MMC Bicolor dekbed in navy blauw en grijs op een bed',
     kleuren: [
-      { naam: 'navy blauw / grijs', foto: 'bicolor-navy-grijs-studio2.jpg' },
-      { naam: 'kastanjebruin / beige', foto: 'bicolor-kastanje-beige-studio2.jpg' },
-      { naam: 'bordeaux / grijs', foto: 'bicolor-bordeaux-grijs-studio2.jpg' },
-      { naam: 'azur / hemelsblauw', foto: 'bicolor-azur-hemelsblauw-studio2.jpg' },
-      { naam: 'donkerbruin / beige', foto: 'bicolor-donkerbruin-beige-studio2.jpg' },
+      { naam: 'navy blauw / grijs', foto: 'bicolor-navy-grijs-studio3.jpg' },
+      { naam: 'kastanjebruin / beige', foto: 'bicolor-kastanje-beige-studio3.jpg' },
+      { naam: 'bordeaux / grijs', foto: 'bicolor-bordeaux-grijs-studio3.jpg' },
+      { naam: 'azur / hemelsblauw', foto: 'bicolor-azur-hemelsblauw-studio3.jpg' },
+      { naam: 'taupe / beige', foto: 'bicolor-taupe-beige-studio3.jpg' },
     ],
-    aanname: 'Naam van de vijfde kleurcombinatie te bevestigen (op de foto donkerbruin / beige).',
   },
   {
     slug: 'mmc-baby-dekbed', code: null, naam: 'MMC baby dekbed', categorie: 'wasbare-dekbedden', status: 'uit-gamma', // post-it 2026-12-01: mag weg
@@ -351,7 +350,9 @@ export const producten = [
     ['mmc-wasbare-overmouwen', 'Wasbare overmouwen', 'Herbruikbare overmouwen voor onder- en bovenarm.', 'Beschermende overmouwen voor onder- en bovenarm, met verstelbaar elastiek aan de manchet en de arm.', [['Sluiting', 'verstelbaar elastiek aan manchet en arm'], ['Classificatie', 'niet-steriel medisch hulpmiddel klasse I'], ['Maat', 'één maat']], 'mmc-wasbare-overmouwen.jpg', 'Tekening van de wasbare overmouw'],
     ['mmc-wasbare-overall', 'Wasbare overall met capuchon', 'Herbruikbare overall met vaste capuchon, in drie maten.', 'Een overall met vaste capuchon en een afgedekte ritssluiting. Elastiek rond het gezicht, verstelbaar in de taille en aan manchetten en enkels.', [['Sluiting', 'rits met afdekking'], ['Elastiek', 'gezicht, taille, manchetten en enkels'], ['Classificatie', 'persoonlijk beschermingsmiddel (PBM)'], ['Maten', 'M (170 cm), L (185 cm), XL (200 cm)']], 'mmc-wasbare-overall.jpg', 'Tekening van de wasbare overall met capuchon'],
   ].map(([slug, naam, kort, tekst, eigen, foto, alt]) => ({
-    slug, code: null, naam, categorie: 'beschermingsmaterialen', status: 'actief', staal: false,
+    slug, code: null, naam, categorie: 'beschermingsmaterialen', staal: false,
+    // Jasper 2026-12-18: enkel het mondmasker en de wasbare schort blijven
+    status: slug === 'mmc-wasbare-schort' ? 'actief' : 'uit-gamma',
     toepassingen: slug === 'mmc-wasbare-schort' ? ['hygiene'] : [],
     kort,
     omschrijving: [tekst, 'Gemaakt uit een waterbestendige en ademende stof: gebreid polyester met een membraan van polyurethaan, dezelfde technologie als in onze bedbescherming. Gegarandeerd 30 wasbeurten op 95 °C. Was voor het eerste gebruik en na elk gebruik, met neutrale zeep zonder bleekmiddel.'],

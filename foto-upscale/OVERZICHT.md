@@ -80,3 +80,9 @@ Niet omgezet: de vijf icoontjes van de wasbare kledij, de mondmasker-stockfoto, 
 ## Rolstoelkussen R3DV 07 vervangen (2026-12-18)
 
 De zwarte versie was verouderd. Nieuwe bronfoto's: `assets/fotos-origineel/rolstoekussen/` (wit hoekje rechtsonder vooraf weggewerkt). Aspect ratio in Weavy op 3:2. De onderkant is twee keer gedaan: de eerste poging veranderde het handvat, de kleur en de kijkhoek. De oude foto's `mmc-r3dv-07-studio` (zwart) en `mmc-r3dv-07-schuim-studio` staan niet meer op de productpagina.
+
+## Bicolor dekbedden versie 3 (2026-12-18)
+
+Feedback klant: taupe/beige ontbrak, twee kleuren leken gelijk, dekbed kwam niet tot zijn recht. De vijfde kleur heet nu taupe / beige. Eén nieuwe basisfoto in Weavy (`upscaled/bicolor-basisfoto-v3.png`, 1984 x 2176), met de uitsnede van de folder (catalogus p. 16) en zonder lichtstrepen. Daarna per stofzijde ingekleurd met een masker, zonder AI. Vergelijking: `bicolor-v3-folder-vs-nieuw.jpg`. Site-bestanden: `bicolor-<kleur>-studio3.jpg`, met kopieën onder de oudere namen.
+
+Doelkleuren (buitenkant, flap; sRGB): navy 21,27,62 en 172,162,162; kastanje 74,37,27 en 186,151,126; taupe 82,68,66 en 180,156,143; bordeaux 106,11,22 en 168,160,156; azur 12,68,134 en 84,130,176.

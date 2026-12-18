@@ -14,7 +14,7 @@ export const bedrijf = {
   email: 'michel@medicalmattresscare.com',
   opgericht: 2005,
   zaakvoerder: 'Michel Marynissen',
-  url: 'https://www.medical-mattress-care.com',
+  url: 'https://www.medicalmattresscare.com',
   kaart: 'https://www.openstreetmap.org/search?query=Scherpeputstraat%2016%2C%209160%20Lokeren',
   // Van de huidige site (laatst bijgewerkt 2020). Te bevestigen of dit nog klopt.
   showroom: { straat: 'Scherpeputstraat 16', postcode: '9160', gemeente: 'Lokeren', label: 'Showroom en afhalingen' },

@@ -24,7 +24,7 @@ The 3D carries the home; product photos are still 640 px. Biggest gain: new phot
 
 ## Technical
 
-- Hosting and domain to choose. `site` in `astro.config.mjs` is `https://www.medical-mattress-care.com`.
+- Hosting and domain to choose. `site` in `astro.config.mjs` is `https://www.medicalmattresscare.com`.
 - Test the 3D on a few real devices (older iPads in care homes).
 
 ## Atmosphere images (AI, November 2026)

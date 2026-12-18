@@ -141,8 +141,11 @@ export const producten = [
       'Het rasterpatroon verbetert de luchtcirculatie en vermindert schuifkrachten. De afgeronde blokjes leiden de druk weg van de drukpunten, voor een stabiele zithouding die decubitus helpt voorkomen.',
     ],
     specs: [['Schuim', 'gegoten Visco 60, brandvertragend'], ['Densiteit', '60 kg/m³'], ['Vorm', 'anatomisch, met abductieheuvel'], ['Hoes', 'MMC 210 PU met watergordijn']],
-    hoes: PU210, maatwerk: false, foto: 'mmc-r3dv-07-studio.jpg', fotoAlt: 'MMC R3DV 07 rolstoelkussen met de hoes deels open',
-    extraFotos: [{ src: 'mmc-r3dv-07-schuim-studio.jpg', alt: 'Het gegoten viscoschuim van de MMC R3DV 07 met rasterpatroon' }],
+    hoes: PU210, maatwerk: false, foto: 'mmc-r3dv-07-hoes-studio.jpg', fotoAlt: 'MMC R3DV 07 rolstoelkussen met blauwe hoes en zwart handvat',
+    extraFotos: [
+      { src: 'mmc-r3dv-07-open-studio.jpg', alt: 'MMC R3DV 07 met de hoes half open, met zicht op het gegoten viscoschuim' },
+      { src: 'mmc-r3dv-07-onderkant-studio.jpg', alt: 'Onderkant van de MMC R3DV 07 met zwarte onderhoes en handvat' },
+    ],
   },
 
   // ───────── Positioneringskussens: polystyreenbolletjes ─────────

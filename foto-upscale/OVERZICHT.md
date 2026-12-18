@@ -44,6 +44,9 @@ Eerder opnieuw gedaan: donkerbruin/beige (eerste poging had een spiegelbeeld in 
 | Wigkussen (pk-08) | schuim + hoes | 640 x 427 | 2528 x 1696 | 2026-12-09 |
 | Rolstoelkussen (r3dv-07) | schuim + hoes | 640 x 427 | 2528 x 1696 | 2026-12-09 |
 | Rolstoelkussen schuim (r3dv-07) | freesprofiel | 640 x 427 | 2528 x 1696 | 2026-12-09 |
+| Rolstoelkussen nieuw (r3dv-07-hoes) | blauw, hoes dicht, hoofdfoto | 666 x 377 | 2528 x 1696 | 2026-12-18 |
+| Rolstoelkussen nieuw (r3dv-07-open) | blauw, hoes half open | 628 x 366 | 2528 x 1696 | 2026-12-18 |
+| Rolstoelkussen nieuw (r3dv-07-onderkant) | onderkant met handvat | 626 x 377 | 2528 x 1696 | 2026-12-18 |
 | Positioneringskussen (ak-01a) | blauw | 640 x 427 | 2528 x 1696 | 2026-12-09 |
 | Positioneringskussen (abp-02a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
 | Positioneringskussen (uk-03a) | blauw | 320 x 480 | 1696 x 2528 | 2026-12-09 |
@@ -73,3 +76,7 @@ Opnieuw gedaan: S-vormig positioneringskussen ps-05a (eerste poging veranderde d
 Bij bwk-13 en het kindermatras km14 is de piepkleine tekst onder het logo (website en wasvoorschriften, op het origineel ook onleesbaar) lichtjes vervaagd, omdat het model daar onzintekst van maakte.
 
 Niet omgezet: de vijf icoontjes van de wasbare kledij, de mondmasker-stockfoto, de groepsfoto in schorten en de Normocare-ruimte. Dat zijn geen productfoto's.
+
+## Rolstoelkussen R3DV 07 vervangen (2026-12-18)
+
+De zwarte versie was verouderd. Nieuwe bronfoto's: `assets/fotos-origineel/rolstoekussen/` (wit hoekje rechtsonder vooraf weggewerkt). Aspect ratio in Weavy op 3:2. De onderkant is twee keer gedaan: de eerste poging veranderde het handvat, de kleur en de kijkhoek. De oude foto's `mmc-r3dv-07-studio` (zwart) en `mmc-r3dv-07-schuim-studio` staan niet meer op de productpagina.

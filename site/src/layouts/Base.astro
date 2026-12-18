@@ -9,6 +9,7 @@ import '../styles/base.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { bedrijf } from '../data/site.mjs';
+import { inTaal, heeftVertaling } from '../i18n/paden.mjs';
 
 interface Props {
   title: string;
@@ -46,7 +47,12 @@ const org = {
     <meta name="theme-color" content="#261A66" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="alternate" hreflang="nl" href={canonical} />
+    {heeftVertaling(Astro.url.pathname) && <>
+      <link rel="alternate" hreflang="nl" href={canonical} />
+      <link rel="alternate" hreflang="fr" href={new URL(inTaal(Astro.url.pathname, 'fr'), Astro.site)} />
+      <link rel="alternate" hreflang="en" href={new URL(inTaal(Astro.url.pathname, 'en'), Astro.site)} />
+      <link rel="alternate" hreflang="x-default" href={canonical} />
+    </>}
     <meta property="og:type" content="website" />
     <meta property="og:title" content={volledigeTitel} />
     <meta property="og:description" content={description} />

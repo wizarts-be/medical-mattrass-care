@@ -16,7 +16,7 @@
 5. **Form destination**: where should quote requests go? Now they open as an email to michel@medicalmattresscare.com.
 6. **Status**: MMC AT cover (shown as "Beschikbaarheid op aanvraag"), TVP 24 per box, missing order codes (Thuis matras, police-cell mattress, baby duvet, AT cover).
 7. **Legal texts**: privacy, cookies, disclaimer still to be supplied, and the **algemene voorwaarden** (client wants a link to them; asked via PM, 2026-12-14).
-8. **FR/EN**: translations (pages `/fr/` and `/en/` now show a holding message).
+8. **FR/EN**: the whole site is translated (2026-12-18), see `site/src/i18n/README.md`. To do: have the FR and EN read by someone who knows the medical terms. The algemene voorwaarden come from the client's PDF (only clear typing errors corrected); in that PDF the English art. 4 misses the sentence about returns, ask the client. The old FR/EN WordPress URLs, if there were any, still need a redirect.
 
 ## Photos
 

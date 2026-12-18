@@ -103,6 +103,7 @@ const aanvragen = [
 })} />
 
 <script>
+  import { t as tk } from '../i18n/tekst';
   // Copy the mail address: mailto often opens nothing on a work PC.
   const btn = document.querySelector<HTMLButtonElement>('[data-copy]');
   const said = document.querySelector<HTMLElement>('[data-copy-status]');
@@ -111,9 +112,9 @@ const aanvragen = [
     btn.hidden = false;
     let timer: ReturnType<typeof setTimeout>;
     btn.addEventListener('click', async () => {
-      let msg = 'Gekopieerd';
+      let msg = tk.gekopieerd;
       try { await navigator.clipboard.writeText(btn.dataset.copy!); btn.classList.add('done'); }
-      catch { msg = 'Kopiëren lukte niet'; }
+      catch { msg = tk.kopieFout; }
       btn.textContent = msg;
       if (said) said.textContent = msg;
       clearTimeout(timer);
@@ -214,6 +215,7 @@ const aanvragen = [
 
   /* ── One column: contact first, panel in the flow, nothing lapping ── */
   @media (max-width: 1100px) {
+    .number { font-size: min(6rem, 11.4cqi); }
     .desk-in { grid-template-columns: minmax(0, 1fr); padding-bottom: var(--gutter); }
     .ask { margin-bottom: 0; box-shadow: none; }
     .desk::before { background: rgb(21 14 61 / 0.8); }

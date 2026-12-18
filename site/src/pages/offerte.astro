@@ -21,7 +21,7 @@ const functies = ['Aankoop', 'Directie', 'Hoofdverpleging', 'Ergotherapie', 'Tec
 
 // Picker data: the label sent with the request, and the sizes or versions of a product.
 const basis = (p: any) => (p.code && p.code !== p.naam ? `${p.code} – ${p.naam}` : p.naam);
-const uitvoeringen = (p: any) => (p.varianten?.rijen ?? []).map((r: string[]) => (p.varianten.kolommen[1] === 'CNK-code' ? r[0] : `${r[0]} – ${r[1]}`));
+const uitvoeringen = (p: any) => (p.varianten?.rijen ?? []).map((r: string[]) => (!r[1] || p.varianten.kolommen[1] === 'CNK-code' ? r[0] : `${r[0]} – ${r[1]}`));
 const groepen = rubrieken
   .map((c) => ({ ...c, items: perRubriek(c.slug) }))
   .filter((c) => c.items.length);
@@ -216,6 +216,7 @@ const groepen = rubrieken
 </Base>
 
 <script>
+  import { t as tk } from '../i18n/tekst';
   const form = document.querySelector<HTMLFormElement>('[data-form]')!;
   const done = form.querySelector<HTMLElement>('[data-done]')!;
   const $ = <T extends HTMLElement>(s: string, root: ParentNode = form) => root.querySelector<T>(s)!;
@@ -264,7 +265,7 @@ const groepen = rubrieken
     });
     empty.hidden = n > 0;
     back.hidden = !!q;
-    title.textContent = q ? `${n} ${n === 1 ? 'resultaat' : 'resultaten'}` : $(`[data-cat="${cat}"].tile`).dataset.naam!;
+    title.textContent = q ? tk.resultaten(n) : $(`[data-cat="${cat}"].tile`).dataset.naam!;
   };
   cats.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('.tile');
@@ -295,7 +296,7 @@ const groepen = rubrieken
     $$<HTMLElement>('[data-cat-count]').forEach((s) => {
       const c = s.closest<HTMLElement>('.tile')!.dataset.cat;
       const k = rows.filter((r) => r.dataset.cat === c).length;
-      s.textContent = k ? `${k} gekozen` : s.dataset.catCount!;
+      s.textContent = k ? tk.gekozen(k) : s.dataset.catCount!;
       s.classList.toggle('on', k > 0);
     });
   };
@@ -309,14 +310,14 @@ const groepen = rubrieken
     const hidden = $<HTMLInputElement>('input[name="product"]', li);
     hidden.value = o.basis;
     $<HTMLInputElement>('input[name="aantal"]', li).disabled = form.dataset.type === 'fiche';
-    $<HTMLInputElement>('input[name="aantal"]', li).setAttribute('aria-label', `Aantal van ${o.naam}`);
-    $('[data-remove-label]', li).textContent = `Verwijder ${o.naam}`;
+    $<HTMLInputElement>('input[name="aantal"]', li).setAttribute('aria-label', tk.aantalVan(o.naam));
+    $('[data-remove-label]', li).textContent = tk.verwijder(o.naam);
 
     const opties = o.opties ?? [];
     if (opties.length) {
       const vars = $('[data-vars]', li);
       vars.hidden = false;
-      vars.setAttribute('aria-label', `Uitvoering van ${o.naam}`);
+      vars.setAttribute('aria-label', tk.uitvoeringVan(o.naam));
       opties.forEach((label) => {
         const b = document.createElement('button');
         b.type = 'button'; b.className = 'var'; b.textContent = label;
@@ -346,13 +347,13 @@ const groepen = rubrieken
   const pick = (t: HTMLElement) => {
     const naam = t.dataset.naam!;
     const rows = $$<HTMLLIElement>('.pick', picks).filter((r) => r.dataset.slug === t.dataset.slug);
-    if (rows.length) { rows.forEach((r) => r.remove()); said.textContent = `${naam} verwijderd`; }
+    if (rows.length) { rows.forEach((r) => r.remove()); said.textContent = tk.verwijderd(naam); }
     else {
       picks.append(addRow({
         slug: t.dataset.slug, cat: t.closest<HTMLElement>('[data-item]')!.dataset.cat, naam, basis: t.dataset.basis!,
         opties: JSON.parse(t.dataset.uitvoeringen || '[]'), photo: $('[data-photo]', t),
       }));
-      said.textContent = `${naam} toegevoegd`;
+      said.textContent = tk.toegevoegd(naam);
     }
     sync();
   };
@@ -373,7 +374,7 @@ const groepen = rubrieken
     if (rm) {
       const li = rm.closest('li')!;
       const next = (li.nextElementSibling ?? li.previousElementSibling) as HTMLElement | null;
-      said.textContent = `${$('[data-pick-t]', li).textContent} verwijderd`;
+      said.textContent = tk.verwijderd($('[data-pick-t]', li).textContent!);
       li.remove();
       sync();
       (next ? $<HTMLElement>('[data-remove]', next) : search).focus();
@@ -390,7 +391,7 @@ const groepen = rubrieken
     if (!v) { own.focus(); return; }
     picks.append(addRow({ naam: v, basis: v }));
     own.value = '';
-    said.textContent = `${v} toegevoegd`;
+    said.textContent = tk.toegevoegd(v);
     sync();
     own.focus();
   };
@@ -432,31 +433,31 @@ const groepen = rubrieken
     const endpoint = form.dataset.endpoint;
     if (endpoint) {
       const btn = form.querySelector<HTMLButtonElement>('[data-submit]')!;
-      btn.disabled = true; btn.textContent = 'Bezig met versturen…';
+      btn.disabled = true; btn.textContent = tk.bezig;
       try {
         const r = await fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
         if (!r.ok) throw new Error(String(r.status));
         form.querySelectorAll('fieldset, .cols, .field, .consent, .submit').forEach((el) => ((el as HTMLElement).hidden = true));
         done.hidden = false;
-        done.innerHTML = '<strong>Bedankt, uw aanvraag is verstuurd.</strong><p>We antwoorden zo snel mogelijk.</p>';
+        done.innerHTML = tk.verstuurd;
       } catch {
-        btn.disabled = false; btn.textContent = 'Opnieuw proberen';
+        btn.disabled = false; btn.textContent = tk.opnieuw;
         done.hidden = false;
-        done.innerHTML = `<p class="error-text">Versturen lukte niet. Probeer opnieuw, of mail ons op <a href="mailto:${form.dataset.mail}">${form.dataset.mail}</a>.</p>`;
+        done.innerHTML = `<p class="error-text">${tk.mislukt} <a href="mailto:${form.dataset.mail}">${form.dataset.mail}</a>.</p>`;
       }
       return;
     }
     const body = [
-      `Aanvraag: ${soort}`, '',
-      ...(prods.length ? ['Producten:', ...prods.map(([p, a]) => `- ${p}${a ? ` × ${a}` : ''}`), ''] : []),
-      `Instelling: ${fd.get('instelling') || '-'}`, `Functie: ${fd.get('functie') || '-'}`,
-      `Naam: ${fd.get('naam')}`, `E-mail: ${fd.get('email')}`, `Telefoon: ${fd.get('telefoon') || '-'}`, `Leveren in: ${fd.get('gemeente') || '-'}`, '',
+      `${tk.aanvraag}: ${soort}`, '',
+      ...(prods.length ? [`${tk.producten}:`, ...prods.map(([p, a]) => `- ${p}${a ? ` × ${a}` : ''}`), ''] : []),
+      `${tk.instelling}: ${fd.get('instelling') || '-'}`, `${tk.functie}: ${fd.get('functie') || '-'}`,
+      `${tk.naam}: ${fd.get('naam')}`, `${tk.email}: ${fd.get('email')}`, `${tk.telefoon}: ${fd.get('telefoon') || '-'}`, `${tk.leveren}: ${fd.get('gemeente') || '-'}`, '',
       String(fd.get('bericht') || ''),
     ].join('\n');
-    const subject = `Aanvraag ${soort.toLowerCase()} via de website${fd.get('instelling') ? ` – ${fd.get('instelling')}` : ''}`;
+    const subject = `${tk.onderwerp(soort.toLowerCase())}${fd.get('instelling') ? ` – ${fd.get('instelling')}` : ''}`;
     location.href = `mailto:${form.dataset.mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     done.hidden = false;
-    done.innerHTML = '<strong>Uw e-mail staat klaar.</strong><p>Opende er niets? Mail uw aanvraag naar <a href="mailto:' + form.dataset.mail + '">' + form.dataset.mail + '</a>.</p>';
+    done.innerHTML = '<strong>' + tk.klaar + '</strong><p>' + tk.nietOpen + ' <a href="mailto:' + form.dataset.mail + '">' + form.dataset.mail + '</a>.</p>';
   });
 </script>
 

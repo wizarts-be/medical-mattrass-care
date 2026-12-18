@@ -89,6 +89,8 @@ const fams = rubrieken
 </Base>
 
 <script>
+  import { t as tk } from '../../i18n/tekst';
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
   const input = document.querySelector<HTMLInputElement>('[data-search]');
   const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
   const rows = [...document.querySelectorAll<HTMLElement>('.rows > li')];
@@ -101,11 +103,11 @@ const fams = rubrieken
   let sub = '';
 
   const apply = () => {
-    const q = (input?.value ?? '').trim().toLowerCase();
+    const q = norm(input?.value ?? '').trim();
     const filtering = Boolean(filter || q);
     let n = 0;
     rows.forEach((r) => {
-      const ok = (!filter || (r.dataset.filters ?? '').split(' ').includes(sub || filter)) && (!q || (r.dataset.zoek ?? '').includes(q));
+      const ok = (!filter || (r.dataset.filters ?? '').split(' ').includes(sub || filter)) && (!q || norm(r.dataset.zoek ?? '').includes(q));
       r.hidden = !ok;
       if (ok) n++;
     });
@@ -113,7 +115,7 @@ const fams = rubrieken
     // While filtering, the compositions collapse to one calm grid of results
     catalogue?.classList.toggle('is-filtering', filtering);
     if (empty) empty.hidden = n > 0;
-    if (status) status.textContent = filtering ? `${n} ${n === 1 ? 'product' : 'producten'} gevonden` : '';
+    if (status) status.textContent = filtering ? tk.gevonden(n) : '';
   };
   const setSub = (s: string) => {
     sub = s;

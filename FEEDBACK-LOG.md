@@ -67,3 +67,8 @@ Post-its: all 5 open ones from 2026-12-01 are processed (police-cell mattress wa
 
 - Photos: request them from the supplier. The transcript (18:58) does not make clear whether Jasper or the client does this.
 - Send the client the mail with the changes.
+
+## French and English (2026-12-18)
+
+- The whole site in French and English (62 pages each), with own URLs, hreflang, sitemap and language links in the footer to the same page. How it works: `site/src/i18n/README.md`.
+- Fixed on the way: "200 x 90 cm – undefined" in the quote form (MMC AT cover), phone number running off the page on tablet (Contact) and in the footer at about 1280 px.
